@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block conteudo %}
+<h3 class="mb-3">{{ titulo }}</h3>
+<div class="card shadow-sm"><div class="card-body">
+<form method="post" class="row g-3">
+  {% for c in campos %}
+    {% set valor = registro.get(c.nome) if registro else none %}
+    <div class="col-md-6">
+      <label class="form-label fw-semibold">{{ c.nome }}
+        <small class="text-muted fw-normal">({{ c.tipo }}{{ '' if c.nulo else ', obrigatório' }})</small></label>
+      {% if c.opcoes %}
+        <select class="form-select" name="{{ c.nome }}" {{ '' if c.nulo else 'required' }}>
+          <option value="">-- selecione --</option>
+          {% for id, rot in c.opcoes %}
+            <option value="{{ id }}" {{ 'selected' if valor is not none and valor|string == id|string }}>{{ rot }}</option>
+          {% endfor %}
+        </select>
+      {% elif c.tipo == 'boolean' %}
+        <div class="form-check form-switch mt-2">
+          <input class="form-check-input" type="checkbox" name="{{ c.nome }}"
+                 {{ 'checked' if valor in (true, 'on') or (valor is none and c.padrao == 'true') }}>
+        </div>
+      {% else %}
+        {% if c.tipo == 'date' %}{% set tp = 'date' %}
+        {% elif c.tipo.startswith('timestamp') %}{% set tp = 'datetime-local' %}
+        {% elif c.tipo in ('integer', 'smallint', 'bigint') or c.tipo.startswith('numeric') %}{% set tp = 'number' %}
+        {% else %}{% set tp = 'text' %}{% endif %}
+        {% set v = valor|string if valor is not none else '' %}
+        {% if tp == 'datetime-local' and v %}{% set v = v.replace(' ', 'T')[:16] %}{% endif %}
+        <input class="form-control" type="{{ tp }}" name="{{ c.nome }}" value="{{ v }}"
+               {{ 'step=any' if tp == 'number' }}
+               {{ '' if c.nulo or c.padrao else 'required' }}
+               placeholder="{{ 'padrão do banco: ' ~ c.padrao if c.padrao else '' }}">
+      {% endif %}
+    </div>
+  {% endfor %}
+  <div class="col-12">
+    <button class="btn btn-primary"><i class="bi bi-check-lg"></i> Salvar</button>
+    <a class="btn btn-secondary" href="{{ url_for('listar', tabela=tabela) }}">Cancelar</a>
+  </div>
+</form>
+</div></div>
+{% endblock %}

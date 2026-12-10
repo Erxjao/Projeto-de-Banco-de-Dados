@@ -1,0 +1,1253 @@
+id_pedido;cliente;cidade;uf;data_pedido;data_prevista;data_entrega;transportadora;valor_frete;status;avaliacao
+PED00208;felipe martins;Recife;PE;2025-07-22;30-07-2025;2025-07-29;TransBrasil;21,49;ENTREGUE;4
+PED00334;Gabriela Souza;  MANAUS ;AM;2025-06-03;11/06/2025;2025-06-14;TransBrasil;49.57;Entregue;2
+PED01148;Hugo Pereira;Belém;PA;2025-01-02;07-01-2025;05/01/2025;Entrega Já;62.89;Entregue;3
+PED00979;Patrícia Melo;Goiânia;GO;2025-09-21;2025-09-23;2025-09-23;Entrega Já;47.43;ENTREGUE ;
+PED00308;ana silva;rio de janeiro;rj;2025-05-14;20/05/2025;2025-05-24;Correios;41.21;entregue;3
+PED00354;felipe martins;Brasília;DF;15/10/2025;2025-10-21;2025-10-23;Correios;43.8;ENTREGUE;1
+PED00893;João Lucas;Porto Alegre;rs;2025-09-11;14/09/2025;16-09-2025;Rápido Log;19.24;entregue;3
+PED01102;Mariana Dias;Recife;PE;27/03/2025;2025-04-01;01-04-2025;  ENTREGA JÁ ;22,82;ENTREGUE ;3
+PED00909;  EDUARDA LIMA ;  SALVADOR ;BA;2025-07-06;15-07-2025;2025-07-21;Correios;48.51;Entregue;1
+PED01157;  CAMILA ROCHA ;Brasília;DF;23/02/2025;28-02-2025;2025-02-26;TransBrasil;50.61;Entregue;4
+PED00719;Bruno Costa;Belo Horizonte;MG;27/02/2025;2025-03-01;28-02-2025;Entrega Já;47,26;ENTREGUE ;
+PED00049;Mariana Dias;Goiânia;go;2025-03-22;2025-03-27;27-03-2025;TransBrasil;53,44;ENTREGUE;3
+PED00177;  NATAN RIBEIRO ;Anápolis;GO;16-08-2025;18-08-2025;18/08/2025;Entrega Já;16.8;ENTREGUE;
+PED01044;João Lucas;Manaus;AM;18/03/2025;2025-03-24;2025-03-30;Rápido Log;58.77;Entregue;
+PED00776;Eduarda Lima;Anápolis;GO;2025-02-12;15/02/2025;2025-02-14;Rápido Log;56.8;DEVOLVIDO;
+PED01167;Isabela Santos;Porto Alegre;RS;21/07/2025;2025-07-27;26/07/2025;Correios;34,35;ENTREGUE ;3
+PED01107;Mariana Dias;porto alegre;rs;09/08/2025;2025-08-12;2025-08-12;rápido log;R$ 44.05;entregue;4
+PED00419;Isabela Santos;Fortaleza;CE;2025-07-09;2025-07-17;20-07-2025;  TRANSBRASIL ;35.25;ENTREGUE;3
+PED00482;gabriela souza;Recife;PE;2025-03-15;24-03-2025;26-03-2025;Correios;48,03;ENTREGUE;
+PED00075;Larissa Gomes;Manaus;AM;19/04/2025;24-04-2025;23-04-2025;Entrega Já;44,21;ENTREGUE ;3
+PED00198;Felipe Martins;Manaus;AM;27-03-2025;01/04/2025;2025-03-31;Entrega Já;40.91;entregue;4
+PED01034;joão lucas;anápolis;GO;2025-08-02;2025-08-07;2025-08-06;TransBrasil;26.75;ENTREGUE;3
+PED00303;ana silva;Manaus;AM;06/06/2025;2025-06-12;2025-06-12;Rápido Log;41.86;ENTREGUE ;3
+PED00786;Larissa Gomes;porto alegre;RS;30-06-2025;2025-07-05;;TransBrasil;34.41;Em Transito;
+PED00486;Felipe Martins;Brasília;DF;13/05/2025;16/05/2025;2025-05-15;Rápido Log;55,8;Entregue;
+PED00084;Natan Ribeiro;Curitiba;PR;10/03/2025;2025-03-16;2025-03-14;Correios;15.51;entregue;7
+PED00614;Hugo Pereira;Campinas;SP;2025-11-06;08-11-2025;11/11/2025;Entrega Já;45.62;ENTREGUE;1
+PED01115;ana silva;Belo Horizonte;MG;2025-05-13;15-05-2025;15/05/2025;Entrega Já;54.16;ENTREGUE;4
+PED00118;Gabriela Souza;Manaus;am;07/11/2025;2025-11-13;13/11/2025;Rápido Log;65,34;ENTREGUE ;4
+PED00860;Eduarda Lima;Manaus;AM;12/10/2025;20/10/2025;20/10/2025;TransBrasil;65.48;ENTREGUE ;4
+PED00400;  HUGO PEREIRA ;Fortaleza;ce;12/11/2025;20-11-2025;2025-11-20;TransBrasil;19,67;ENTREGUE ;4
+PED00150;Gabriela Souza;Recife;PE;21-03-2025;26/03/2025;24/03/2025;Entrega Já;19.13;Entregue;5
+PED00474;diego alves;brasília;DF;06-02-2025;2025-02-12;12-02-2025;Correios;32.59;entregue;3
+PED00014;ana silva;São Paulo;SP;13/03/2025;2025-03-16;2025-03-16;Rápido Log;40,06;Entregue;4
+PED00814;Natan Ribeiro;Porto Alegre;rs;2025-01-20;2025-01-22;;  ENTREGA JÁ ;46,26;Em Transito;
+PED00027;Natan Ribeiro;Brasília;df;04/11/2025;09-11-2025;2025-11-09;TransBrasil;42.24;Entregue;3
+PED00818;Mariana Dias;Fortaleza;CE;12/02/2025;18-02-2025;18-02-2025;rápido log;37.6;entregue;5
+PED00669;Larissa Gomes;Manaus;AM;2025-11-17;25/11/2025;2025-11-24;TransBrasil;73.17;entregue;4
+PED00915;Natan Ribeiro;Belém;PA;03/05/2025;11-05-2025;11/05/2025;TransBrasil;65,39;Entregue;4
+PED00112;Gabriela Souza;Recife;PE;2025-06-06;2025-06-15;21/06/2025;Correios;39,41;entregue;3
+PED01100;Isabela Santos;  RECIFE ;PE;2025-03-20;29-03-2025;2025-03-29;Correios;25.72;ENTREGUE;4
+PED00421;João Lucas;Manaus;AM;15/09/2025;21-09-2025;21/09/2025;Rápido Log;40,29;Entregue;
+PED00260;Bruno Costa;são paulo;SP;2025-07-20;2025-07-22;2025-07-21;Entrega Já;12.13;ENTREGUE;
+PED01074;Mariana Dias;Goiânia;GO;2025-10-17;2025-10-22;;TransBrasil;34.75;EM TRANSITO;
+PED01122;Camila Rocha;Brasília;DF;31/02/2025;2025-01-26;2025-01-30;Rápido Log;49,82;ENTREGUE;1
+PED00528;Mariana Dias;Recife;PE;2025-07-19;27-07-2025;2025-07-25;TransBrasil;39,44;ENTREGUE ;4
+PED00583;joão lucas;Curitiba;PR;29/06/2025;2025-07-05;05-07-2025;correios;20,49;ENTREGUE;4
+PED00928;Mariana Dias;  GOIÂNIA ;GO;04/05/2025;07/05/2025;2025-05-06;Rápido Log;19.73;entregue;4
+PED00160;Natan Ribeiro;  BELÉM ;PA;2025-04-26;2025-05-02;30-04-2025;Rápido Log;54,68;Entregue;4
+PED01025;Patrícia Melo;Curitiba;PR;04-08-2025;2025-08-07;05-08-2025;rápido log;59,01;ENTREGUE;4
+PED00978;Larissa Gomes;Fortaleza;CE;14-02-2025;2025-02-20;26-02-2025;rápido log;57.47;ENTREGUE ;
+PED00744;Mariana Dias;são paulo;SP;2025-01-08;2025-01-10;14/01/2025;Entrega Já;30.39;ENTREGUE ;1
+PED00015;Gabriela Souza;Porto Alegre;RS;27-03-2025;2025-04-02;31-03-2025;  CORREIOS ;22,32;entregue;4
+PED00911;Eduarda Lima;Rio de Janeiro;RJ;2025-05-23;2025-05-29;03-06-2025;Correios;16.69;Entregue;3
+PED00864;Mariana Dias;anápolis;GO;2025-01-30;04/02/2025;2025-02-02;TransBrasil;17.97;Entregue;5
+PED00689;  PATRÍCIA MELO ;Porto Alegre;RS;05-07-2025;11/07/2025;;Correios;12,55;EM TRANSITO ;
+PED00274;Natan Ribeiro;Porto Alegre;rs;12/10/2025;15-10-2025;2025-10-22;Rápido Log;13,42;ENTREGUE;2
+PED00550;Bruno Costa;  BRASÍLIA ;DF;07-07-2025;09/07/2025;2025-07-13;Entrega Já;22,46;ENTREGUE;3
+PED00348;Gabriela Souza;belém;PA;2025-05-05;2025-05-11;;Rápido Log;74.77;Em Transito;
+PED00741;Isabela Santos;Anápolis;go;02/04/2025;2025-04-07;05-04-2025;TransBrasil;47.63;entregue;
+PED00155;Felipe Martins;Curitiba;pr;2025-10-23;28-10-2025;29-10-2025;transbrasil;32.5;entregue;1
+PED00491;Camila Rocha;Recife;pe;20-11-2025;25-11-2025;2025-11-26;Entrega Já;26,63;ENTREGUE ;2
+PED00424;Hugo Pereira;Salvador;BA;2025-05-22;31-05-2025;04/06/2025;Correios;12,86;Entregue;3
+PED00983;Natan Ribeiro;Curitiba;PR;16-08-2025;18/08/2025;;Entrega Já;54.76;EM TRANSITO;
+PED00076;Bruno Costa;Porto Alegre;RS;2025-02-02;2025-02-07;08-02-2025;TransBrasil;24.58;entregue;3
+PED01081;Hugo Pereira;Salvador;ba;2025-08-31;2025-09-06;2025-09-04;Rápido Log;35.84;ENTREGUE ;5
+PED01038;Camila Rocha;Manaus;AM;31/02/2025;04-04-2025;03-04-2025;Entrega Já;48.88;Entregue;3
+PED00455;Hugo Pereira;Fortaleza;CE;10/07/2025;15-07-2025;20/07/2025;Entrega Já;29,93;ENTREGUE ;3
+PED00756;  HUGO PEREIRA ;Brasília;DF;17/10/2025;19/10/2025;18/10/2025;Entrega Já;53,09;Entregue;
+PED00876;Felipe Martins;Campinas;sp;14-07-2025;2025-07-20;2025-07-23;Correios;31.58;ENTREGUE;1
+PED01089;patrícia melo;Goiânia;GO;2025-05-17;23-05-2025;2025-05-22;Correios;47.51;ENTREGUE ;3
+PED00031;  FELIPE MARTINS ;São Paulo;São Paulo;2025-03-27;29/03/2025;;entrega já;35,78;Em Transito;
+PED01123;Hugo Pereira;Salvador;BA;2025-09-22;28-09-2025;2025-09-26;  RÁPIDO LOG ;54,29;Entregue;
+PED00225;Diego Alves;Rio de Janeiro;RJ;2025-01-31;03/02/2025;2025-02-01;Rápido Log;35,85;ENTREGUE ;
+PED00913;João Lucas;Anápolis;GO;13-09-2025;19/09/2025;17-09-2025;  CORREIOS ;48,85;Entregue;4
+PED01094;Patrícia Melo;Rio de Janeiro;RJ;31/02/2025;25-05-2025;2025-05-24;Entrega Já;40.73;ENTREGUE;
+PED00381;Felipe Martins;Porto Alegre;RS;2025-03-30;2025-04-05;2025-04-05;correios;17,12;ENTREGUE;4
+PED00633;João Lucas;Belém;pa;20-09-2025;26-09-2025;2025-09-24;Rápido Log;65.47;entregue;4
+PED01042;João Lucas;Salvador;BA;2025-09-03;2025-09-11;12-09-2025;TransBrasil;50.68;ENTREGUE;3
+PED00219;  PATRÍCIA MELO ;Recife;PE;2025-01-14;2025-01-23;21-01-2025;correios;33,34;ENTREGUE;5
+PED00080;Mariana Dias;Rio de Janeiro;rj;2025-06-15;17-06-2025;25/06/2025;entrega já;39.16;entregue;2
+PED00733;Larissa Gomes;Porto Alegre;RS;2025-01-15;17/01/2025;21-01-2025;Entrega Já;36.65;Entregue;
+PED00126;Hugo Pereira;Goiânia;go;28-04-2025;03/05/2025;;TransBrasil;39,31;EM TRANSITO;0
+PED01039;Gabriela Souza;Recife;PE;15-08-2025;24-08-2025;01/09/2025;Correios;19.36;entregue;2
+PED00214;Hugo Pereira;  CURITIBA ;PR;12-03-2025;15/03/2025;14-03-2025;Rápido Log;25.75;Entregue;4
+PED01153;Hugo Pereira;Goiânia;go;26/10/2025;01-11-2025;2025-10-31;  CORREIOS ;54,8;entregue;
+PED00972;Felipe Martins;Campinas;SP;29-07-2025;2025-08-04;03-08-2025;Correios;31,38;ENTREGUE;3
+PED00370;Diego Alves;Campinas;SP;03-02-2025;2025-02-09;2025-02-13;Correios;56.56;ENTREGUE ;3
+PED00520;diego alves;Fortaleza;ce;2025-07-14;2025-07-22;2025-07-25;TransBrasil;21.99;Entregue;2
+PED01004;Isabela Santos;Salvador;ba;05-05-2025;10/05/2025;08/05/2025;entrega já;R$ 53,04;ENTREGUE ;
+PED00999;  DIEGO ALVES ;Belém;PA;17-05-2025;25-05-2025;24-05-2025;TransBrasil;77,8;entregue;5
+PED00212;João Lucas;Anápolis;go;24-01-2025;26-01-2025;01/02/2025;Entrega Já;39.49;ENTREGUE ;2
+PED00286;João Lucas;Porto Alegre;RS;2025-05-26;28-05-2025;2025-05-27;Entrega Já;16,4;Entregue;5
+PED00096;Eduarda Lima;  CAMPINAS ;sp;13-10-2025;2025-10-18;16/10/2025;  TRANSBRASIL ;42.49;entregue;3
+PED00256;;Recife;PE;10/02/2025;2025-02-18;2025-02-16;TransBrasil;12.58;ENTREGUE ;
+PED00203;Natan Ribeiro;Porto Alegre;RS;2025-10-25;27-10-2025;;  ENTREGA JÁ ;45.97;EM TRANSITO ;
+PED01084;João Lucas;curitiba;PR;2025-03-06;12-03-2025;2025-03-12;Correios;56,94;ENTREGUE;3
+PED00651;Camila Rocha;Manaus;AM;2025-06-11;2025-06-20;2025-06-18;Correios;48.06;ENTREGUE ;4
+PED00747;ana silva;São Paulo;SP;29/03/2025;2025-03-31;02/04/2025;Entrega Já;21,63;ENTREGUE;
+PED00683;Isabela Santos;Salvador;BA;2025-08-16;24-08-2025;2025-08-25;TransBrasil;12.9;ENTREGUE;2
+PED00038;joão lucas;Porto Alegre;RS;30/04/2025;03/05/2025;01-05-2025;rápido log;54.29;entregue;4
+PED01198;Eduarda Lima;manaus;AM;2025-02-23;2025-03-04;04-03-2025;Correios;49.26;ENTREGUE;5
+PED00674;Natan Ribeiro;Rio de Janeiro;RJ;2025-02-25;2025-03-03;2025-03-02;Correios;14.14;entregue;5
+PED00095;Gabriela Souza;são paulo;sp;2025-09-16;2025-09-22;2025-09-21;correios;28.85;ENTREGUE;5
+PED00335;João Lucas;Salvador;BA;13/08/2025;2025-08-22;24-08-2025;  CORREIOS ;17.98;Entregue;3
+PED01166;  HUGO PEREIRA ;brasília;DF;28-10-2025;30/10/2025;2025-10-30;Entrega Já;55,23;Entregue;5
+PED01046;Natan Ribeiro;Campinas;SP;17/01/2025;2025-01-20;18-01-2025;Rápido Log;31.45;entregue;5
+PED00623;Diego Alves;Fortaleza;CE;2025-09-02;07/09/2025;07-09-2025;Entrega Já;40.6;entregue;4
+PED00052;Camila Rocha;Fortaleza;CE;2025-10-19;24-10-2025;24-10-2025;Entrega Já;23,86;Entregue;4
+PED00618;Hugo Pereira;brasília;DF;2025-05-07;2025-05-13;12-05-2025;Correios;53.47;Entregue;3
+PED00841;Natan Ribeiro;Belo Horizonte;MG;21-10-2025;2025-10-24;2025-10-22;rápido log;43.46;entregue;3
+PED00449;Diego Alves;Salvador;BA;12-06-2025;17-06-2025;16/06/2025;Entrega Já;52.59;ENTREGUE ;5
+PED00803;Hugo Pereira;Salvador;BA;18-05-2025;23-05-2025;2025-05-15;Entrega Já;15.04;Entregue;4
+PED00891;Ana Silva;  RIO DE JANEIRO ;Rio de Janeiro;01/05/2025;2025-05-07;06-05-2025;Correios;36.52;entregue;5
+PED00458;Hugo Pereira;  SÃO PAULO ;SP;14/01/2025;17/01/2025;2025-01-15;Rápido Log;50.68;ENTREGUE ;
+PED00417;  PATRÍCIA MELO ;Brasília;DF;07-01-2025;09-01-2025;2025-01-11;Entrega Já;48,59;Entregue;2
+PED00971;camila rocha;Goiânia;go;2025-06-13;2025-06-18;2025-06-17;TransBrasil;49,79;ENTREGUE ;4
+PED00676;Felipe Martins;São Paulo;sp;2025-06-30;05/07/2025;04/07/2025;TransBrasil;48.91;Entregue;5
+PED00436;Ana Silva;Curitiba;PR;24/02/2025;01/03/2025;28-02-2025;transbrasil;23.94;ENTREGUE;4
+PED00947;  MARIANA DIAS ;Salvador;BA;30-07-2025;2025-08-04;2025-08-03;Entrega Já;30,12;Entregue;5
+PED00605;Patrícia Melo;Anápolis;Goiás;2025-09-27;29/09/2025;2025-09-28;Entrega Já;31,53;Entregue;4
+PED00109;Isabela Santos;Belém;PA;2025-05-14;2025-05-23;2025-05-22;Correios;75.67;Entregue;5
+PED00380;Isabela Santos;Fortaleza;CE;29/07/2025;06/08/2025;07/08/2025;  TRANSBRASIL ;32.55;Entregue;
+PED00556;felipe martins;  CURITIBA ;PR;14-07-2025;2025-07-16;22-07-2025;Entrega Já;45.53;Entregue;3
+PED00451;Larissa Gomes;  FORTALEZA ;CE;18-07-2025;2025-07-24;22/07/2025;  RÁPIDO LOG ;19.24;Entregue;4
+PED00910;Hugo Pereira;  FORTALEZA ;CE;2025-07-08;14/07/2025;12/07/2025;Rápido Log;55,25;entregue;5
+PED00461;  NATAN RIBEIRO ;Rio de Janeiro;rj;02-09-2025;2025-09-07;05-09-2025;  TRANSBRASIL ;29.43;ENTREGUE;
+PED00762;Isabela Santos;Goiânia;Goiás;2025-09-24;2025-09-27;;Rápido Log;32.41;em transito;
+PED00951;Isabela Santos;Goiânia;GO;2025-10-25;2025-10-27;02-11-2025;Entrega Já;17.05;ENTREGUE;3
+PED00224;  ANA SILVA ;Fortaleza;CE;01/01/2025;10/01/2025;;  CORREIOS ;55.74;Em Transito;
+PED01086;Gabriela Souza;Brasília;df;2025-03-07;13/03/2025;2025-03-12;  CORREIOS ;50.69;Entregue;3
+PED00020;Natan Ribeiro;Porto Alegre;RS;2025-09-01;2025-09-03;02/09/2025;Entrega Já;24,86;entregue;
+PED00686;Gabriela Souza;  CURITIBA ;PR;2025-07-01;03-07-2025;2025-07-02;Entrega Já;52,73;entregue;4
+PED00589;Bruno Costa;Manaus;AM;03/04/2025;2025-04-11;19/04/2025;TransBrasil;49.15;entregue;3
+PED00560;Diego Alves;Goiânia;GO;2025-11-14;2025-11-17;;rápido log;29.02;Em Transito;
+PED00891;Ana Silva;  RIO DE JANEIRO ;Rio de Janeiro;01/05/2025;2025-05-07;06-05-2025;Correios;36.52;entregue;5
+PED00420;Bruno Costa;Salvador;BA;2025-09-27;2025-10-05;13-10-2025;TransBrasil;44.31;ENTREGUE ;2
+PED01000;Camila Rocha;Fortaleza;ce;12-10-2025;17-10-2025;2025-10-24;Entrega Já;20,56;ENTREGUE;3
+PED00960;  BRUNO COSTA ;Recife;pe;10-06-2025;2025-06-15;15-06-2025;Entrega Já;31.99;ENTREGUE;4
+PED00043;Felipe Martins;Salvador;BA;02-02-2025;2025-02-11;11-02-2025;Correios;48,89;entregue;4
+PED00475;Diego Alves;Manaus;AM;15-02-2025;23-02-2025;22/02/2025;TransBrasil;62.03;ENTREGUE;4
+PED00811;Gabriela Souza;Goiânia;Goiás;12/10/2025;2025-10-18;2025-10-18;Correios;50.05;entregue;4
+PED00759;Natan Ribeiro;Fortaleza;CE;04-09-2025;10/09/2025;08/09/2025;Rápido Log;22.55;ENTREGUE;5
+PED00367;Camila Rocha;recife;pe;31/02/2025;31/05/2025;;Correios;49,98;Em Transito;
+PED00916;Felipe Martins;Rio de Janeiro;RJ;2025-06-10;13-06-2025;2025-06-11;Rápido Log;42,61;entregue;
+PED00273;Felipe Martins;Manaus;AM;2025-01-21;27/01/2025;26-01-2025;Rápido Log;79,32;ENTREGUE ;4
+PED00799;João Lucas;Rio de Janeiro;RJ;2025-04-19;2025-04-24;2025-04-24;TransBrasil;44,01;entregue;5
+PED00905;Patrícia Melo;porto alegre;rs;19-07-2025;2025-07-25;24/07/2025;Correios;34.36;ENTREGUE ;4
+PED00591;Hugo Pereira;  FORTALEZA ;CE;2025-07-08;14-07-2025;2025-07-12;Rápido Log;19.51;entregue;
+PED01055;Eduarda Lima;Porto Alegre;rs;21-10-2025;23-10-2025;2025-10-22;Entrega Já;47,07;entregue;4
+PED00425;isabela santos;Recife;PE;2025-05-24;01-06-2025;2025-06-01;transbrasil;59.9;Entregue;5
+PED00658;Patrícia Melo;Anápolis;GO;2025-01-14;2025-01-16;2025-01-15;Entrega Já;52.85;ENTREGUE;
+PED00172;Eduarda Lima;Belo Horizonte;MG;14/10/2025;16/10/2025;16/10/2025;  ENTREGA JÁ ;17,83;ENTREGUE;3
+PED00780;Natan Ribeiro;Goiânia;GO;25-02-2025;2025-02-28;28/02/2025;Rápido Log;24,62;ENTREGUE;4
+PED00360;João Lucas;Campinas;SP;2025-04-12;18-04-2025;17-04-2025;Correios;40.97;Entregue;5
+PED00405;Bruno Costa;Anápolis;GO;2025-06-30;2025-07-06;2025-07-04;Correios;33,44;entregue;5
+PED00581;Diego Alves;Recife;PE;2025-06-10;19-06-2025;18/06/2025;Correios;43.11;entregue;3
+PED00882;Larissa Gomes;Rio de Janeiro;rj;2025-08-05;08-08-2025;2025-08-02;rápido log;22.71;ENTREGUE ;
+PED00337;Mariana Dias;Salvador;ba;2025-10-15;2025-10-20;18-10-2025;Entrega Já;46,53;Entregue;3
+PED01117;Ana Silva;recife;PE;08-03-2025;17-03-2025;2025-03-16;correios;45.88;ENTREGUE;5
+PED00573;Camila Rocha;recife;pe;24/02/2025;2025-03-02;01/03/2025;rápido log;29.43;Entregue;5
+PED00826;;  PORTO ALEGRE ;RS;2025-08-05;2025-08-10;2025-08-08;  TRANSBRASIL ;57.07;entregue;5
+PED00446;Isabela Santos;Campinas;SP;23-04-2025;28/04/2025;26-04-2025;TransBrasil;40.83;ENTREGUE;4
+PED00601;  CAMILA ROCHA ;Anápolis;GO;19-06-2025;22/06/2025;20-06-2025;  RÁPIDO LOG ;54,17;ENTREGUE ;5
+PED00640;  NATAN RIBEIRO ;Goiânia;GO;2025-11-14;2025-11-16;21-11-2025;Entrega Já;39.62;DEVOLVIDO ;
+PED00730;João Lucas;rio de janeiro;RJ;2025-07-05;2025-07-07;07-07-2025;Entrega Já;46.8;Entregue;5
+PED00672;Patrícia Melo;Porto Alegre;RS;2025-04-02;2025-04-04;03/04/2025;Entrega Já;12.04;ENTREGUE;4
+PED00488;Patrícia Melo;Anápolis;GO;2025-10-04;2025-10-07;2025-10-07;  RÁPIDO LOG ;13,74;ENTREGUE;5
+PED00300;Bruno Costa;Salvador;BA;21/06/2025;2025-06-26;25-06-2025;Entrega Já;30.57;Entregue;5
+PED00181;Eduarda Lima;Campinas;São Paulo;02/03/2025;07/03/2025;2025-03-06;TransBrasil;40.03;ENTREGUE;5
+PED00472;Larissa Gomes;Recife;pe;14-10-2025;2025-10-23;22-10-2025;Correios;43,09;entregue;
+PED00870;gabriela souza;Anápolis;go;2025-08-23;2025-08-25;2025-08-24;Entrega Já;48.94;entregue;5
+PED00265;João Lucas;  BELO HORIZONTE ;MG;17/04/2025;23/04/2025;2025-04-26;Correios;19,84;Entregue;
+PED00757;João Lucas;Belém;PA;2025-11-03;2025-11-12;11-11-2025;  CORREIOS ;47.4;entregue;4
+PED01160;Mariana Dias;Porto Alegre;RS;29-07-2025;01-08-2025;2025-07-30;Rápido Log;49,75;Devolvido;
+PED00659;Isabela Santos;Rio de Janeiro;Rio de Janeiro;23/04/2025;2025-04-28;28-04-2025;TransBrasil;33,64;ENTREGUE ;5
+PED01171;Gabriela Souza;Anápolis;GO;2025-10-28;03/11/2025;2025-11-08;Correios;59.23;Entregue;3
+PED00065;joão lucas;Goiânia;GO;2025-08-28;30-08-2025;2025-08-30;Entrega Já;33,13;ENTREGUE ;5
+PED00114;Isabela Santos;Porto Alegre;RS;2025-08-21;2025-08-26;25/08/2025;TransBrasil;53,19;entregue;5
+PED01111;Camila Rocha;Recife;PE;2025-03-24;2025-03-30;2025-04-05;Rápido Log;21.76;ENTREGUE ;2
+PED00263;Mariana Dias;São Paulo;SP;21/08/2025;2025-08-23;2025-08-22;entrega já;24,07;entregue;5
+PED00353;Diego Alves;Goiânia;GO;2025-11-02;04/11/2025;2025-11-11;entrega já;15,31;entregue;3
+PED00993;Gabriela Souza;Anápolis;GO;29-01-2025;2025-01-31;2025-01-30;Entrega Já;25,44;Entregue;5
+PED00859;Isabela Santos;Curitiba;PR;2025-07-26;29/07/2025;2025-07-27;Rápido Log;44.28;ENTREGUE ;5
+PED01057;  HUGO PEREIRA ;Belém;PA;2025-10-29;03-11-2025;2025-11-01;Entrega Já;42.35;ENTREGUE;4
+PED00229;Natan Ribeiro;campinas;sp;2025-01-08;2025-01-13;13/01/2025;TransBrasil;52.28;ENTREGUE;4
+PED00082;Gabriela Souza;Belém;PA;02/07/2025;07/07/2025;2025-07-06;Entrega Já;65,97;entregue;4
+PED00141;Camila Rocha;Curitiba;PR;03/04/2025;09-04-2025;08/04/2025;  CORREIOS ;14,52;Entregue;5
+PED00012;joão lucas;Belo Horizonte;MG;11-03-2025;2025-03-17;21/03/2025;correios;34,55;Entregue;2
+PED00908;Gabriela Souza;Belém;PA;2025-08-17;25/08/2025;;TransBrasil;61.09;em transito;
+PED00798;Natan Ribeiro;Anápolis;GO;23/06/2025;28-06-2025;26/06/2025;TransBrasil;55,33;ENTREGUE ;5
+PED00204;  FELIPE MARTINS ;Rio de Janeiro;rj;08-02-2025;14-02-2025;2025-02-05;Correios;39.41;ENTREGUE ;
+PED00872;Isabela Santos;Curitiba;PR;2025-03-04;2025-03-09;07-03-2025;TransBrasil;27,2;Entregue;5
+PED00230;Gabriela Souza;Anápolis;GO;2025-01-04;07/01/2025;05/01/2025;Rápido Log;29.03;entregue;5
+PED00311;Ana Silva;Goiânia;GO;20-08-2025;26-08-2025;2025-08-25;Correios;31.96;entregue;4
+PED00450;Isabela Santos;Salvador;BA;2025-10-28;2025-11-05;2025-11-04;transbrasil;52.05;ENTREGUE;4
+PED00918;João Lucas;Campinas;sp;23-05-2025;2025-05-25;2025-05-26;Entrega Já;48,96;ENTREGUE;3
+PED00927;Hugo Pereira;Belém;PA;2025-01-21;2025-01-26;31/01/2025;Entrega Já;70,79;entregue;2
+PED00907;  FELIPE MARTINS ;Brasília;DF;09/09/2025;2025-09-12;11/09/2025;Rápido Log;54,17;ENTREGUE;3
+PED00987;Camila Rocha;Recife;pe;2025-10-10;19/10/2025;18-10-2025;Correios;38.85;entregue;3
+PED00068;Ana Silva;Fortaleza;CE;2025-05-08;17-05-2025;2025-05-22;  CORREIOS ;19,32;entregue;3
+PED00384;João Lucas;  RECIFE ;PE;10-09-2025;2025-09-16;2025-09-23;rápido log;43.01;entregue;2
+PED01083;Ana Silva;Anápolis;go;21-11-2025;27-11-2025;29/11/2025;Correios;33.61;entregue;7
+PED01191;Hugo Pereira;Fortaleza;CE;08/03/2025;16/03/2025;16-03-2025;TransBrasil;19,05;entregue;3
+PED00572;Patrícia Melo;Fortaleza;CE;2025-02-25;2025-03-05;2025-03-06;TransBrasil;18,46;ENTREGUE;3
+PED00830;Natan Ribeiro;Rio de Janeiro;RJ;13/11/2025;19-11-2025;2025-11-19;Correios;40.18;ENTREGUE;3
+PED00745;  EDUARDA LIMA ;Belo Horizonte;MG;07/02/2025;2025-02-12;12-02-2025;TransBrasil;19.85;ENTREGUE;4
+PED00752;Camila Rocha;Rio de Janeiro;RJ;2025-04-29;2025-05-01;2025-05-01;Entrega Já;39.81;Entregue;5
+PED00416;Larissa Gomes;belo horizonte;MG;31/02/2025;27/10/2025;26-10-2025;Entrega Já;51.32;entregue;5
+PED00323;Felipe Martins;Fortaleza;CE;11-05-2025;2025-05-17;15/05/2025;Rápido Log;59,14;ENTREGUE;5
+PED00127;Natan Ribeiro;Fortaleza;CE;25-04-2025;01-05-2025;09/05/2025;Rápido Log;28.06;Entregue;2
+PED01124;Felipe Martins;Curitiba;pr;2025-05-29;2025-06-04;05-06-2025;Correios;27.41;entregue;2
+PED01095;Ana Silva;Fortaleza;CE;2025-09-17;2025-09-23;22/09/2025;Rápido Log;28.76;Entregue;5
+PED00807;Hugo Pereira;Manaus;AM;2025-04-11;20-04-2025;18-04-2025;Correios;83.4;ENTREGUE;5
+PED00466;Hugo Pereira;Manaus;AM;07/11/2025;2025-11-12;12-11-2025;Entrega Já;68.92;ENTREGUE;5
+PED00329;Hugo Pereira;Fortaleza;CE;2025-08-26;31-08-2025;2025-08-31;Entrega Já;33.46;ENTREGUE ;5
+PED00742;Diego Alves;Recife;pe;16/10/2025;2025-10-25;2025-10-25;Correios;46,12;Entregue;5
+PED00083;Eduarda Lima;Brasília;DF;09-02-2025;11/02/2025;10/02/2025;Entrega Já;19.4;ENTREGUE ;4
+PED00873;Eduarda Lima;Anápolis;Goiás;2025-01-12;14-01-2025;13/01/2025;Entrega Já;37.74;ENTREGUE ;5
+PED00986;Natan Ribeiro;Salvador;BA;2025-01-10;16/01/2025;16-01-2025;Rápido Log;29.72;ENTREGUE;
+PED01043;Gabriela Souza;Porto Alegre;RS;2025-07-27;2025-07-30;2025-07-30;Rápido Log;36,53;Entregue;5
+PED00176;Patrícia Melo;Rio de Janeiro;Rio de Janeiro;2025-04-06;2025-04-08;2025-04-09;Entrega Já;39,98;ENTREGUE ;1
+PED00406;  LARISSA GOMES ;Brasília;DF;06/11/2025;2025-11-08;2025-11-13;Entrega Já;12.76;entregue;1
+PED00946;Gabriela Souza;Belo Horizonte;MG;04/03/2025;10/03/2025;08-03-2025;Correios;40.66;entregue;5
+PED01047;Eduarda Lima;São Paulo;sp;2025-02-06;2025-02-09;08-02-2025;rápido log;40.96;entregue;4
+PED00632;Natan Ribeiro;  RECIFE ;pe;01-10-2025;2025-10-07;05/10/2025;Rápido Log;15.33;ENTREGUE;4
+PED01024;Gabriela Souza;Anápolis;GO;22/02/2025;2025-02-27;2025-02-25;TransBrasil;53.95;entregue;
+PED00143;Mariana Dias;Goiânia;go;2025-06-15;2025-06-20;20/06/2025;TransBrasil;20,9;ENTREGUE;
+PED00252;Patrícia Melo;Porto Alegre;RS;10-01-2025;2025-01-16;2025-01-19;Correios;51,64;ENTREGUE;2
+PED00580;Gabriela Souza;Brasília;DF;2025-09-06;2025-09-11;11-09-2025;transbrasil;29,75;Entregue;5
+PED01136;bruno costa;Fortaleza;CE;2025-11-04;12-11-2025;2025-11-11;TransBrasil;23.14;entregue;4
+PED00050;Hugo Pereira;Fortaleza;CE;2025-11-12;2025-11-20;22-11-2025;TransBrasil;40.66;ENTREGUE;2
+PED00169;Hugo Pereira;Manaus;AM;2025-03-08;2025-03-14;12/03/2025;  RÁPIDO LOG ;37,92;Entregue;3
+PED00164;Patrícia Melo;Anápolis;GO;2025-01-22;2025-01-28;26/01/2025;Correios;21,08;ENTREGUE;3
+PED00734;Mariana Dias;Goiânia;GO;20-05-2025;23-05-2025;;  RÁPIDO LOG ;49,27;em transito;
+PED01183;Patrícia Melo;Fortaleza;CE;2025-09-01;2025-09-06;06/09/2025;entrega já;22,74;Entregue;3
+PED00001;  ISABELA SANTOS ;anápolis;GO;30-03-2025;2025-04-01;31-03-2025;  ENTREGA JÁ ;30,37;ENTREGUE;5
+PED00431;Camila Rocha;  PORTO ALEGRE ;RS;2025-08-02;05-08-2025;2025-08-05;Rápido Log;59,6;ENTREGUE ;5
+PED00829;  DIEGO ALVES ;Rio de Janeiro;RJ;25/11/2025;2025-11-30;28-11-2025;TransBrasil;35,79;Entregue;4
+PED00805;Ana Silva;Curitiba;PR;04-02-2025;2025-02-09;08/02/2025;  TRANSBRASIL ;46,48;entregue;5
+PED00096;Eduarda Lima;  CAMPINAS ;sp;13-10-2025;2025-10-18;16/10/2025;  TRANSBRASIL ;42.49;entregue;3
+PED00414;Camila Rocha;Salvador;BA;2025-05-04;12-05-2025;2025-05-13;TransBrasil;34.8;entregue;3
+PED00973;Felipe Martins;Brasília;df;2025-11-16;2025-11-22;2025-11-24;Correios;15.32;ENTREGUE;3
+PED00357;Gabriela Souza;Manaus;AM;2025-09-10;2025-09-18;2025-09-16;TransBrasil;47,81;entregue;4
+PED01164;  MARIANA DIAS ;Belém;PA;05-02-2025;2025-02-10;10-02-2025;Entrega Já;56.93;DEVOLVIDO;
+PED00941;Natan Ribeiro;São Paulo;SP;2025-04-11;14/04/2025;14-04-2025;Rápido Log;23.02;ENTREGUE;
+PED00032;Bruno Costa;São Paulo;SP;2025-03-11;17/03/2025;2025-03-17;Correios;35.35;entregue;4
+PED00981;Natan Ribeiro;Goiânia;Goiás;2025-05-16;2025-05-21;2025-05-19;  TRANSBRASIL ;54,8;DEVOLVIDO;
+PED00783;Eduarda Lima;  BELO HORIZONTE ;mg;2025-07-18;23-07-2025;23-07-2025;TransBrasil;27.25;entregue;5
+PED00364;patrícia melo;Goiânia;GO;03/01/2025;2025-01-06;05/01/2025;Rápido Log;17.02;ENTREGUE;3
+PED00392;Patrícia Melo;Anápolis;GO;26-01-2025;31-01-2025;2025-01-29;TransBrasil;41,13;Entregue;
+PED00278;felipe martins;Salvador;BA;2025-08-05;11-08-2025;2025-08-11;Rápido Log;19.57;ENTREGUE;
+PED00569;Patrícia Melo;Campinas;SP;09-03-2025;14-03-2025;2025-03-14;TransBrasil;54,73;Entregue;
+PED00003;João Lucas;São Paulo;SP;28/09/2025;2025-10-03;02/10/2025;TransBrasil;39.01;entregue;3
+PED00698;Eduarda Lima;Fortaleza;CE;08/06/2025;14-06-2025;14/06/2025;Rápido Log;35.88;ENTREGUE ;5
+PED00443;Patrícia Melo;São Paulo;SP;17-04-2025;2025-04-19;2025-04-18;entrega já;40,97;entregue;
+PED00764;  MARIANA DIAS ;Campinas;São Paulo;2025-05-24;2025-05-29;28-05-2025;TransBrasil;37.2;ENTREGUE;5
+PED00018;Ana Silva;Belo Horizonte;MG;2025-09-30;06-10-2025;05/10/2025;Correios;55,82;Entregue;5
+PED01065;Patrícia Melo;Anápolis;GO;2025-02-07;2025-02-10;2025-02-08;rápido log;57.8;ENTREGUE;5
+PED01182;Felipe Martins;Salvador;BA;31/02/2025;26/03/2025;2025-03-26;TransBrasil;48.63;Entregue;
+PED01193;patrícia melo;belém;PA;2025-11-25;04/12/2025;2025-12-02;Correios;72,48;Entregue;5
+PED00684;joão lucas;Salvador;BA;14/02/2025;22/02/2025;2025-02-20;TransBrasil;20.65;entregue;4
+PED00055;Hugo Pereira;Curitiba;PR;18-04-2025;21-04-2025;27-04-2025;Rápido Log;22,51;Entregue;2
+PED01040;hugo pereira;São Paulo;SP;27/09/2025;03-10-2025;2025-10-05;Correios;50,44;ENTREGUE;3
+PED00430;diego alves;Campinas;SP;01-10-2025;06/10/2025;06-10-2025;TransBrasil;57.67;entregue;4
+PED00218;Diego Alves;Goiânia;GO;2025-03-17;22-03-2025;20-03-2025;TransBrasil;52.18;DEVOLVIDO;
+PED00374;Felipe Martins;Porto Alegre;RS;24-01-2025;27-01-2025;2025-01-26;Rápido Log;48.47;Entregue;5
+PED00967;Natan Ribeiro;Belém;pa;09-06-2025;2025-06-18;16/06/2025;correios;68.45;Entregue;3
+PED00005;larissa gomes;Goiânia;GO;16-04-2025;22/04/2025;25/04/2025;Correios;58.0;entregue;
+PED00967;Natan Ribeiro;Belém;pa;09-06-2025;2025-06-18;16/06/2025;correios;68.45;Entregue;3
+PED00576;Felipe Martins;Campinas;SP;2025-01-07;13/01/2025;2025-01-21;  CORREIOS ;50.32;ENTREGUE;3
+PED00192;  BRUNO COSTA ;Fortaleza;CE;2025-02-21;2025-02-26;24/02/2025;Entrega Já;17.22;Devolvido;
+PED00321;Gabriela Souza;curitiba;PR;2025-10-02;2025-10-05;06/10/2025;  RÁPIDO LOG ;59,91;ENTREGUE;2
+PED01176;João Lucas;Belo Horizonte;MG;10-05-2025;2025-05-15;13-05-2025;TransBrasil;13,11;Entregue;3
+PED00611;Larissa Gomes;  BELO HORIZONTE ;MG;31/01/2025;06/02/2025;2025-02-06;  CORREIOS ;16.73;ENTREGUE;4
+PED00569;Patrícia Melo;Campinas;SP;09-03-2025;14-03-2025;2025-03-14;TransBrasil;54,73;Entregue;
+PED00130;Larissa Gomes;Belo Horizonte;MG;2025-08-09;15-08-2025;2025-08-14;Correios;R$ 16.4;Entregue;
+PED01022;Mariana Dias;Porto Alegre;RS;13/07/2025;19/07/2025;17/07/2025;correios;41,12;ENTREGUE;4
+PED01063;isabela santos;Manaus;AM;2025-11-13;21-11-2025;2025-11-20;TransBrasil;71.92;entregue;5
+PED00736;Felipe Martins;Belo Horizonte;MG;2025-07-26;01-08-2025;2025-08-09;Correios;30.53;entregue;3
+PED00462;  FELIPE MARTINS ;  PORTO ALEGRE ;RS;2025-08-08;10/08/2025;10-08-2025;Entrega Já;18.56;entregue;4
+PED00061;Bruno Costa;Rio de Janeiro;Rio de Janeiro;2025-08-26;28-08-2025;2025-08-29;Entrega Já;20,03;ENTREGUE ;2
+PED00307;  PATRÍCIA MELO ;fortaleza;CE;2025-07-04;10-07-2025;08-07-2025;Rápido Log;32,77;Entregue;
+PED00599;  MARIANA DIAS ;Salvador;BA;2025-10-05;2025-10-10;08/10/2025;Entrega Já;17.79;entregue;4
+PED00748;Mariana Dias;São Paulo;sp;2025-10-12;2025-10-15;2025-10-13;rápido log;35,45;entregue;5
+PED01130;  ISABELA SANTOS ;  FORTALEZA ;CE;2025-03-28;2025-04-02;02-04-2025;  ENTREGA JÁ ;12,26;ENTREGUE ;4
+PED00737;  BRUNO COSTA ;Fortaleza;CE;15-07-2025;24/07/2025;22-07-2025;Correios;54,62;ENTREGUE ;4
+PED00638;Gabriela Souza;Salvador;BA;15/06/2025;20-06-2025;18/06/2025;Entrega Já;14,74;ENTREGUE;7
+PED00025;Isabela Santos;Porto Alegre;RS;23/07/2025;26-07-2025;2025-07-26;Rápido Log;39.71;ENTREGUE;5
+PED01136;bruno costa;Fortaleza;CE;2025-11-04;12-11-2025;2025-11-11;TransBrasil;23.14;entregue;4
+PED00069;Isabela Santos;São Paulo;SP;19-07-2025;24-07-2025;28-07-2025;TransBrasil;13.42;entregue;3
+PED00518;João Lucas;  BELO HORIZONTE ;mg;22-09-2025;28-09-2025;27/09/2025;Correios;16,71;ENTREGUE ;3
+PED00006;Camila Rocha;Manaus;am;2025-07-06;14/07/2025;2025-07-18;TransBrasil;40,72;Entregue;3
+PED00154;Mariana Dias;Brasília;DF;01-06-2025;04-06-2025;2025-06-02;rápido log;27.4;Entregue;
+PED00386;Diego Alves;Salvador;BA;2025-08-09;17/08/2025;24/08/2025;TransBrasil;26,75;ENTREGUE;2
+PED00765;Gabriela Souza;Rio de Janeiro;RJ;2025-08-04;2025-08-10;;Correios;26.97;Em Transito;
+PED00471;natan ribeiro;  SÃO PAULO ;SP;2025-08-21;2025-08-23;31-08-2025;Entrega Já;14.7;ENTREGUE ;
+PED00028;Felipe Martins;Anápolis;GO;2025-06-28;30/06/2025;2025-07-03;  ENTREGA JÁ ;57.55;ENTREGUE;3
+PED01084;João Lucas;curitiba;PR;2025-03-06;12-03-2025;2025-03-12;Correios;56,94;ENTREGUE;3
+PED00848;camila rocha;Manaus;AM;13/07/2025;18-07-2025;18/07/2025;Entrega Já;83.92;ENTREGUE ;4
+PED00319;Isabela Santos;belo horizonte;MG;14-09-2025;19/09/2025;27-09-2025;transbrasil;50.65;ENTREGUE ;3
+PED00017;Larissa Gomes;Recife;PE;2025-02-23;03/03/2025;;TransBrasil;15.82;EM TRANSITO;
+PED00217;Patrícia Melo;Belém;pa;20-09-2025;26-09-2025;2025-09-26;Rápido Log;73.97;ENTREGUE;4
+PED00485;Camila Rocha;Campinas;São Paulo;05/03/2025;2025-03-10;;TransBrasil;43,99;Em Transito;
+PED00992;Camila Rocha;Belo Horizonte;MG;18-03-2025;2025-03-20;;entrega já;46,94;Em Transito;
+PED00542;Hugo Pereira;Belo Horizonte;MG;01/04/2025;2025-04-03;2025-04-03;  ENTREGA JÁ ;32,59;Entregue;3
+PED00376;patrícia melo;  PORTO ALEGRE ;RS;10/03/2025;12/03/2025;2025-03-12;entrega já;42.65;entregue;0
+PED01091;Hugo Pereira;Belém;PA;12/10/2025;17-10-2025;;Entrega Já;39,36;em transito;
+PED00152;Diego Alves;Porto Alegre;RS;2025-09-15;2025-09-18;16-09-2025;Rápido Log;47,65;ENTREGUE ;5
+PED00793;Patrícia Melo;Recife;PE;2025-09-08;13-09-2025;2025-09-11;Entrega Já;32,71;ENTREGUE;4
+PED00697;Isabela Santos;Manaus;AM;26-05-2025;2025-06-04;04/06/2025;Correios;82.43;ENTREGUE ;4
+PED00247;Ana Silva;Curitiba;PR;20-04-2025;26-04-2025;02/05/2025;Correios;31,89;ENTREGUE ;2
+PED00977;  ISABELA SANTOS ;Belém;PA;14-04-2025;2025-04-22;24/04/2025;TransBrasil;45,17;ENTREGUE;
+PED00513;Ana Silva;Recife;PE;01/10/2025;2025-10-07;;rápido log;32.1;Em Transito;
+PED00943;Natan Ribeiro;brasília;df;20/11/2025;23-11-2025;22-11-2025;Rápido Log;47,77;ENTREGUE;4
+PED00332;Felipe Martins;Manaus;AM;03/06/2025;09/06/2025;09-06-2025;Rápido Log;79,4;ENTREGUE;5
+PED00517;felipe martins;Manaus;AM;22/08/2025;2025-08-27;04/09/2025;Entrega Já;58.04;ENTREGUE ;3
+PED00714;Bruno Costa;Manaus;AM;05/03/2025;13-03-2025;2025-03-11;  TRANSBRASIL ;84.88;entregue;
+PED00695;hugo pereira;porto alegre;rs;2025-09-13;2025-09-18;18/09/2025;  TRANSBRASIL ;19.86;Entregue;4
+PED00216;gabriela souza;Fortaleza;CE;2025-05-23;29/05/2025;2025-05-28;Rápido Log;34,55;entregue;5
+PED00290;Felipe Martins;Belém;PA;24-01-2025;2025-01-29;29-01-2025;Entrega Já;77.0;Entregue;
+PED00242;João Lucas;Belém;PA;2025-10-15;24/10/2025;2025-10-22;Correios;79.31;ENTREGUE ;5
+PED00625;bruno costa;campinas;SP;19-10-2025;2025-10-25;2025-10-24;Correios;43.24;ENTREGUE;7
+PED00523;Camila Rocha;Salvador;BA;04-04-2025;10-04-2025;08/04/2025;Rápido Log;17,63;ENTREGUE;5
+PED00206;Gabriela Souza;Goiânia;GO;31/02/2025;2025-09-27;2025-09-27;Rápido Log;31,47;ENTREGUE;4
+PED00608;Eduarda Lima;manaus;am;26-01-2025;2025-01-31;29/01/2025;Entrega Já;54,07;ENTREGUE ;4
+PED00444;Natan Ribeiro;  MANAUS ;AM;11-03-2025;16/03/2025;2025-03-15;Entrega Já;64.62;ENTREGUE ;5
+PED00795;Eduarda Lima;Campinas;SP;03/07/2025;05/07/2025;2025-07-05;Entrega Já;14,01;ENTREGUE ;5
+PED01072;Patrícia Melo;Curitiba;pr;2025-10-17;19/10/2025;18/10/2025;Entrega Já;59,54;entregue;4
+PED00791;Isabela Santos;Recife;PE;17-09-2025;22-09-2025;2025-09-29;Entrega Já;20.12;Entregue;1
+PED01194;Isabela Santos;Fortaleza;ce;2025-05-10;2025-05-16;17-05-2025;Rápido Log;32.93;Entregue;3
+PED00835;Larissa Gomes;Campinas;sp;2025-10-21;2025-10-26;25/10/2025;TransBrasil;51.49;ENTREGUE;4
+PED00257;Natan Ribeiro;Curitiba;PR;06/06/2025;12-06-2025;2025-06-12;Correios;14.05;Entregue;7
+PED00875;Hugo Pereira;  BELO HORIZONTE ;MG;2025-02-04;06/02/2025;05/02/2025;Entrega Já;32.0;ENTREGUE;5
+PED00098;Felipe Martins;Belo Horizonte;MG;01-08-2025;2025-08-07;07/08/2025;Correios;17.09;entregue;3
+PED00478;eduarda lima;Goiânia;GO;06/02/2025;2025-02-09;07-02-2025;rápido log;21,14;entregue;5
+PED01052;Hugo Pereira;Goiânia;go;2025-07-20;2025-07-25;30/07/2025;TransBrasil;44.75;ENTREGUE;3
+PED00853;Diego Alves;Manaus;AM;27/08/2025;2025-09-01;05/09/2025;Entrega Já;38,63;Entregue;2
+PED00507;Larissa Gomes;Salvador;ba;17-07-2025;25/07/2025;2025-07-24;transbrasil;31,73;Entregue;4
+PED00844;Larissa Gomes;  BELÉM ;PA;02/02/2025;2025-02-10;2025-02-09;TransBrasil;69,52;ENTREGUE;4
+PED00890;Larissa Gomes;Belo Horizonte;mg;2025-10-31;2025-11-02;04/11/2025;Entrega Já;23,44;ENTREGUE ;3
+PED00026;Mariana Dias;belém;PA;2025-03-26;2025-03-31;;entrega já;76.61;em transito;
+PED00539;Mariana Dias;Belo Horizonte;MG;2025-10-09;15/10/2025;14-10-2025;Correios;52,87;ENTREGUE ;5
+PED01105;Natan Ribeiro;Recife;PE;2025-01-08;13/01/2025;17-01-2025;Entrega Já;30.51;Entregue;3
+PED00548;Hugo Pereira;Manaus;AM;2025-05-25;2025-06-03;2025-06-02;correios;82.53;Entregue;4
+PED01172;Eduarda Lima;Curitiba;PR;2025-10-09;2025-10-15;13-10-2025;Correios;16.72;ENTREGUE;3
+PED00024;Ana Silva;Goiânia;GO;2025-10-22;24-10-2025;28/10/2025;Entrega Já;24,44;Devolvido;
+PED00352;Felipe Martins;Rio de Janeiro;rj;12-04-2025;2025-04-14;2025-04-14;Entrega Já;13,27;ENTREGUE;5
+PED00429;Gabriela Souza;Brasília;DF;2025-06-27;2025-06-30;28/06/2025;Rápido Log;18,55;ENTREGUE ;5
+PED00174;Hugo Pereira;Fortaleza;CE;2025-11-25;2025-12-01;01/12/2025;Rápido Log;24.12;ENTREGUE ;
+PED00530;Natan Ribeiro;rio de janeiro;RJ;01/11/2025;2025-11-06;06/11/2025;transbrasil;19.81;ENTREGUE ;5
+PED00322;Patrícia Melo;Goiânia;Goiás;16-03-2025;22/03/2025;20-03-2025;Correios;47.05;ENTREGUE;
+PED00842;  PATRÍCIA MELO ;  RECIFE ;PE;2025-08-25;31-08-2025;2025-08-31;Rápido Log;20.85;entregue;4
+PED01185;Hugo Pereira;Salvador;BA;03-11-2025;12/11/2025;2025-11-12;Correios;44.05;entregue;
+PED00964;Larissa Gomes;Recife;pe;26-02-2025;2025-03-07;06/03/2025;Correios;47.77;Entregue;4
+PED00585;  CAMILA ROCHA ;Salvador;BA;22/08/2025;2025-08-31;04-09-2025;Correios;51,83;ENTREGUE ;
+PED00362;Mariana Dias;Porto Alegre;rs;09/03/2025;2025-03-11;2025-03-10;entrega já;26,65;entregue;5
+PED00439;hugo pereira;São Paulo;SP;20-01-2025;2025-01-23;21-01-2025;rápido log;29,64;ENTREGUE ;5
+PED01134;Camila Rocha;Recife;PE;2025-06-28;2025-07-04;2025-07-03;Rápido Log;50,27;Entregue;5
+PED00445;Isabela Santos;Belo Horizonte;MG;08-10-2025;2025-10-13;18/10/2025;TransBrasil;43.29;ENTREGUE;dez
+PED00838;Patrícia Melo;  BRASÍLIA ;DF;2025-10-25;27-10-2025;27/10/2025;Entrega Já;36,39;Entregue;3
+PED01126;larissa gomes;Manaus;AM;2025-08-26;03/09/2025;2025-09-02;TransBrasil;47.39;Entregue;5
+PED00168;Isabela Santos;Curitiba;pr;2025-10-05;10/10/2025;;TransBrasil;40.6;Em Transito;
+PED00426;João Lucas;Anápolis;GO;31/02/2025;2025-03-15;13-03-2025;rápido log;55,64;ENTREGUE ;5
+PED00045;Natan Ribeiro;Recife;pe;2025-07-05;2025-07-13;2025-07-21;TransBrasil;28.46;Entregue;3
+PED00700;Felipe Martins;Salvador;BA;12/02/2025;2025-02-17;2025-02-18;entrega já;40.58;Entregue;3
+PED00327;Bruno Costa;Belém;PA;2025-10-29;06-11-2025;05-11-2025;  TRANSBRASIL ;80.51;Entregue;
+PED01027;  ANA SILVA ;  BELO HORIZONTE ;MG;19/01/2025;22-01-2025;21/01/2025;Rápido Log;49,45;entregue;5
+PED00588;  BRUNO COSTA ;Curitiba;PR;04-06-2025;2025-06-10;08-06-2025;  CORREIOS ;57,0;entregue;5
+PED00432;Ana Silva;Goiânia;go;27/01/2025;2025-02-01;01/02/2025;TransBrasil;R$ 43,1;Entregue;
+PED00375;Bruno Costa;Manaus;AM;26-07-2025;2025-08-03;02-08-2025;TransBrasil;74.65;ENTREGUE;5
+PED00146;Diego Alves;porto alegre;RS;07/05/2025;2025-05-09;08-05-2025;Entrega Já;28.75;ENTREGUE ;5
+PED00401;Larissa Gomes;Belém;pa;2025-06-10;2025-06-18;2025-06-16;TransBrasil;62.39;Entregue;5
+PED01165;Eduarda Lima;Anápolis;GO;08/08/2025;2025-08-11;2025-08-10;Rápido Log;59.65;ENTREGUE ;5
+PED00190;Felipe Martins;Curitiba;PR;2025-08-01;2025-08-07;2025-08-05;Correios;36,59;entregue;5
+PED00847;Diego Alves;Rio de Janeiro;RJ;2025-05-02;05-05-2025;04/05/2025;Rápido Log;28.5;Entregue;4
+PED00227;Eduarda Lima;Brasília;DF;2025-05-17;23-05-2025;2025-05-23;Correios;52.31;ENTREGUE;4
+PED00347;Camila Rocha;  SÃO PAULO ;SP;2025-08-30;01/09/2025;2025-09-05;  ENTREGA JÁ ;56,22;entregue;3
+PED00166;João Lucas;Campinas;São Paulo;25-06-2025;28/06/2025;26-06-2025;Rápido Log;40.12;entregue;5
+PED00093;Larissa Gomes;Rio de Janeiro;Rio de Janeiro;2025-11-20;25-11-2025;2025-11-23;TransBrasil;21,94;Entregue;4
+PED00138;Isabela Santos;  RECIFE ;PE;2025-10-04;2025-10-12;11/10/2025;TransBrasil;35.17;entregue;4
+PED00962;Patrícia Melo;Salvador;ba;20/02/2025;2025-03-01;2025-02-28;Correios;34.58;Entregue;3
+PED01125;Mariana Dias;Curitiba;PR;27-11-2025;02/12/2025;10/12/2025;  TRANSBRASIL ;32,49;entregue;3
+PED00592;Camila Rocha;Manaus;AM;2025-07-14;2025-07-23;23/07/2025;Correios;68,1;ENTREGUE ;5
+PED00040;bruno costa;Belo Horizonte;MG;2025-08-19;2025-08-25;2025-08-31;Correios;20.28;entregue;3
+PED00310;Mariana Dias;Porto Alegre;RS;20-08-2025;26-08-2025;2025-09-03;Correios;42,41;ENTREGUE;3
+PED01050;  HUGO PEREIRA ;Campinas;SP;21/06/2025;2025-06-24;23-06-2025;Rápido Log;28.72;Entregue;5
+PED00655;Ana Silva;  BRASÍLIA ;DF;10/04/2025;13/04/2025;2025-04-13;  RÁPIDO LOG ;22.18;ENTREGUE ;5
+PED00231;Mariana Dias;Belém;PA;31/02/2025;20/07/2025;2025-07-18;Rápido Log;42.96;entregue;3
+PED00679;Diego Alves;belo horizonte;MG;2025-06-20;2025-06-23;21/06/2025;Rápido Log;52.81;entregue;5
+PED00493;Isabela Santos;curitiba;pr;2025-03-15;2025-03-20;2025-03-18;TransBrasil;43.37;ENTREGUE ;5
+PED00769;Isabela Santos;Anápolis;go;2025-06-24;2025-06-30;06-07-2025;Correios;39.84;Entregue;3
+PED00524;  DIEGO ALVES ;  GOIÂNIA ;GO;2025-02-10;2025-02-12;2025-02-11;Entrega Já;45.88;Entregue;5
+PED00613;Ana Silva;Anápolis;GO;18-08-2025;2025-08-24;01/09/2025;correios;12,3;entregue;3
+PED00851;Hugo Pereira;Brasília;df;2025-07-16;2025-07-22;2025-07-20;Correios;15.48;ENTREGUE ;4
+PED01192;Patrícia Melo;recife;pe;2025-09-07;2025-09-15;15/09/2025;TransBrasil;45,96;ENTREGUE ;5
+PED00481;Patrícia Melo;Salvador;ba;2025-07-15;20/07/2025;20/07/2025;Entrega Já;53.9;Entregue;4
+PED00105;Larissa Gomes;belém;pa;2025-05-30;08/06/2025;11/06/2025;Correios;83,45;ENTREGUE;
+PED00969;Felipe Martins;Fortaleza;ce;26-04-2025;02/05/2025;2025-05-01;Rápido Log;46,46;ENTREGUE ;5
+PED00782;Felipe Martins;Brasília;df;2025-05-01;2025-05-06;04-05-2025;  TRANSBRASIL ;56.61;ENTREGUE;4
+PED00343;Eduarda Lima;Anápolis;go;2025-02-01;07-02-2025;06-02-2025;Correios;34,4;Entregue;4
+PED00597;Felipe Martins;Belo Horizonte;MG;26-07-2025;2025-07-29;29/07/2025;Rápido Log;56,8;ENTREGUE ;4
+PED00693;Camila Rocha;Campinas;SP;18-11-2025;24/11/2025;24/11/2025;Correios;52,51;ENTREGUE;4
+PED00143;Mariana Dias;Goiânia;go;2025-06-15;2025-06-20;;TransBrasil;20,9;EM TRANSITO;
+PED00703;Natan Ribeiro;Anápolis;GO;2025-10-24;26/10/2025;30-10-2025;Entrega Já;54,72;Entregue;2
+PED00004;Eduarda Lima;Belo Horizonte;MG;13/10/2025;16-10-2025;2025-10-15;Rápido Log;12,02;ENTREGUE;5
+PED00851;Hugo Pereira;Brasília;df;2025-07-16;2025-07-22;2025-07-20;Correios;15.48;ENTREGUE ;4
+PED01100;Isabela Santos;  RECIFE ;PE;2025-03-20;29-03-2025;2025-03-29;Correios;25.72;ENTREGUE;4
+PED01168;Mariana Dias;Porto Alegre;rs;06-08-2025;2025-08-12;10-08-2025;Correios;13,69;ENTREGUE ;
+PED00120;Patrícia Melo;  PORTO ALEGRE ;RS;2025-03-08;2025-03-13;12-03-2025;TransBrasil;41.08;Entregue;4
+PED00989;Bruno Costa;Fortaleza;CE;15/06/2025;2025-06-24;2025-06-30;Correios;21,72;ENTREGUE;3
+PED00586;  FELIPE MARTINS ;  FORTALEZA ;ce;2025-09-18;2025-09-26;2025-09-29;TransBrasil;14,59;ENTREGUE;-1
+PED00473;  HUGO PEREIRA ;Manaus;AM;05/01/2025;14/01/2025;2025-01-13;Correios;74,79;ENTREGUE;0
+PED00395;Patrícia Melo;  RIO DE JANEIRO ;RJ;23/04/2025;29-04-2025;29-04-2025;correios;32.06;ENTREGUE ;3
+PED00900;Natan Ribeiro;São Paulo;SP;2025-02-20;26/02/2025;25/02/2025;Correios;35.6;ENTREGUE ;
+PED00423;Natan Ribeiro;Porto Alegre;RS;24/09/2025;29/09/2025;28-09-2025;TransBrasil;29.72;entregue;4
+PED00949;Patrícia Melo;Rio de Janeiro;RJ;2025-10-01;2025-10-03;2025-10-02;Entrega Já;51,32;Entregue;3
+PED00545;;Salvador;BA;21/04/2025;2025-04-26;2025-04-25;entrega já;46.68;ENTREGUE;5
+PED01173;Felipe Martins;Fortaleza;CE;30-05-2025;07-06-2025;07-06-2025;TransBrasil;30.08;ENTREGUE ;5
+PED00402;Bruno Costa;Porto Alegre;RS;2025-02-22;24-02-2025;23-02-2025;Entrega Já;42.88;Entregue;4
+PED00761;Gabriela Souza;Brasília;df;05/05/2025;11/05/2025;2025-05-09;Correios;53,44;ENTREGUE ;5
+PED00671;Camila Rocha;Rio de Janeiro;rj;2025-04-29;04-05-2025;03-05-2025;TransBrasil;21.24;ENTREGUE;4
+PED00824;hugo pereira;Belo Horizonte;mg;26-04-2025;29/04/2025;29-04-2025;Rápido Log;47,71;entregue;5
+PED01158;  ISABELA SANTOS ;Fortaleza;CE;02/08/2025;08-08-2025;2025-08-07;Rápido Log;31.28;ENTREGUE;5
+PED00117;Isabela Santos;Belo Horizonte;MG;10-07-2025;2025-07-13;2025-07-11;Rápido Log;37.82;ENTREGUE ;4
+PED00781;  NATAN RIBEIRO ;Anápolis;go;2025-08-15;2025-08-17;23/08/2025;Entrega Já;49.77;Entregue;2
+PED00944;Eduarda Lima;Anápolis;GO;27-10-2025;2025-11-02;2025-11-01;Correios;58.38;ENTREGUE;
+PED00777;João Lucas;Curitiba;PR;06-04-2025;09/04/2025;2025-04-08;Rápido Log;59,12;entregue;
+PED01008;Camila Rocha;Brasília;DF;26/06/2025;01-07-2025;07/07/2025;TransBrasil;56.43;entregue;2
+PED00249;Eduarda Lima;Fortaleza;CE;2025-10-29;2025-11-04;04/11/2025;Rápido Log;43.71;entregue;5
+PED01056;Isabela Santos;  FORTALEZA ;CE;2025-07-11;16-07-2025;2025-07-16;Entrega Já;29.4;ENTREGUE ;5
+PED01131;Ana Silva;Porto Alegre;rs;2025-06-22;2025-06-28;2025-06-29;Correios;24.72;DEVOLVIDO;
+PED00919;Isabela Santos;  PORTO ALEGRE ;RS;2025-03-07;2025-03-12;10/03/2025;TransBrasil;19.27;Entregue;0
+PED00708;  ISABELA SANTOS ;Brasília;df;06/01/2025;09/01/2025;2025-01-07;Rápido Log;12,76;ENTREGUE;5
+PED01149;João Lucas;Recife;PE;29/01/2025;04/02/2025;2025-02-04;Rápido Log;52.59;Entregue;4
+PED00772;Felipe Martins;São Paulo;SP;31/02/2025;2025-07-21;21/07/2025;  RÁPIDO LOG ;51,81;entregue;5
+PED00722;  EDUARDA LIMA ;Manaus;AM;2025-11-06;2025-11-15;15/11/2025;Correios;51.48;Devolvido;
+PED00867;João Lucas;Recife;pe;13/05/2025;18/05/2025;20/05/2025;Entrega Já;54.3;ENTREGUE ;dez
+PED00129;  FELIPE MARTINS ;  SALVADOR ;BA;12/08/2025;21-08-2025;2025-08-19;  CORREIOS ;58.42;entregue;4
+PED00435;Gabriela Souza;  GOIÂNIA ;go;2025-07-09;15-07-2025;2025-07-21;Correios;22,08;Entregue;2
+PED00540;joão lucas;Anápolis;GO;2025-10-24;2025-10-29;2025-10-28;transbrasil;49.45;Entregue;3
+PED01139;  GABRIELA SOUZA ;Anápolis;GO;06/04/2025;2025-04-11;2025-04-09;TransBrasil;54,1;Entregue;5
+PED00366;Eduarda Lima;Fortaleza;CE;19/04/2025;28-04-2025;30/04/2025;Correios;49,56;entregue;1
+PED00932;Ana Silva;São Paulo;São Paulo;2025-03-23;2025-03-26;2025-03-25;Rápido Log;17,86;ENTREGUE;5
+PED00496;Ana Silva;Campinas;SP;30/01/2025;2025-02-04;;TransBrasil;25.6;EM TRANSITO;
+PED01096;diego alves;Salvador;BA;2025-02-01;2025-02-09;2025-02-09;TransBrasil;13.94;ENTREGUE;5
+PED00629;  PATRÍCIA MELO ;Fortaleza;ce;2025-07-18;2025-07-27;28/07/2025;  CORREIOS ;51,59;DEVOLVIDO ;
+PED00884;Mariana Dias;Belém;PA;2025-03-24;01-04-2025;2025-04-01;TransBrasil;65.11;ENTREGUE ;4
+PED01097;Diego Alves;Campinas;SP;2025-04-03;2025-04-08;07/04/2025;TransBrasil;40.8;ENTREGUE ;4
+PED00718;Hugo Pereira;Salvador;BA;10-10-2025;18-10-2025;17-10-2025;TransBrasil;57.86;ENTREGUE ;4
+PED00081;Larissa Gomes;Brasília;DF;2025-11-11;2025-11-13;2025-11-13;Entrega Já;25,35;ENTREGUE;-1
+PED01133;natan ribeiro;São Paulo;SP;01-01-2025;03-01-2025;2025-01-07;Entrega Já;58.45;Entregue;3
+PED00516;mariana dias;Porto Alegre;RS;23-05-2025;2025-05-26;25/05/2025;rápido log;30.78;ENTREGUE;4
+PED00163;Bruno Costa;São Paulo;sp;2025-09-13;2025-09-18;18-09-2025;TransBrasil;33,5;ENTREGUE;5
+PED00205;Bruno Costa;rio de janeiro;RJ;2025-02-24;26-02-2025;2025-02-26;entrega já;12.14;ENTREGUE;
+PED00170;Camila Rocha;Belém;PA;04-01-2025;09/01/2025;09/01/2025;Entrega Já;47.61;ENTREGUE ;5
+PED00298;Ana Silva;São Paulo;SP;02-03-2025;07-03-2025;05-03-2025;TransBrasil;47.89;ENTREGUE;4
+PED00280;gabriela souza;Brasília;df;2025-09-19;2025-09-25;23/09/2025;Correios;32,11;ENTREGUE;4
+PED00072;Hugo Pereira;Curitiba;PR;2025-10-14;2025-10-20;2025-10-23;Correios;53,97;ENTREGUE ;3
+PED00349;  HUGO PEREIRA ;  BELÉM ;PA;2025-06-21;30-06-2025;2025-06-30;Correios;69.42;ENTREGUE ;3
+PED00575;João Lucas;São Paulo;SP;2025-09-18;23-09-2025;26/09/2025;TransBrasil;22,81;ENTREGUE ;2
+PED00974;Felipe Martins;Porto Alegre;RS;2025-05-03;09-05-2025;08/05/2025;Correios;53,68;entregue;5
+PED00185;  DIEGO ALVES ;campinas;sp;04/09/2025;06-09-2025;05-09-2025;Entrega Já;26,75;Entregue;
+PED00427;Felipe Martins;Manaus;AM;2025-03-29;03/04/2025;2025-04-02;Entrega Já;39.5;ENTREGUE ;5
+PED00531;Camila Rocha;Goiânia;Goiás;2025-06-13;2025-06-18;2025-06-24;TransBrasil;43.34;Entregue;3
+PED00285;Mariana Dias;Salvador;BA;24-06-2025;2025-06-30;28-06-2025;rápido log;13.72;ENTREGUE ;5
+PED00289;Mariana Dias;Manaus;AM;11/04/2025;2025-04-17;17/04/2025;Rápido Log;83,79;Devolvido;
+PED01035;Bruno Costa;Manaus;AM;2025-03-19;2025-03-25;2025-03-25;rápido log;44.07;entregue;4
+PED00739;Camila Rocha;Belém;PA;2025-03-25;2025-04-02;2025-04-04;  TRANSBRASIL ;37.6;ENTREGUE ;3
+PED00062;Natan Ribeiro;Fortaleza;ce;08-02-2025;17-02-2025;2025-02-17;Correios;21.02;Entregue;5
+PED00966;Patrícia Melo;Curitiba;PR;16-01-2025;2025-01-21;2025-01-19;TransBrasil;24.51;Entregue;5
+PED00934;Hugo Pereira;  GOIÂNIA ;GO;10-06-2025;15-06-2025;15-06-2025;TransBrasil;19.48;ENTREGUE ;
+PED00317;diego alves;Anápolis;Goiás;09/09/2025;12/09/2025;11-09-2025;Rápido Log;47.27;entregue;
+PED00985;Hugo Pereira;Goiânia;GO;19-08-2025;22/08/2025;2025-08-22;Rápido Log;25,77;Entregue;5
+PED01110;Diego Alves;Belo Horizonte;MG;21-09-2025;2025-09-27;2025-09-25;Correios;12.02;Entregue;5
+PED00139;Natan Ribeiro;  RIO DE JANEIRO ;RJ;05/09/2025;2025-09-07;2025-09-06;Entrega Já;34.2;ENTREGUE;5
+PED00825;Mariana Dias;Brasília;DF;2025-01-15;21-01-2025;2025-01-20;Correios;21,28;Entregue;5
+PED00761;Gabriela Souza;Brasília;df;05/05/2025;11/05/2025;2025-05-09;Correios;53,44;ENTREGUE ;5
+PED00162;  BRUNO COSTA ;Curitiba;PR;01/03/2025;06-03-2025;06-03-2025;  TRANSBRASIL ;59.78;DEVOLVIDO ;
+PED00128;Bruno Costa;Porto Alegre;RS;2025-07-12;17-07-2025;16/07/2025;transbrasil;57.37;ENTREGUE;4
+PED00476;Eduarda Lima;Curitiba;PR;2025-07-06;2025-07-11;2025-07-12;TransBrasil;29,01;ENTREGUE ;3
+PED01010;Ana Silva;Salvador;BA;12-09-2025;2025-09-18;18-09-2025;Rápido Log;13.34;Entregue;
+PED00677;João Lucas;rio de janeiro;Rio de Janeiro;2025-07-10;2025-07-16;2025-07-14;Correios;59,69;entregue;5
+PED00386;Diego Alves;Salvador;BA;2025-08-09;17/08/2025;24/08/2025;TransBrasil;26,75;ENTREGUE;2
+PED01121;Gabriela Souza;Curitiba;PR;02/08/2025;04/08/2025;2025-08-03;Entrega Já;12,19;entregue;
+PED00316;Camila Rocha;  FORTALEZA ;CE;02/10/2025;08/10/2025;2025-10-08;Rápido Log;50.41;ENTREGUE;5
+PED00711;Patrícia Melo;Salvador;BA;2025-06-27;03-07-2025;2025-07-01;Rápido Log;35.71;entregue;4
+PED00936;Eduarda Lima;Recife;PE;2025-05-19;2025-05-24;2025-05-23;Entrega Já;15.89;ENTREGUE;5
+PED00404;Mariana Dias;Anápolis;GO;09/03/2025;15/03/2025;2025-03-13;Correios;44.06;ENTREGUE;3
+PED00079;Mariana Dias;Campinas;SP;2025-06-18;2025-06-21;20-06-2025;Rápido Log;26,57;ENTREGUE ;
+PED00067;Camila Rocha;  MANAUS ;AM;2025-02-11;19-02-2025;24-02-2025;TransBrasil;41.41;ENTREGUE;3
+PED01059;Patrícia Melo;São Paulo;SP;2025-01-22;24-01-2025;24/01/2025;Entrega Já;40.19;Entregue;5
+PED00692;Isabela Santos;  PORTO ALEGRE ;rs;2025-06-22;2025-06-24;2025-06-23;Entrega Já;43,0;entregue;5
+PED00923;Natan Ribeiro;Campinas;SP;2025-09-27;2025-10-02;2025-10-02;TransBrasil;29,78;ENTREGUE;
+PED00187;Patrícia Melo;Goiânia;GO;04/08/2025;2025-08-07;05/08/2025;Rápido Log;52.12;ENTREGUE;4
+PED00341;  GABRIELA SOUZA ;Belém;PA;04/09/2025;09-09-2025;;  ENTREGA JÁ ;48.31;EM TRANSITO ;
+PED00371;Mariana Dias;Recife;PE;2025-09-17;26/09/2025;27/09/2025;Correios;23,41;entregue;3
+PED01093;Natan Ribeiro;Goiânia;GO;2025-05-14;19-05-2025;17/05/2025;TransBrasil;54.75;ENTREGUE;4
+PED00554;Bruno Costa;anápolis;GO;2025-03-02;2025-03-07;13/03/2025;TransBrasil;23,98;ENTREGUE ;1
+PED00509;Mariana Dias;Brasília;DF;04-05-2025;06/05/2025;;Entrega Já;25.43;Em Transito;7
+PED00487;Bruno Costa;Fortaleza;CE;17-02-2025;22/02/2025;22-02-2025;Entrega Já;22.67;entregue;4
+PED00675;Diego Alves;Goiânia;go;10-03-2025;16/03/2025;2025-03-18;Correios;17,54;ENTREGUE;2
+PED00373;Isabela Santos;Brasília;DF;2025-05-17;2025-05-20;2025-05-18;Rápido Log;40.52;Entregue;5
+PED00137;Larissa Gomes;Manaus;am;11-09-2025;20-09-2025;28/09/2025;Correios;80,67;Entregue;1
+PED00505;Hugo Pereira;Brasília;DF;2025-11-05;10/11/2025;09/11/2025;TransBrasil;27,73;ENTREGUE;5
+PED01177;Patrícia Melo;Recife;pe;23/01/2025;29-01-2025;2025-01-27;Rápido Log;20.71;ENTREGUE;5
+PED01082;João Lucas;Fortaleza;CE;06-05-2025;15-05-2025;2025-05-18;  CORREIOS ;55.14;ENTREGUE;3
+PED00869;Hugo Pereira;Rio de Janeiro;Rio de Janeiro;2025-06-05;08/06/2025;08-06-2025;Rápido Log;55,41;ENTREGUE;5
+PED00254;Diego Alves;Fortaleza;CE;03/02/2025;2025-02-11;;TransBrasil;26,37;EM TRANSITO;
+PED00413;larissa gomes;Anápolis;GO;20/08/2025;25/08/2025;2025-08-23;TransBrasil;12,04;Entregue;4
+PED00970;Larissa Gomes;Campinas;sp;27/01/2025;01-02-2025;2025-02-03;transbrasil;30,47;ENTREGUE ;3
+PED00183;Isabela Santos;Recife;PE;2025-05-31;08-06-2025;2025-06-11;  TRANSBRASIL ;48,29;ENTREGUE;3
+PED00941;Natan Ribeiro;São Paulo;SP;2025-04-11;14/04/2025;;Rápido Log;23.02;em transito;
+PED00457;Felipe Martins;Belo Horizonte;MG;22/06/2025;25-06-2025;;Rápido Log;25.07;EM TRANSITO;
+PED00131;Hugo Pereira;Belo Horizonte;MG;27-02-2025;2025-03-02;2025-02-28;Rápido Log;53.44;ENTREGUE ;4
+PED00394;Eduarda Lima;Salvador;ba;29/07/2025;2025-08-06;06-08-2025;TransBrasil;59.86;entregue;4
+PED00244;Larissa Gomes;Salvador;BA;2025-09-26;2025-10-02;2025-10-02;Rápido Log;49,65;entregue;4
+PED01062;João Lucas;campinas;SP;26-11-2025;29-11-2025;2025-11-27;  RÁPIDO LOG ;16.71;ENTREGUE ;
+PED00470;  HUGO PEREIRA ;Curitiba;PR;01-07-2025;2025-07-04;03/07/2025;Rápido Log;22.84;entregue;5
+PED00051;Larissa Gomes;Goiânia;GO;12-02-2025;2025-02-15;2025-02-17;Rápido Log;22,51;ENTREGUE;3
+PED00415;João Lucas;Manaus;AM;13/08/2025;19/08/2025;17/08/2025;Rápido Log;68,33;ENTREGUE;5
+PED00046;Natan Ribeiro;Recife;PE;2025-08-14;2025-08-20;20-08-2025;Rápido Log;28,29;Entregue;4
+PED00158;Ana Silva;  PORTO ALEGRE ;RS;29/06/2025;2025-07-05;11/07/2025;Correios;24.06;ENTREGUE;1
+PED00942;Gabriela Souza;Recife;PE;2025-11-14;2025-11-19;19-11-2025;Entrega Já;27.49;ENTREGUE;
+PED00510;Gabriela Souza;Goiânia;go;10/06/2025;12/06/2025;2025-06-18;Entrega Já;59,73;ENTREGUE ;
+PED00330;Diego Alves;Belo Horizonte;MG;11/01/2025;2025-01-13;13-01-2025;Entrega Já;34,76;entregue;5
+PED00779;Gabriela Souza;Recife;PE;2025-05-08;14/05/2025;13-05-2025;Rápido Log;59.58;ENTREGUE;
+PED00789;eduarda lima;São Paulo;SP;16/02/2025;18-02-2025;17-02-2025;Entrega Já;47,39;entregue;3
+PED00074;Isabela Santos;Anápolis;GO;2025-04-07;13/04/2025;;Correios;58,4;Em Transito;
+PED01020;Eduarda Lima;Belém;PA;22-08-2025;2025-08-31;30/08/2025;  CORREIOS ;61.92;entregue;5
+PED00931;Camila Rocha;fortaleza;CE;2025-05-19;28/05/2025;29-05-2025;Correios;29.16;entregue;3
+PED01108;Natan Ribeiro;porto alegre;rs;2025-07-12;17/07/2025;15-07-2025;TransBrasil;20.29;ENTREGUE ;
+PED00821;Mariana Dias;Salvador;BA;2025-03-31;2025-04-09;08/04/2025;correios;53.87;entregue;
+PED00441;Felipe Martins;Campinas;SP;09-04-2025;2025-04-11;15-04-2025;Entrega Já;52.17;Entregue;3
+PED00593;Bruno Costa;Belém;PA;2025-06-02;11/06/2025;17/06/2025;  CORREIOS ;39,35;Entregue;
+PED00111;Hugo Pereira;Curitiba;PR;2025-05-11;2025-05-17;2025-05-16;Correios;48,46;ENTREGUE;
+PED01032;  JOÃO LUCAS ;Porto Alegre;RS;2025-01-13;19-01-2025;2025-01-17;Correios;52.63;ENTREGUE ;3
+PED01184;  ISABELA SANTOS ;Salvador;BA;01/06/2025;09-06-2025;2025-06-08;transbrasil;42.46;Entregue;
+PED00938;Hugo Pereira;Brasília;DF;17/10/2025;22/10/2025;2025-10-21;  TRANSBRASIL ;13,18;Entregue;3
+PED00165;Gabriela Souza;Manaus;am;31/02/2025;12/10/2025;12/10/2025;Rápido Log;54.26;ENTREGUE;4
+PED00210;camila rocha;Fortaleza;CE;02/07/2025;07/07/2025;;Entrega Já;50.38;em transito;
+PED00716;Gabriela Souza;Goiânia;GO;12-04-2025;17/04/2025;15-04-2025;TransBrasil;52,23;ENTREGUE;5
+PED00594;Felipe Martins;Rio de Janeiro;RJ;27/01/2025;29-01-2025;29-01-2025;Entrega Já;40,09;entregue;5
+PED00135;Mariana Dias;Campinas;São Paulo;2025-11-26;29/11/2025;2025-11-28;Rápido Log;46.99;ENTREGUE ;5
+PED00350;Mariana Dias;São Paulo;SP;2025-03-31;03/04/2025;;  RÁPIDO LOG ;37.41;EM TRANSITO;
+PED01085;Hugo Pereira;Manaus;AM;2025-05-31;08/06/2025;2025-06-07;TransBrasil;70.51;ENTREGUE ;
+PED01138;Larissa Gomes;recife;PE;2025-11-25;2025-12-03;2025-12-03;TransBrasil;R$ 24,4;Entregue;
+PED00965;Camila Rocha;Belo Horizonte;MG;15-09-2025;21/09/2025;20/09/2025;  CORREIOS ;49.89;entregue;5
+PED00463;Diego Alves;São Paulo;sp;2025-08-11;13-08-2025;12-08-2025;Entrega Já;21.73;ENTREGUE;4
+PED00775;Hugo Pereira;Fortaleza;ce;2025-10-11;17/10/2025;2025-10-17;Rápido Log;40,65;entregue;5
+PED00738;Gabriela Souza;Anápolis;go;2025-04-24;30-04-2025;2025-04-30;Correios;57,46;entregue;4
+PED00600;diego alves;Manaus;AM;2025-05-08;13/05/2025;2025-05-12;Entrega Já;39.95;Entregue;5
+PED00512;Felipe Martins;Manaus;AM;2025-10-20;25/10/2025;25-10-2025;entrega já;39.06;Entregue;5
+PED00365;Patrícia Melo;Brasília;DF;13-10-2025;2025-10-19;19/10/2025;Correios;48.15;Entregue;5
+PED00058;Bruno Costa;Brasília;DF;2025-04-14;2025-04-16;17-04-2025;entrega já;23.04;Entregue;1
+PED00816;Patrícia Melo;Campinas;SP;2025-08-27;30-08-2025;29/08/2025;Rápido Log;32.38;ENTREGUE ;5
+PED00862;João Lucas;Fortaleza;CE;14-09-2025;19/09/2025;2025-09-19;  ENTREGA JÁ ;37,79;Entregue;4
+PED01112;Mariana Dias;brasília;DF;20-07-2025;2025-07-26;2025-07-26;correios;55.13;Entregue;3
+PED00578;camila rocha;Recife;pe;05-06-2025;2025-06-10;08-06-2025;Entrega Já;58.36;entregue;5
+PED00151;Ana Silva;São Paulo;São Paulo;2025-09-05;10-09-2025;2025-09-10;TransBrasil;46.24;Entregue;4
+PED01049;Hugo Pereira;belo horizonte;mg;13/10/2025;2025-10-18;20-10-2025;TransBrasil;32.96;ENTREGUE ;3
+PED00401;Larissa Gomes;Belém;pa;2025-06-10;2025-06-18;2025-06-16;TransBrasil;62.39;Entregue;5
+PED01066;Diego Alves;Recife;PE;07-09-2025;16/09/2025;16-09-2025;Correios;51.8;ENTREGUE ;5
+PED00440;;Curitiba;PR;24/05/2025;30/05/2025;2025-05-30;Correios;54.26;Entregue;3
+PED00878;camila rocha;  BRASÍLIA ;DF;2025-07-15;18-07-2025;2025-07-16;  RÁPIDO LOG ;57.47;ENTREGUE;5
+PED00501;  JOÃO LUCAS ;Salvador;BA;2025-09-06;2025-09-14;12-09-2025;TransBrasil;51,69;entregue;3
+PED00355;Gabriela Souza;Rio de Janeiro;rj;27-01-2025;02-02-2025;2025-02-10;Correios;30.36;Devolvido;
+PED00508;Gabriela Souza;Recife;PE;24/08/2025;29-08-2025;2025-08-27;Entrega Já;49.24;ENTREGUE ;5
+PED00937;Bruno Costa;Rio de Janeiro;RJ;2025-10-21;23/10/2025;2025-10-26;Entrega Já;59,43;Entregue;3
+PED00269;Bruno Costa;Campinas;SP;15/09/2025;2025-09-18;18/09/2025;Rápido Log;47.59;ENTREGUE ;5
+PED00813;Ana Silva;manaus;AM;2025-01-19;28/01/2025;2025-01-27;Correios;41.07;ENTREGUE ;4
+PED01146;Gabriela Souza;Recife;PE;06/03/2025;11-03-2025;2025-03-11;Entrega Já;14,73;ENTREGUE ;5
+PED01003;Larissa Gomes;belém;PA;2025-06-26;2025-07-05;10/07/2025;  CORREIOS ;74.24;ENTREGUE ;3
+PED01060;isabela santos;Recife;PE;2025-09-12;2025-09-20;;TransBrasil;32.36;Em Transito;
+PED00336;  ANA SILVA ;Belém;PA;11/09/2025;2025-09-19;18/09/2025;TransBrasil;62.85;entregue;4
+PED01029;Eduarda Lima;  RECIFE ;pe;2025-08-06;2025-08-11;09-08-2025;Entrega Já;40,54;Entregue;4
+PED01075;Camila Rocha;  FORTALEZA ;CE;08-04-2025;16-04-2025;2025-04-22;TransBrasil;34.02;Entregue;3
+PED00202;Hugo Pereira;belo horizonte;MG;2025-05-23;2025-05-25;26/05/2025;entrega já;54,63;entregue;2
+PED00306;Isabela Santos;São Paulo;SP;2025-06-18;2025-06-24;24/06/2025;Correios;16.7;ENTREGUE;3
+PED01135;  ANA SILVA ;belo horizonte;MG;19-03-2025;24/03/2025;23-03-2025;TransBrasil;43,57;ENTREGUE ;5
+PED00428;ana silva;  PORTO ALEGRE ;RS;2025-09-20;2025-09-23;2025-09-22;Rápido Log;43,91;ENTREGUE;5
+PED00609;Diego Alves;Curitiba;PR;04-02-2025;2025-02-10;10-02-2025;correios;46.68;entregue;3
+PED00495;Camila Rocha;Belém;PA;28/01/2025;2025-02-03;2025-02-03;Rápido Log;73.73;ENTREGUE ;5
+PED00828;Ana Silva;manaus;AM;2025-02-04;2025-02-10;09/02/2025;Rápido Log;58,55;Entregue;4
+PED00186;Ana Silva;Salvador;BA;20-10-2025;29/10/2025;27-10-2025;Correios;40,86;entregue;
+PED01132;felipe martins;goiânia;Goiás;2025-05-18;2025-05-21;2025-05-20;Rápido Log;48.72;entregue;5
+PED00877;Mariana Dias;Belém;PA;11-05-2025;2025-05-19;2025-05-21;TransBrasil;63.86;entregue;2
+PED00412;Hugo Pereira;Salvador;BA;2025-03-19;28/03/2025;27-03-2025;Correios;37,3;ENTREGUE;4
+PED00549;Diego Alves;recife;pe;2025-02-21;2025-03-02;2025-03-03;Correios;50,98;DEVOLVIDO;
+PED00390;Camila Rocha;porto alegre;RS;2025-07-05;08-07-2025;2025-07-07;Rápido Log;53.82;Entregue;3
+PED00359;Natan Ribeiro;Belo Horizonte;MG;15-09-2025;21-09-2025;21/09/2025;Correios;12.41;Entregue;5
+PED00792;  ANA SILVA ;Salvador;BA;2025-11-24;2025-12-03;2025-12-01;Correios;18,79;entregue;4
+PED00940;Natan Ribeiro;Fortaleza;CE;08-10-2025;2025-10-17;16/10/2025;Correios;12,97;DEVOLVIDO;
+PED00293;Felipe Martins;Fortaleza;ce;09-05-2025;2025-05-14;2025-05-12;entrega já;56,31;ENTREGUE;
+PED00543;patrícia melo;Belém;PA;29-06-2025;08/07/2025;2025-07-10;Correios;77,55;Entregue;3
+PED00465;bruno costa;Fortaleza;CE;2025-09-15;21-09-2025;2025-09-22;Rápido Log;26.69;Entregue;1
+PED00021;Natan Ribeiro;Campinas;SP;2025-03-24;2025-03-30;2025-03-30;Correios;13,89;Entregue;
+PED00053;João Lucas;manaus;AM;2025-08-24;2025-09-01;2025-09-09;TransBrasil;50,75;DEVOLVIDO ;
+PED00995;Felipe Martins;Porto Alegre;RS;17/04/2025;20/04/2025;2025-04-19;Rápido Log;12.4;Entregue;
+PED00592;Camila Rocha;Manaus;AM;2025-07-14;2025-07-23;23/07/2025;Correios;68,1;ENTREGUE ;5
+PED00070;Larissa Gomes;rio de janeiro;RJ;06/07/2025;11-07-2025;11/07/2025;TransBrasil;21.31;ENTREGUE ;5
+PED00707;Natan Ribeiro;goiânia;Goiás;15/08/2025;21/08/2025;22/08/2025;Correios;13,82;entregue;2
+PED00090;diego alves;Brasília;DF;18/04/2025;23-04-2025;2025-04-22;TransBrasil;R$ 50.73;Entregue;4
+PED00991;João Lucas;Salvador;BA;22/10/2025;2025-10-28;2025-10-26;Rápido Log;52,77;entregue;
+PED00784;felipe martins;Rio de Janeiro;RJ;31/02/2025;22/04/2025;22-04-2025;Correios;34.17;ENTREGUE ;5
+PED00787;Bruno Costa;Belém;PA;21-11-2025;2025-11-29;04/12/2025;TransBrasil;51.53;ENTREGUE;3
+PED00447;  BRUNO COSTA ;Porto Alegre;RS;09/10/2025;15/10/2025;2025-10-15;Correios;38.5;entregue;5
+PED00287;Hugo Pereira;Porto Alegre;RS;11/11/2025;14-11-2025;14-11-2025;Rápido Log;40,91;Entregue;4
+PED00246;Isabela Santos;brasília;DF;2025-06-27;2025-07-03;2025-07-10;Correios;18.46;ENTREGUE;
+PED00815;Mariana Dias;Goiânia;Goiás;19/10/2025;2025-10-21;20-10-2025;Entrega Já;23.5;entregue;5
+PED00189;Natan Ribeiro;Belo Horizonte;MG;27/06/2025;03/07/2025;2025-07-02;Correios;24.76;ENTREGUE ;3
+PED00299;Hugo Pereira;Porto Alegre;RS;2025-03-30;2025-04-05;04-04-2025;correios;39,61;ENTREGUE ;5
+PED00837;Camila Rocha;recife;PE;2025-03-30;08-04-2025;2025-04-08;Correios;R$ 58,53;Entregue;5
+PED00796;Bruno Costa;Curitiba;PR;13-09-2025;19/09/2025;2025-09-19;Correios;32,17;ENTREGUE ;4
+PED00378;Bruno Costa;Fortaleza;ce;2025-10-05;10-10-2025;14-10-2025;Entrega Já;56.59;Entregue;
+PED01041;Mariana Dias;São Paulo;SP;2025-08-21;2025-08-23;2025-08-23;  ENTREGA JÁ ;56.11;ENTREGUE;4
+PED00533;Natan Ribeiro;Curitiba;PR;2025-01-29;2025-02-03;03-02-2025;TransBrasil;29,52;Entregue;
+PED01070;Diego Alves;São Paulo;SP;12-09-2025;2025-09-14;13/09/2025;Entrega Já;24.7;Entregue;3
+PED00459;Ana Silva;campinas;SP;2025-01-29;04/02/2025;03-02-2025;Correios;59,8;entregue;3
+PED00819;Diego Alves;Salvador;BA;22-02-2025;2025-03-02;2025-03-02;TransBrasil;58,7;entregue;5
+PED00894;Felipe Martins;Curitiba;PR;03-09-2025;2025-09-05;13-09-2025;Entrega Já;54.27;ENTREGUE ;3
+PED00552;Natan Ribeiro;Fortaleza;CE;2025-08-17;23/08/2025;21-08-2025;Rápido Log;55,11;entregue;
+PED00342;Natan Ribeiro;Anápolis;GO;18-04-2025;2025-04-23;2025-04-23;TransBrasil;25.01;Entregue;4
+PED00134;Eduarda Lima;Porto Alegre;RS;16-11-2025;19-11-2025;18-11-2025;Rápido Log;R$ 43.63;entregue;5
+PED00116;Isabela Santos;  MANAUS ;AM;10/04/2025;19/04/2025;2025-04-18;Correios;82.55;ENTREGUE ;5
+PED00635;Felipe Martins;  GOIÂNIA ;go;27-07-2025;2025-08-02;;correios;25.14;Em Transito;
+PED01028;Patrícia Melo;Goiânia;Goiás;06-01-2025;2025-01-08;2025-01-13;Entrega Já;16,23;entregue;3
+PED00866;Eduarda Lima;Fortaleza;ce;25/07/2025;2025-08-02;2025-08-01;transbrasil;42,03;Entregue;5
+PED00368;Isabela Santos;  BELÉM ;PA;16/05/2025;22-05-2025;;Rápido Log;43,59;EM TRANSITO;
+PED00770;Eduarda Lima;Rio de Janeiro;RJ;2025-10-12;15/10/2025;14/10/2025;Rápido Log;39.23;entregue;5
+PED00078;Bruno Costa;Curitiba;PR;26/07/2025;2025-07-29;29-07-2025;Rápido Log;58,15;ENTREGUE ;5
+PED01015;  GABRIELA SOUZA ;Manaus;AM;2025-10-05;13-10-2025;12/10/2025;TransBrasil;84.38;ENTREGUE;5
+PED00861;Ana Silva;Anápolis;GO;2025-04-08;13-04-2025;2025-04-13;transbrasil;53.8;Entregue;
+PED00492;Eduarda Lima;  SÃO PAULO ;SP;2025-04-22;28/04/2025;26-04-2025;Correios;42.53;Entregue;3
+PED00579;Patrícia Melo;Campinas;SP;02-09-2025;05/09/2025;2025-09-05;  RÁPIDO LOG ;47.69;Entregue;5
+PED00180;  FELIPE MARTINS ;Campinas;SP;2025-10-26;2025-10-29;2025-10-28;Rápido Log;49.92;Entregue;4
+PED00196;Hugo Pereira;Campinas;São Paulo;2025-09-24;2025-09-27;2025-09-25;Rápido Log;20,84;ENTREGUE;4
+PED00616;Larissa Gomes;Manaus;AM;27-10-2025;2025-11-01;2025-11-03;Entrega Já;80,7;entregue;
+PED00409;Ana Silva;São Paulo;SP;2025-09-25;28-09-2025;06-10-2025;Rápido Log;45.95;ENTREGUE ;3
+PED01128;Natan Ribeiro;Brasília;DF;25-11-2025;2025-11-28;;Rápido Log;R$ 19.61;Em Transito;
+PED00115;  FELIPE MARTINS ;Salvador;BA;05/01/2025;11-01-2025;2025-01-18;Rápido Log;17.49;entregue;3
+PED00929;  GABRIELA SOUZA ;  FORTALEZA ;CE;2025-02-04;12/02/2025;2025-02-18;TransBrasil;23.12;ENTREGUE;
+PED00557;Bruno Costa;Salvador;ba;27-06-2025;02-07-2025;02/07/2025;Entrega Já;52.66;ENTREGUE;
+PED00358;Larissa Gomes;Rio de Janeiro;RJ;02/05/2025;04-05-2025;08-05-2025;Entrega Já;29,43;ENTREGUE ;7
+PED00194;ana silva;Anápolis;go;28-06-2025;2025-07-04;02-07-2025;Correios;52.87;entregue;5
+PED00344;Patrícia Melo;Salvador;BA;2025-06-11;17-06-2025;2025-06-23;Rápido Log;38,81;ENTREGUE;2
+PED00820;Isabela Santos;Anápolis;GO;2025-07-10;2025-07-16;2025-07-16;Correios;44.92;entregue;
+PED00281;Larissa Gomes;porto alegre;RS;2025-10-19;22/10/2025;21/10/2025;Rápido Log;37,0;Entregue;3
+PED00955;Bruno Costa;  CAMPINAS ;sp;31/02/2025;2025-10-04;04/10/2025;Rápido Log;13.87;entregue;5
+PED00103;Patrícia Melo;Brasília;DF;2025-04-02;05-04-2025;04-04-2025;Rápido Log;26.29;ENTREGUE ;5
+PED00603;  DIEGO ALVES ;são paulo;SP;2025-06-16;22/06/2025;2025-06-22;Correios;44,64;Entregue;4
+PED01163;Mariana Dias;recife;PE;09/04/2025;2025-04-17;2025-04-16;TransBrasil;51.59;entregue;3
+PED00171;  NATAN RIBEIRO ;Brasília;df;2025-10-11;17/10/2025;17-10-2025;Correios;49.92;Entregue;4
+PED00148;Mariana Dias;Curitiba;PR;2025-09-20;26/09/2025;24-09-2025;Correios;54.52;Entregue;5
+PED00980;  BRUNO COSTA ;  RECIFE ;PE;2025-06-03;2025-06-08;07/06/2025;Entrega Já;42,15;entregue;5
+PED00579;Patrícia Melo;Campinas;SP;02-09-2025;05/09/2025;2025-09-05;  RÁPIDO LOG ;47.69;Entregue;5
+PED00504;Bruno Costa;Campinas;São Paulo;23-02-2025;01/03/2025;2025-02-27;Correios;59,82;entregue;3
+PED00865;Bruno Costa;Campinas;SP;15/01/2025;2025-01-17;2025-01-17;Entrega Já;52,43;entregue;5
+PED00567;mariana dias;Belo Horizonte;mg;10/06/2025;2025-06-16;14/06/2025;Correios;48,07;ENTREGUE ;5
+PED00452;Mariana Dias;São Paulo;São Paulo;2025-04-03;2025-04-08;07/04/2025;TransBrasil;13.86;entregue;4
+PED00515;Felipe Martins;Anápolis;GO;2025-07-02;2025-07-08;29-06-2025;Correios;55.37;ENTREGUE ;
+PED00810;Patrícia Melo;Curitiba;PR;2025-06-22;28-06-2025;2025-06-28;Correios;27.74;ENTREGUE ;5
+PED00262;  CAMILA ROCHA ;Recife;PE;22-01-2025;27-01-2025;27-01-2025;Entrega Já;59,66;entregue;4
+PED00494;Hugo Pereira;São Paulo;sp;2025-09-27;29/09/2025;28-09-2025;Entrega Já;52,12;entregue;3
+PED00639;Mariana Dias;Rio de Janeiro;RJ;2025-06-27;02-07-2025;01/07/2025;TransBrasil;29.69;Entregue;3
+PED00952;natan ribeiro;Belém;PA;28-07-2025;02/08/2025;08-08-2025;Entrega Já;70.55;entregue;
+PED00887;Hugo Pereira;Recife;pe;2025-10-02;10/10/2025;2025-10-09;  TRANSBRASIL ;30.73;ENTREGUE ;5
+PED00648;Natan Ribeiro;fortaleza;CE;2025-04-08;13/04/2025;2025-04-21;entrega já;18,52;ENTREGUE;3
+PED01199;Mariana Dias;Belo Horizonte;MG;2025-08-09;2025-08-15;2025-08-13;  CORREIOS ;R$ 41.01;ENTREGUE ;4
+PED00602;Felipe Martins;Porto Alegre;RS;19/10/2025;2025-10-25;2025-10-25;correios;25,06;Devolvido;
+PED00314;  HUGO PEREIRA ;  ANÁPOLIS ;GO;30/05/2025;2025-06-05;2025-06-05;Correios;19.19;entregue;
+PED00279;João Lucas;Goiânia;GO;2025-02-03;2025-02-06;2025-02-04;Rápido Log;39,85;Devolvido;
+PED00271;Larissa Gomes;belém;PA;2025-05-19;2025-05-25;2025-06-02;Rápido Log;81.47;entregue;1
+PED00685;João Lucas;Brasília;df;2025-04-19;25/04/2025;25-04-2025;Correios;49.44;Entregue;5
+PED00044;  ISABELA SANTOS ;Belém;PA;2025-05-21;2025-05-30;28/05/2025;Correios;39.68;Entregue;
+PED00630;Natan Ribeiro;Rio de Janeiro;RJ;2025-06-26;2025-06-28;28-06-2025;Entrega Já;20,53;Entregue;4
+PED00147;Eduarda Lima;São Paulo;SP;16-07-2025;21-07-2025;2025-07-20;TransBrasil;16,76;ENTREGUE ;5
+PED00921;João Lucas;Brasília;DF;2025-08-11;14/08/2025;2025-08-12;Rápido Log;27.66;ENTREGUE ;4
+PED00998;Eduarda Lima;Campinas;SP;29/03/2025;03/04/2025;2025-04-01;TransBrasil;13.16;Entregue;4
+PED00085;Camila Rocha;Porto Alegre;RS;24-11-2025;2025-11-30;03-12-2025;Correios;26,58;Entregue;1
+PED00705;Mariana Dias;Anápolis;GO;26/09/2025;02/10/2025;2025-10-01;Correios;30,13;ENTREGUE ;4
+PED01079;Camila Rocha;Belo Horizonte;MG;22/11/2025;27-11-2025;27-11-2025;TransBrasil;19.21;entregue;4
+PED00490;Camila Rocha;Manaus;AM;19-07-2025;2025-07-24;27/07/2025;Entrega Já;39.67;ENTREGUE;2
+PED00706;Natan Ribeiro;São Paulo;SP;08/11/2025;13-11-2025;2025-11-21;TransBrasil;24.08;Entregue;
+PED00874;Diego Alves;Manaus;AM;2025-07-18;24-07-2025;23-07-2025;Rápido Log;55.0;entregue;
+PED00396;João Lucas;Belém;PA;30/09/2025;09-10-2025;09-10-2025;Correios;64.57;Entregue;3
+PED00393;diego alves;Curitiba;PR;03/04/2025;08-04-2025;08/04/2025;TransBrasil;27.73;entregue;5
+PED00377;Larissa Gomes;Belo Horizonte;MG;10-07-2025;2025-07-15;2025-07-23;TransBrasil;14.48;entregue;3
+PED00086;Gabriela Souza;Salvador;ba;2025-11-27;02/12/2025;01-12-2025;Entrega Já;27.22;ENTREGUE;5
+PED00305;Isabela Santos;Anápolis;go;2025-04-23;2025-04-29;2025-04-29;Correios;43.09;entregue;3
+PED00972;Felipe Martins;Campinas;SP;29-07-2025;2025-08-04;03-08-2025;Correios;31,38;ENTREGUE;3
+PED01092;Diego Alves;Goiânia;GO;14/02/2025;2025-02-20;20-02-2025;correios;48.27;ENTREGUE ;5
+PED00990;  MARIANA DIAS ;Campinas;SP;2025-03-25;2025-03-28;2025-03-27;Rápido Log;30.64;Entregue;5
+PED01076;Patrícia Melo;Fortaleza;CE;2025-10-02;2025-10-08;06-10-2025;  RÁPIDO LOG ;12.47;entregue;
+PED00361;Natan Ribeiro;recife;PE;20/05/2025;2025-05-29;2025-05-29;Correios;33.59;ENTREGUE ;
+PED00926;natan ribeiro;Salvador;BA;2025-09-16;2025-09-21;20/09/2025;entrega já;15,35;ENTREGUE ;4
+PED00405;Bruno Costa;Anápolis;GO;2025-06-30;2025-07-06;2025-07-04;Correios;33,44;entregue;5
+PED00022;Larissa Gomes;Brasília;DF;2025-09-22;24-09-2025;2025-09-23;entrega já;44.44;entregue;4
+PED00071;natan ribeiro;Fortaleza;ce;04/08/2025;2025-08-10;2025-08-09;Rápido Log;27,24;entregue;5
+PED00434;Felipe Martins;Porto Alegre;RS;18/11/2025;20/11/2025;2025-11-19;Entrega Já;33.46;ENTREGUE;5
+PED00607;Patrícia Melo;Curitiba;pr;23/02/2025;2025-03-01;02/03/2025;Correios;54.11;ENTREGUE ;2
+PED00309;Camila Rocha;Belém;PA;2025-06-24;2025-07-03;2025-07-03;Correios;84.71;Entregue;4
+PED00673;Diego Alves;Belém;PA;2025-02-15;23-02-2025;27-02-2025;TransBrasil;71.96;ENTREGUE;1
+PED00009;Isabela Santos;Fortaleza;CE;2025-05-26;2025-05-31;29-05-2025;Entrega Já;34.03;ENTREGUE;
+PED00438;bruno costa;Porto Alegre;rs;31/02/2025;20-05-2025;20/05/2025;Correios;52.51;Entregue;3
+PED00620;Larissa Gomes;  CAMPINAS ;sp;27-06-2025;2025-06-29;2025-06-29;  ENTREGA JÁ ;52.3;ENTREGUE ;5
+PED00690;Gabriela Souza;Porto Alegre;RS;15/01/2025;20-01-2025;18-01-2025;TransBrasil;57,46;Entregue;5
+PED00215;Gabriela Souza;Campinas;SP;2025-05-14;2025-05-20;19-05-2025;Correios;55.81;Entregue;
+PED01036;Hugo Pereira;Curitiba;PR;2025-09-25;30/09/2025;30-09-2025;transbrasil;17.55;entregue;3
+PED01189;Natan Ribeiro;Curitiba;PR;2025-06-11;16-06-2025;14-06-2025;TransBrasil;39.2;Entregue;
+PED00503;Bruno Costa;  BELO HORIZONTE ;MG;2025-11-18;2025-11-20;20-11-2025;Entrega Já;45.79;Entregue;5
+PED00710;  HUGO PEREIRA ;Brasília;DF;2025-08-08;14-08-2025;2025-08-12;correios;50.45;ENTREGUE ;5
+PED00125;Hugo Pereira;Salvador;BA;16-05-2025;21-05-2025;21/05/2025;Entrega Já;39,72;ENTREGUE;3
+PED00467;Hugo Pereira;Manaus;am;2025-05-19;27-05-2025;26/05/2025;transbrasil;65,95;Entregue;4
+PED00547;João Lucas;Porto Alegre;RS;2025-05-27;01/06/2025;01-06-2025;TransBrasil;43,9;ENTREGUE ;3
+PED00267;Bruno Costa;Salvador;ba;2025-02-03;08/02/2025;07/02/2025;entrega já;22.55;entregue;5
+PED00596;Larissa Gomes;Recife;PE;2025-09-14;20-09-2025;2025-09-18;Rápido Log;35,66;ENTREGUE;5
+PED00553;  HUGO PEREIRA ;Fortaleza;CE;2025-10-11;2025-10-17;2025-10-17;Rápido Log;48.72;entregue;4
+PED00500;Hugo Pereira;  GOIÂNIA ;GO;2025-07-01;06-07-2025;2025-07-05;  TRANSBRASIL ;55.32;ENTREGUE;
+PED00077;Isabela Santos;Porto Alegre;RS;2025-11-10;16-11-2025;14-11-2025;Correios;23.73;ENTREGUE ;5
+PED01147;Patrícia Melo;são paulo;sp;22-03-2025;2025-03-25;24-03-2025;Rápido Log;46,46;Entregue;4
+PED00699;Camila Rocha;  ANÁPOLIS ;GO;2025-07-25;2025-07-30;2025-07-29;TransBrasil;22.03;entregue;4
+PED00034;Ana Silva;Rio de Janeiro;Rio de Janeiro;10/08/2025;16/08/2025;2025-08-23;Correios;31.25;Entregue;3
+PED00631;natan ribeiro;Fortaleza;ce;2025-08-20;29/08/2025;2025-08-17;Correios;39.33;Entregue;2
+PED00237;Bruno Costa;  MANAUS ;AM;26/11/2025;04-12-2025;03/12/2025;TransBrasil;83.51;ENTREGUE ;4
+PED00251;  PATRÍCIA MELO ;  SALVADOR ;ba;25/07/2025;2025-08-02;2025-08-05;transbrasil;47.29;entregue;3
+PED00399;Patrícia Melo;Belo Horizonte;MG;03/03/2025;05-03-2025;11/03/2025;Entrega Já;16.88;ENTREGUE;2
+PED00133;Natan Ribeiro;Manaus;AM;2025-04-12;20/04/2025;18-04-2025;TransBrasil;56.48;entregue;3
+PED00551;Patrícia Melo;Curitiba;pr;04-02-2025;07/02/2025;2025-02-05;Rápido Log;54,64;ENTREGUE;4
+PED00840;eduarda lima;belém;PA;10/01/2025;18-01-2025;2025-01-18;  TRANSBRASIL ;75.53;DEVOLVIDO;7
+PED00696;Natan Ribeiro;Belo Horizonte;MG;2025-08-29;04-09-2025;12/09/2025;Correios;57,35;ENTREGUE;1
+PED01120;Bruno Costa;Belo Horizonte;MG;2025-09-21;2025-09-27;2025-09-27;Correios;48.86;ENTREGUE ;4
+PED00136;diego alves;Anápolis;go;2025-09-26;2025-09-28;2025-09-27;Entrega Já;25,09;ENTREGUE;5
+PED00226;Gabriela Souza;Belo Horizonte;MG;15-01-2025;2025-01-21;2025-01-20;Correios;20,02;ENTREGUE ;
+PED01196;Eduarda Lima;Belém;PA;2025-11-08;16-11-2025;14-11-2025;TransBrasil;43.82;Entregue;3
+PED00209;Hugo Pereira;Belém;pa;2025-11-03;12-11-2025;2025-11-10;Correios;41,37;ENTREGUE ;
+PED00833;Felipe Martins;Manaus;AM;23-07-2025;29/07/2025;28-07-2025;  RÁPIDO LOG ;61,24;devolvido;
+PED01103;Camila Rocha;Curitiba;PR;01/03/2025;2025-03-03;03-03-2025;Entrega Já;16.19;ENTREGUE;4
+PED00499;Felipe Martins;Campinas;SP;2025-10-26;29-10-2025;;Rápido Log;39.31;Em Transito;
+PED00766;diego alves;Belém;pa;25/01/2025;2025-01-31;30-01-2025;Rápido Log;53.15;ENTREGUE ;-1
+PED00845;Camila Rocha;Belém;PA;2025-04-28;03-05-2025;02-05-2025;Entrega Já;83.39;ENTREGUE ;5
+PED00480;mariana dias;Brasília;DF;01-04-2025;2025-04-04;02/04/2025;Rápido Log;36.85;ENTREGUE;4
+PED00924;Ana Silva;salvador;BA;28-06-2025;07/07/2025;11/07/2025;Correios;19,31;Entregue;2
+PED00094;patrícia melo;Goiânia;Goiás;2025-04-21;2025-04-26;2025-04-26;transbrasil;41,71;ENTREGUE ;4
+PED00856;Diego Alves;Salvador;ba;2025-07-16;2025-07-25;28-07-2025;Correios;27.92;ENTREGUE;3
+PED00008;Larissa Gomes;anápolis;Goiás;2025-04-04;2025-04-07;05/04/2025;Rápido Log;51.65;devolvido;
+PED00220;Ana Silva;Belém;PA;05/10/2025;11-10-2025;19-10-2025;Rápido Log;54,06;entregue;
+PED00235;Diego Alves;Porto Alegre;RS;09/11/2025;14/11/2025;2025-11-14;TransBrasil;52,29;Entregue;
+PED01188;Isabela Santos;Manaus;AM;11/03/2025;19-03-2025;2025-03-19;TransBrasil;61,79;entregue;4
+PED00595;Patrícia Melo;São Paulo;SP;2025-06-09;11/06/2025;11-06-2025;Entrega Já;21,32;ENTREGUE;4
+PED00717;Bruno Costa;Salvador;BA;28/04/2025;04-05-2025;02-05-2025;Rápido Log;52,04;ENTREGUE ;
+PED00398;larissa gomes;Manaus;AM;24-06-2025;2025-07-03;2025-07-01;  CORREIOS ;40.53;entregue;5
+PED00324;Isabela Santos;Porto Alegre;RS;2025-10-11;13/10/2025;2025-10-16;Entrega Já;57,86;Devolvido;
+PED00720;Diego Alves;Campinas;SP;2025-10-14;2025-10-17;15/10/2025;Rápido Log;37,38;ENTREGUE;5
+PED00391;Hugo Pereira;São Paulo;SP;05/11/2025;07-11-2025;07-11-2025;Entrega Já;19,93;ENTREGUE;5
+PED01141;Larissa Gomes;Curitiba;PR;03-05-2025;05-05-2025;;Entrega Já;45,5;EM TRANSITO ;
+PED00351;patrícia melo;Manaus;AM;16-04-2025;21/04/2025;2025-04-21;Entrega Já;45,31;ENTREGUE;3
+PED00331;Larissa Gomes;belém;PA;2025-11-27;02-12-2025;24/11/2025;Entrega Já;41.1;ENTREGUE ;
+PED00320;mariana dias;  FORTALEZA ;CE;25/09/2025;2025-10-04;2025-10-04;Correios;55.95;ENTREGUE;4
+PED00797;Natan Ribeiro;Goiânia;Goiás;2025-07-07;12/07/2025;2025-07-10;TransBrasil;27,45;entregue;5
+PED00598;  ISABELA SANTOS ;Belo Horizonte;MG;14-06-2025;2025-06-16;;  ENTREGA JÁ ;41.77;Em Transito;
+PED00167;Felipe Martins;Curitiba;PR;2025-05-13;2025-05-16;23-05-2025;Rápido Log;22.24;Entregue;3
+PED00325;Camila Rocha;Campinas;SP;17-02-2025;23-02-2025;21-02-2025;Correios;36.0;ENTREGUE;5
+PED00544;Eduarda Lima;Belo Horizonte;MG;2025-08-19;2025-08-21;2025-08-21;Entrega Já;29.72;ENTREGUE ;
+PED00124;Isabela Santos;Porto Alegre;RS;15-11-2025;18/11/2025;17/11/2025;Rápido Log;26,33;devolvido;
+PED00123;Diego Alves;anápolis;Goiás;04/02/2025;2025-02-09;2025-02-07;TransBrasil;28,32;ENTREGUE ;5
+PED00029;Bruno Costa;Fortaleza;CE;14/07/2025;2025-07-23;2025-07-23;Correios;23,73;ENTREGUE ;4
+PED00827;Diego Alves;Porto Alegre;RS;2025-08-08;14/08/2025;12/08/2025;Correios;33.49;ENTREGUE;4
+PED00712;Ana Silva;salvador;BA;2025-08-30;04/09/2025;2025-09-06;Entrega Já;33.02;entregue;3
+PED00656;Mariana Dias;Belo Horizonte;MG;05/01/2025;10/01/2025;2025-01-08;TransBrasil;12,21;Entregue;4
+PED01187;Patrícia Melo;Manaus;AM;29/08/2025;06/09/2025;2025-09-04;TransBrasil;62,8;Entregue;4
+PED01116;Isabela Santos;Manaus;AM;07-09-2025;13-09-2025;2025-09-13;Rápido Log;77.05;entregue;3
+PED00857;Eduarda Lima;curitiba;PR;2025-08-25;27-08-2025;31-08-2025;entrega já;20.91;ENTREGUE;2
+PED00122;Ana Silva;Brasília;DF;21/11/2025;2025-11-27;25-11-2025;  CORREIOS ;39,41;ENTREGUE;4
+PED00735;Hugo Pereira;  PORTO ALEGRE ;RS;2025-05-22;2025-05-25;;Rápido Log;49.46;EM TRANSITO ;
+PED00843;João Lucas;Porto Alegre;RS;2025-05-11;2025-05-13;12/05/2025;Entrega Já;15,28;ENTREGUE;5
+PED00984;Hugo Pereira;São Paulo;SP;29/04/2025;02/05/2025;30-04-2025;  RÁPIDO LOG ;26.6;Entregue;4
+PED00041;Camila Rocha;  BELO HORIZONTE ;MG;07/01/2025;2025-01-13;2025-01-11;Correios;47.94;ENTREGUE;5
+PED00328;João Lucas;Brasília;DF;2025-08-27;30-08-2025;2025-08-29;Rápido Log;30,18;Entregue;5
+PED00207;  MARIANA DIAS ;Campinas;SP;2025-01-19;2025-01-25;23/01/2025;  CORREIOS ;45,93;Entregue;4
+PED00157;Eduarda Lima;Recife;pe;03-07-2025;11/07/2025;2025-07-11;TransBrasil;46.2;Entregue;5
+PED00387;Hugo Pereira;  BELÉM ;pa;07/09/2025;2025-09-13;2025-09-13;  RÁPIDO LOG ;63,26;ENTREGUE ;5
+PED01081;Hugo Pereira;Salvador;ba;2025-08-31;2025-09-06;2025-09-04;Rápido Log;35.84;ENTREGUE ;5
+PED00801;Isabela Santos;Campinas;São Paulo;2025-01-30;01/02/2025;;Entrega Já;32,54;EM TRANSITO ;
+PED00582;Natan Ribeiro;Manaus;AM;17-06-2025;22/06/2025;29/06/2025;Entrega Já;69.82;ENTREGUE ;3
+PED00275;Natan Ribeiro;Recife;PE;17/07/2025;22-07-2025;20-07-2025;Entrega Já;36.58;ENTREGUE;5
+PED01051;Eduarda Lima;Manaus;AM;30-10-2025;2025-11-04;2025-11-05;Entrega Já;38,35;Entregue;2
+PED00628;ana silva;Goiânia;GO;2025-03-08;13-03-2025;2025-03-11;TransBrasil;57.33;ENTREGUE ;
+PED00883;Larissa Gomes;Salvador;ba;27-02-2025;04/03/2025;2025-03-04;entrega já;40.12;ENTREGUE;5
+PED00326;Ana Silva;Fortaleza;ce;2025-08-30;05/09/2025;2025-09-03;Rápido Log;56,73;ENTREGUE;5
+PED00637;Mariana Dias;São Paulo;SP;18/08/2025;20-08-2025;27/08/2025;Entrega Já;12,86;ENTREGUE;1
+PED00678;Diego Alves;Manaus;am;05/02/2025;10-02-2025;13-02-2025;Entrega Já;52,19;ENTREGUE ;2
+PED00903;Isabela Santos;Anápolis;GO;16-04-2025;21/04/2025;2025-04-23;  TRANSBRASIL ;57,95;ENTREGUE ;2
+PED00555;camila rocha;São Paulo;sp;2025-05-20;2025-05-26;2025-05-24;correios;30,07;ENTREGUE ;5
+PED00622;Bruno Costa;Goiânia;GO;2025-01-15;20/01/2025;2025-01-20;TransBrasil;47.84;Entregue;5
+PED00410;Felipe Martins;Brasília;DF;2025-05-28;2025-06-03;;Correios;41.57;EM TRANSITO ;
+PED01156;Camila Rocha;Belo Horizonte;MG;27/10/2025;02/11/2025;02-11-2025;Correios;38.75;ENTREGUE;3
+PED00282;  ANA SILVA ;Rio de Janeiro;RJ;30-04-2025;06/05/2025;;  CORREIOS ;42,69;Em Transito;
+PED00099;Hugo Pereira;Porto Alegre;RS;2025-06-20;22/06/2025;21-06-2025;entrega já;34,67;ENTREGUE;0
+PED01195;Mariana Dias;Belém;pa;2025-07-05;2025-07-13;21/07/2025;TransBrasil;77.3;entregue;1
+PED00643;Eduarda Lima;Recife;PE;2025-11-20;29/11/2025;2025-11-28;Correios;43.9;entregue;4
+PED00642;João Lucas;Porto Alegre;RS;2025-07-13;2025-07-18;16-07-2025;TransBrasil;28.58;entregue;5
+PED00892;João Lucas;Rio de Janeiro;rj;2025-07-25;30/07/2025;2025-07-29;TransBrasil;26.53;ENTREGUE ;4
+PED00584;joão lucas;Manaus;AM;2025-11-14;2025-11-22;2025-11-22;TransBrasil;43.79;entregue;4
+PED00484;ana silva;  CURITIBA ;PR;18-11-2025;2025-11-21;21/11/2025;Rápido Log;23.13;entregue;4
+PED00724;Diego Alves;Rio de Janeiro;RJ;06-04-2025;2025-04-12;2025-04-12;Correios;15.99;Entregue;4
+PED00297;Felipe Martins;Anápolis;GO;11-08-2025;17/08/2025;15-08-2025;Correios;46.41;Entregue;3
+PED00538;  PATRÍCIA MELO ;Campinas;SP;15-09-2025;2025-09-18;2025-09-18;Rápido Log;R$ 57,19;Entregue;3
+PED00615;Felipe Martins;Campinas;SP;03/11/2025;2025-11-09;2025-11-14;Correios;56.54;entregue;2
+PED00346;Mariana Dias;São Paulo;sp;2025-07-14;2025-07-16;2025-07-19;Entrega Já;26,55;ENTREGUE;3
+PED00039;  EDUARDA LIMA ;Brasília;DF;2025-04-20;2025-04-22;21/04/2025;Entrega Já;31.93;Entregue;4
+PED00610;Mariana Dias;Belo Horizonte;MG;2025-03-29;31-03-2025;05/04/2025;Entrega Já;33,85;ENTREGUE;3
+PED00223;Eduarda Lima;Belém;PA;2025-11-08;2025-11-17;17/11/2025;Correios;77.01;Entregue;3
+PED00957;Hugo Pereira;recife;pe;2025-02-25;2025-03-06;05-03-2025;Correios;38,78;entregue;
+PED00373;Isabela Santos;Brasília;DF;2025-05-17;2025-05-20;2025-05-18;Rápido Log;40.52;Entregue;5
+PED00388;Diego Alves;Anápolis;GO;23-07-2025;26-07-2025;24/07/2025;rápido log;53.18;Entregue;5
+PED00735;Hugo Pereira;  PORTO ALEGRE ;RS;2025-05-22;2025-05-25;25-05-2025;Rápido Log;49.46;ENTREGUE;
+PED00526;Natan Ribeiro;  RIO DE JANEIRO ;RJ;2025-04-25;01-05-2025;2025-05-01;Correios;31.91;Entregue;5
+PED00407;  EDUARDA LIMA ;Belém;PA;2025-11-05;13-11-2025;11/11/2025;TransBrasil;70.68;ENTREGUE;
+PED00961;Eduarda Lima;Manaus;AM;26/01/2025;2025-01-31;2025-01-30;Entrega Já;41.97;Entregue;5
+PED00422;Felipe Martins;São Paulo;SP;2025-03-26;2025-03-28;2025-03-28;Entrega Já;45.98;ENTREGUE ;
+PED00121;Gabriela Souza;Salvador;BA;24-10-2025;29-10-2025;;  ENTREGA JÁ ;42.11;EM TRANSITO ;
+PED01058;Camila Rocha;Manaus;AM;2025-08-23;2025-09-01;2025-09-04;  CORREIOS ;82,95;entregue;3
+PED00868;Isabela Santos;  GOIÂNIA ;go;18-02-2025;20/02/2025;2025-02-28;  ENTREGA JÁ ;29.31;Entregue;3
+PED00102;Eduarda Lima;são paulo;SP;05/01/2025;2025-01-08;2025-01-08;Rápido Log;58.84;ENTREGUE ;5
+PED00728;Bruno Costa;Manaus;am;2025-09-10;15/09/2025;2025-09-15;Entrega Já;47.44;entregue;
+PED00731;patrícia melo;anápolis;go;2025-07-08;2025-07-14;20/07/2025;Correios;47.21;Entregue;2
+PED00907;  FELIPE MARTINS ;Brasília;DF;09/09/2025;2025-09-12;11/09/2025;Rápido Log;54,17;ENTREGUE;3
+PED00726;João Lucas;Curitiba;PR;13-02-2025;19-02-2025;17/02/2025;Correios;42,57;ENTREGUE ;5
+PED00898;João Lucas;Curitiba;PR;2025-02-20;2025-02-22;2025-02-28;Entrega Já;39.27;Entregue;3
+PED00834;Felipe Martins;  BRASÍLIA ;DF;2025-05-03;08-05-2025;08-05-2025;TransBrasil;38.22;Entregue;4
+PED01104;Diego Alves;Rio de Janeiro;RJ;2025-11-22;24-11-2025;27/11/2025;Entrega Já;47,75;ENTREGUE;
+PED00956;patrícia melo;Belém;PA;06-07-2025;15/07/2025;2025-07-19;Correios;68.93;ENTREGUE ;3
+PED00773;Larissa Gomes;goiânia;go;2025-11-02;05-11-2025;2025-11-04;Rápido Log;55.18;ENTREGUE ;
+PED00565;;  BRASÍLIA ;DF;2025-06-13;2025-06-16;15-06-2025;  RÁPIDO LOG ;41,73;entregue;
+PED00599;  MARIANA DIAS ;Salvador;BA;2025-10-05;2025-10-10;08/10/2025;Entrega Já;17.79;entregue;4
+PED00242;João Lucas;Belém;PA;2025-10-15;24/10/2025;2025-10-22;Correios;79.31;ENTREGUE ;5
+PED01200;Diego Alves;Manaus;AM;2025-06-28;03-07-2025;2025-07-03;Entrega Já;65.21;entregue;5
+PED00313;Ana Silva;Campinas;SP;2025-01-28;2025-02-03;03-02-2025;Correios;21.33;entregue;4
+PED00453;Natan Ribeiro;Belém;PA;2025-04-19;24/04/2025;2025-04-30;Entrega Já;37.46;ENTREGUE;2
+PED00850;João Lucas;São Paulo;São Paulo;2025-03-02;2025-03-07;2025-03-07;  TRANSBRASIL ;18.48;Entregue;5
+PED00785;Ana Silva;Recife;PE;17-05-2025;25/05/2025;25/05/2025;TransBrasil;38,1;entregue;4
+PED00234;natan ribeiro;Belo Horizonte;mg;17-01-2025;23-01-2025;26/01/2025;Correios;50,56;ENTREGUE ;2
+PED00339;  GABRIELA SOUZA ;Salvador;BA;2025-06-30;09-07-2025;07/07/2025;Correios;49.82;ENTREGUE ;5
+PED01023;Ana Silva;Brasília;DF;2025-04-17;22-04-2025;2025-04-27;TransBrasil;39,68;ENTREGUE;3
+PED01109;Hugo Pereira;Salvador;BA;2025-07-29;07/08/2025;2025-08-11;Correios;31,69;ENTREGUE ;3
+PED00382;;Curitiba;PR;13-03-2025;2025-03-16;15/03/2025;Rápido Log;59,39;entregue;
+PED01048;patrícia melo;campinas;SP;15/04/2025;21/04/2025;25/04/2025;Correios;42.06;ENTREGUE;2
+PED00939;Isabela Santos;Fortaleza;CE;03-02-2025;2025-02-12;2025-02-12;correios;57,67;ENTREGUE ;4
+PED01142;Isabela Santos;Fortaleza;ce;25-08-2025;2025-09-03;2025-09-02;Correios;47.97;ENTREGUE;4
+PED00411;Natan Ribeiro;Anápolis;GO;2025-03-11;2025-03-17;16/03/2025;Correios;31.63;Entregue;5
+PED00662;isabela santos;Anápolis;Goiás;2025-03-07;2025-03-13;2025-03-12;Correios;51.28;ENTREGUE;4
+PED00922;  FELIPE MARTINS ;Brasília;DF;17-02-2025;22/02/2025;21-02-2025;TransBrasil;18,39;Entregue;5
+PED00023;Ana Silva;Salvador;ba;19-02-2025;24-02-2025;22-02-2025;Entrega Já;27,62;ENTREGUE;3
+PED00139;Natan Ribeiro;  RIO DE JANEIRO ;RJ;05/09/2025;2025-09-07;2025-09-06;Entrega Já;34.2;ENTREGUE;5
+PED00301;Isabela Santos;Brasília;DF;2025-02-28;2025-03-02;2025-03-05;Entrega Já;20.96;ENTREGUE ;3
+PED00859;Isabela Santos;Curitiba;PR;2025-07-26;29/07/2025;2025-07-27;Rápido Log;44.28;ENTREGUE ;5
+PED00304;João Lucas;Manaus;am;28/01/2025;2025-02-05;13/02/2025;TransBrasil;37.23;Entregue;1
+PED00057;Eduarda Lima;curitiba;PR;2025-08-30;01-09-2025;2025-09-07;Entrega Já;19.61;ENTREGUE;1
+PED00048;Eduarda Lima;Belém;PA;2025-04-17;2025-04-23;;Rápido Log;66,82;Em Transito;
+PED00832;Ana Silva;Belém;PA;2025-04-03;2025-04-12;2025-04-17;Correios;53.7;entregue;3
+PED00201;Larissa Gomes;Fortaleza;ce;17-10-2025;2025-10-26;29-10-2025;Correios;40.23;ENTREGUE;
+PED01087;Bruno Costa;Belém;PA;2025-11-04;2025-11-10;09/11/2025;rápido log;61.81;Entregue;-1
+PED00694;Mariana Dias;Belo Horizonte;MG;13-09-2025;19/09/2025;2025-09-18;Correios;43,88;ENTREGUE;5
+PED00276;Isabela Santos;Fortaleza;CE;28-02-2025;09-03-2025;10/03/2025;  CORREIOS ;52,13;ENTREGUE;
+PED00691;Ana Silva;manaus;AM;31/02/2025;01-03-2025;2025-02-27;TransBrasil;62.1;ENTREGUE;3
+PED00570;Hugo Pereira;Fortaleza;ce;18-03-2025;26-03-2025;2025-04-01;TransBrasil;44,6;entregue;1
+PED00068;Ana Silva;Fortaleza;CE;2025-05-08;17-05-2025;2025-05-22;  CORREIOS ;19,32;entregue;3
+PED00954;João Lucas;São Paulo;SP;2025-06-27;30-06-2025;28-06-2025;Rápido Log;45,46;entregue;5
+PED00897;Natan Ribeiro;Campinas;SP;03-01-2025;05/01/2025;2025-01-04;Entrega Já;44,38;Entregue;4
+PED00535;Isabela Santos;Belém;PA;2025-09-04;09/09/2025;08-09-2025;Entrega Já;46.42;Entregue;3
+PED00291;João Lucas;salvador;BA;2025-10-02;2025-10-08;2025-10-08;rápido log;27.13;entregue;4
+PED00312;Felipe Martins;Recife;PE;01/09/2025;2025-09-07;;Rápido Log;54.27;EM TRANSITO;
+PED00092;Hugo Pereira;Brasília;df;2025-11-22;2025-11-25;2025-11-23;Rápido Log;37,95;ENTREGUE;4
+PED01170;  ISABELA SANTOS ;  RECIFE ;PE;2025-04-25;2025-04-30;05/05/2025;Entrega Já;57.35;ENTREGUE ;3
+PED00701;  MARIANA DIAS ;Rio de Janeiro;RJ;2025-05-24;26-05-2025;2025-05-26;Entrega Já;37.0;ENTREGUE;4
+PED00652;  LARISSA GOMES ;  ANÁPOLIS ;go;2025-10-12;2025-10-14;14/10/2025;Entrega Já;22.44;ENTREGUE ;
+PED00270;  FELIPE MARTINS ;Curitiba;PR;13/09/2025;2025-09-16;;Rápido Log;45,35;EM TRANSITO;
+PED00537;felipe martins;São Paulo;São Paulo;12-03-2025;18/03/2025;17-03-2025;Correios;19,57;entregue;3
+PED00011;Eduarda Lima;  ANÁPOLIS ;GO;2025-05-12;2025-05-17;15-05-2025;  TRANSBRASIL ;26.27;Entregue;5
+PED00418;Hugo Pereira;Brasília;DF;2025-09-19;25-09-2025;2025-09-25;Correios;46.58;ENTREGUE ;5
+PED00338;Diego Alves;Porto Alegre;RS;07-11-2025;2025-11-13;12/11/2025;  CORREIOS ;51.5;Entregue;3
+PED00197;Hugo Pereira;  FORTALEZA ;CE;2025-06-29;04-07-2025;2025-07-11;  ENTREGA JÁ ;52.08;entregue;3
+PED00948;Camila Rocha;Rio de Janeiro;Rio de Janeiro;24-08-2025;2025-08-27;27-08-2025;Rápido Log;22.68;entregue;4
+PED00329;Hugo Pereira;Fortaleza;CE;2025-08-26;31-08-2025;2025-08-31;Entrega Já;33.46;ENTREGUE ;5
+PED01078;  HUGO PEREIRA ;Goiânia;GO;2025-05-05;08/05/2025;11-05-2025;Rápido Log;44,49;ENTREGUE;3
+PED00296;Patrícia Melo;Curitiba;PR;2025-08-16;2025-08-22;2025-08-22;Correios;43,96;ENTREGUE;5
+PED01099;  BRUNO COSTA ;Goiânia;Goiás;18-11-2025;2025-11-23;2025-11-22;transbrasil;16.4;entregue;4
+PED00250;  BRUNO COSTA ;Manaus;AM;2025-09-20;2025-09-26;2025-09-26;Rápido Log;66.15;ENTREGUE ;3
+PED00727;larissa gomes;brasília;DF;2025-01-05;07-01-2025;07-01-2025;Entrega Já;44.26;entregue;5
+PED00751;Ana Silva;Fortaleza;CE;2025-08-11;2025-08-19;2025-08-18;TransBrasil;21.79;entregue;5
+PED01155;Bruno Costa;Salvador;BA;2025-10-23;31-10-2025;2025-10-30;TransBrasil;22.87;Entregue;
+PED01021;Mariana Dias;  CURITIBA ;PR;2025-01-31;2025-02-05;2025-02-03;TransBrasil;20.49;ENTREGUE ;4
+PED01186;Isabela Santos;Recife;PE;2025-03-07;2025-03-13;11/03/2025;  RÁPIDO LOG ;41,56;ENTREGUE ;4
+PED00899;Bruno Costa;Salvador;BA;08-09-2025;2025-09-13;2025-09-12;Entrega Já;16,36;entregue;5
+PED00660;  JOÃO LUCAS ;Recife;pe;2025-09-21;2025-09-29;2025-09-29;TransBrasil;27,42;Entregue;3
+PED00904;Eduarda Lima;São Paulo;São Paulo;2025-06-13;2025-06-15;2025-06-22;Entrega Já;53,92;entregue;
+PED00228;Natan Ribeiro;Belém;PA;12/09/2025;21/09/2025;2025-09-20;Correios;55,45;Entregue;5
+PED00612;  NATAN RIBEIRO ;anápolis;Goiás;2025-04-04;10-04-2025;2025-04-01;Correios;27.92;ENTREGUE;4
+PED00657;Hugo Pereira;Brasília;DF;24-06-2025;26/06/2025;2025-07-03;Entrega Já;24,29;entregue;2
+PED00113;João Lucas;Salvador;ba;2025-07-03;09/07/2025;2025-07-07;  RÁPIDO LOG ;51.8;ENTREGUE ;4
+PED00768;João Lucas;Campinas;SP;05/07/2025;07-07-2025;07-07-2025;Entrega Já;21.95;Entregue;
+PED00958;Bruno Costa;Anápolis;GO;31/03/2025;2025-04-06;2025-04-05;Correios;50.88;Entregue;5
+PED01151;larissa gomes;Manaus;AM;2025-01-06;12/01/2025;10-01-2025;Rápido Log;63.78;entregue;0
+PED00990;  MARIANA DIAS ;Campinas;SP;2025-03-25;2025-03-28;2025-03-27;Rápido Log;30.64;Entregue;5
+PED00498;Mariana Dias;Recife;PE;2025-04-06;2025-04-11;2025-04-10;  ENTREGA JÁ ;49,58;entregue;5
+PED00292;Patrícia Melo;anápolis;GO;2025-05-18;24-05-2025;23/05/2025;Correios;48,13;ENTREGUE;5
+PED00808;Camila Rocha;Porto Alegre;RS;2025-02-11;2025-02-16;14/02/2025;TransBrasil;50.84;ENTREGUE;
+PED00294;felipe martins;salvador;BA;2025-01-09;15-01-2025;2025-01-15;Rápido Log;49.97;entregue;4
+PED00529;Ana Silva;Anápolis;Goiás;07/02/2025;12/02/2025;2025-02-12;TransBrasil;56.21;Entregue;3
+PED00945;Gabriela Souza;Curitiba;pr;2025-01-09;11-01-2025;19-01-2025;  ENTREGA JÁ ;25.48;ENTREGUE;2
+PED00266;Natan Ribeiro;  ANÁPOLIS ;GO;09/08/2025;11/08/2025;11/08/2025;Entrega Já;39.65;ENTREGUE ;3
+PED01113;Diego Alves;belém;PA;27/08/2025;05/09/2025;11-09-2025;Correios;47.19;ENTREGUE;2
+PED00729;Hugo Pereira;Anápolis;go;26-06-2025;28/06/2025;2025-06-28;  ENTREGA JÁ ;59.87;ENTREGUE;4
+PED00291;João Lucas;salvador;BA;2025-10-02;2025-10-08;2025-10-08;rápido log;27.13;entregue;4
+PED00502;Gabriela Souza;Curitiba;PR;31/02/2025;2025-11-20;28/11/2025;Entrega Já;21.61;entregue;3
+PED01030;Patrícia Melo;Belém;PA;03-11-2025;11/11/2025;2025-11-19;TransBrasil;59.22;Entregue;2
+PED01140;  CAMILA ROCHA ;Brasília;DF;09/10/2025;2025-10-12;13/10/2025;rápido log;40,55;entregue;
+PED00621;João Lucas;  BRASÍLIA ;DF;2025-04-26;2025-04-29;2025-04-27;Rápido Log;17.56;Entregue;4
+PED01071;Hugo Pereira;Curitiba;pr;2025-01-26;01-02-2025;;Correios;38,63;em transito;
+PED00429;Gabriela Souza;Brasília;DF;2025-06-27;2025-06-30;28/06/2025;Rápido Log;18,55;ENTREGUE ;5
+PED01064;Mariana Dias;Belo Horizonte;mg;31-05-2025;06-06-2025;28/05/2025;Correios;24,27;ENTREGUE;4
+PED00145;joão lucas;São Paulo;SP;2025-02-18;21-02-2025;21/02/2025;Rápido Log;58,11;Entregue;4
+PED00178;Isabela Santos;Brasília;DF;06-04-2025;08/04/2025;08/04/2025;Entrega Já;36.97;Entregue;5
+PED00823;;Recife;PE;26-11-2025;2025-12-02;2025-12-01;rápido log;14.53;ENTREGUE;4
+PED01178;hugo pereira;Goiânia;Goiás;19-09-2025;21-09-2025;26/09/2025;Entrega Já;59.87;entregue;
+PED01011;Isabela Santos;Recife;PE;2025-03-03;2025-03-08;07-03-2025;Entrega Já;43.42;entregue;5
+PED01067;Felipe Martins;Salvador;BA;2025-09-20;25/09/2025;2025-10-03;Entrega Já;33.27;ENTREGUE;1
+PED00896;Patrícia Melo;  FORTALEZA ;CE;2025-07-05;2025-07-10;2025-07-09;Entrega Já;57,41;ENTREGUE;3
+PED00475;Diego Alves;Manaus;AM;15-02-2025;23-02-2025;22/02/2025;TransBrasil;62.03;ENTREGUE;4
+PED01087;Bruno Costa;Belém;PA;2025-11-04;2025-11-10;09/11/2025;rápido log;61.81;Entregue;-1
+PED00489;Gabriela Souza;Belém;PA;2025-08-05;2025-08-10;18-08-2025;entrega já;42.54;Entregue;2
+PED00277;Hugo Pereira;Porto Alegre;rs;2025-01-21;24-01-2025;26/01/2025;Rápido Log;59,93;entregue;3
+PED00302;gabriela souza;São Paulo;SP;2025-05-01;06/05/2025;2025-05-10;TransBrasil;55.42;Entregue;3
+PED00953;Ana Silva;brasília;DF;2025-09-30;2025-10-02;03-10-2025;Entrega Já;37,08;entregue;3
+PED00668;João Lucas;Salvador;BA;2025-05-27;2025-06-01;06/06/2025;Entrega Já;42,94;ENTREGUE ;3
+PED00725;Eduarda Lima;  ANÁPOLIS ;go;10-01-2025;13/01/2025;15-01-2025;Rápido Log;51.88;ENTREGUE ;1
+PED01073;Eduarda Lima;Curitiba;PR;26/06/2025;2025-06-28;27/06/2025;Entrega Já;14.92;entregue;5
+PED00644;Bruno Costa;Goiânia;GO;2025-06-06;2025-06-12;13-06-2025;Correios;44,72;ENTREGUE ;
+PED00101;Hugo Pereira;  CURITIBA ;PR;29/06/2025;2025-07-01;2025-06-30;Entrega Já;24.54;ENTREGUE;5
+PED00460;Isabela Santos;Campinas;SP;22/10/2025;28/10/2025;2025-10-28;correios;55.62;DEVOLVIDO;
+PED00562;patrícia melo;  GOIÂNIA ;Goiás;28-05-2025;2025-06-02;2025-06-02;TransBrasil;28,69;entregue;4
+PED00456;Diego Alves;  SÃO PAULO ;sp;2025-11-24;30-11-2025;30/11/2025;Correios;43,49;entregue;5
+PED00715;Camila Rocha;campinas;SP;14-03-2025;2025-03-19;19/03/2025;TransBrasil;42,25;entregue;5
+PED00177;  NATAN RIBEIRO ;Anápolis;GO;16-08-2025;18-08-2025;18/08/2025;Entrega Já;16.8;ENTREGUE;
+PED00356;Mariana Dias;Fortaleza;CE;2025-04-04;2025-04-12;11/04/2025;TransBrasil;52.04;Entregue;5
+PED00804;Bruno Costa;Campinas;sp;2025-10-29;04/11/2025;04/11/2025;Correios;33.91;ENTREGUE;4
+PED00930;Bruno Costa;Rio de Janeiro;RJ;2025-10-27;30-10-2025;2025-10-28;Rápido Log;21.2;ENTREGUE;
+PED01118;Larissa Gomes;Brasília;DF;2025-06-21;2025-06-24;;Rápido Log;19.34;EM TRANSITO ;
+PED01114;Ana Silva;Rio de Janeiro;rj;2025-08-29;04-09-2025;2025-09-06;Correios;37,0;entregue;3
+PED00888;Diego Alves;Belém;PA;2025-09-12;21-09-2025;20/09/2025;Correios;38,39;ENTREGUE ;5
+PED00110;patrícia melo;Belo Horizonte;MG;19-05-2025;25-05-2025;25/05/2025;correios;48.37;entregue;5
+PED00976;Ana Silva;Porto Alegre;RS;10/01/2025;2025-01-12;12-01-2025;Entrega Já;56.89;ENTREGUE ;5
+PED00666;felipe martins;Rio de Janeiro;Rio de Janeiro;2025-08-25;30-08-2025;29-08-2025;TransBrasil;23.19;Entregue;5
+PED00522;Felipe Martins;Manaus;AM;22/04/2025;01/05/2025;29-04-2025;Correios;80,22;Entregue;4
+PED00606;Mariana Dias;Manaus;AM;21-09-2025;2025-09-27;2025-09-26;rápido log;74.47;entregue;5
+PED01045;Mariana Dias;Fortaleza;CE;01/05/2025;2025-05-06;2025-05-04;Entrega Já;54.64;ENTREGUE ;
+PED01016;Diego Alves;Curitiba;PR;2025-06-03;2025-06-08;2025-06-06;TransBrasil;41.2;entregue;3
+PED01090;Ana Silva;Goiânia;GO;22/10/2025;2025-10-27;2025-10-27;TransBrasil;48.53;ENTREGUE ;4
+PED00968;Camila Rocha;  SÃO PAULO ;sp;2025-06-02;05-06-2025;2025-06-03;Rápido Log;21.81;ENTREGUE;3
+PED00790;Patrícia Melo;Curitiba;PR;2025-08-26;31/08/2025;2025-08-30;TransBrasil;39,28;ENTREGUE;3
+PED00624;eduarda lima;Goiânia;GO;06/04/2025;08/04/2025;08-04-2025;Entrega Já;48.31;entregue;
+PED00755;Bruno Costa;São Paulo;sp;08/06/2025;2025-06-10;10/06/2025;Entrega Já;57.15;ENTREGUE;5
+PED00649;Felipe Martins;São Paulo;São Paulo;27/03/2025;2025-03-29;28/03/2025;Entrega Já;24.12;ENTREGUE ;3
+PED00288;  HUGO PEREIRA ;Salvador;BA;2025-09-24;2025-10-03;2025-10-01;Correios;14.69;ENTREGUE ;3
+PED00670;Diego Alves;Fortaleza;ce;13-02-2025;2025-02-19;18/02/2025;rápido log;40.4;ENTREGUE ;5
+PED00988;  DIEGO ALVES ;curitiba;PR;2025-05-15;2025-05-21;21/05/2025;Correios;23,96;ENTREGUE ;5
+PED00521;Eduarda Lima;Fortaleza;CE;06-08-2025;11/08/2025;11-08-2025;entrega já;41.8;Entregue;3
+PED00272;Hugo Pereira;Manaus;AM;2025-07-17;2025-07-26;26-07-2025;  CORREIOS ;82,87;ENTREGUE ;5
+PED00895;bruno costa;Belém;PA;04-11-2025;2025-11-13;13/11/2025;Correios;60.84;ENTREGUE ;5
+PED00559;  ANA SILVA ;Salvador;BA;19/04/2025;25/04/2025;2025-04-23;Rápido Log;57,56;ENTREGUE;3
+PED01137;Diego Alves;Campinas;sp;09/05/2025;2025-05-14;2025-05-12;  TRANSBRASIL ;25.2;Entregue;5
+PED00132;  DIEGO ALVES ;Belo Horizonte;MG;22/01/2025;25-01-2025;2025-01-23;Rápido Log;59,45;Entregue;5
+PED01080;  JOÃO LUCAS ;Brasília;df;2025-02-27;02-03-2025;2025-03-01;Rápido Log;51.14;ENTREGUE;5
+PED00646;Felipe Martins;Campinas;São Paulo;2025-03-04;2025-03-06;06/03/2025;Entrega Já;R$ 25.81;entregue;4
+PED00880;Isabela Santos;São Paulo;São Paulo;2025-07-16;2025-07-22;2025-07-22;  CORREIOS ;21.01;ENTREGUE;4
+PED00477;Larissa Gomes;Recife;pe;26/06/2025;2025-07-04;2025-07-04;  TRANSBRASIL ;20.34;ENTREGUE;5
+PED01161;Patrícia Melo;Porto Alegre;RS;2025-06-17;23-06-2025;2025-06-23;Correios;54,57;entregue;5
+PED00822;natan ribeiro;  ANÁPOLIS ;Goiás;2025-10-30;02-11-2025;31-10-2025;rápido log;37,82;entregue;4
+PED00340;  LARISSA GOMES ;Porto Alegre;rs;2025-06-30;2025-07-02;2025-07-04;Entrega Já;47,05;ENTREGUE ;1
+PED00142;Gabriela Souza;recife;pe;22-04-2025;30-04-2025;2025-04-28;TransBrasil;14,55;ENTREGUE;5
+PED00806;Diego Alves;Salvador;BA;27-02-2025;2025-03-08;2025-03-07;Correios;46,69;Entregue;4
+PED00763;  HUGO PEREIRA ;Curitiba;PR;15-04-2025;17-04-2025;2025-04-19;Entrega Já;54.69;Entregue;2
+PED00243;Patrícia Melo;Goiânia;go;2025-06-09;11-06-2025;10-06-2025;Entrega Já;28,22;ENTREGUE;
+PED00104;Camila Rocha;Salvador;BA;2025-01-01;06/01/2025;2025-01-05;Entrega Já;52.5;ENTREGUE ;5
+PED00561;gabriela souza;Curitiba;PR;07/04/2025;2025-04-10;10/04/2025;Rápido Log;48,38;ENTREGUE ;4
+PED01054;Hugo Pereira;Belo Horizonte;MG;2025-11-11;13-11-2025;2025-11-12;Entrega Já;12,89;ENTREGUE ;5
+PED00451;Larissa Gomes;  FORTALEZA ;CE;18-07-2025;2025-07-24;22/07/2025;  RÁPIDO LOG ;19.24;Entregue;4
+PED01145;Ana Silva;Anápolis;GO;2025-08-03;06-08-2025;06/08/2025;Rápido Log;44.42;Devolvido;
+PED01053;eduarda lima;Porto Alegre;RS;10/05/2025;16/05/2025;15-05-2025;Correios;55,53;entregue;5
+PED00925;Larissa Gomes;Anápolis;go;2025-02-18;2025-02-24;25/02/2025;Correios;22.99;DEVOLVIDO;
+PED00066;Diego Alves;Belo Horizonte;mg;2025-11-24;2025-11-29;2025-11-29;TransBrasil;47.79;Entregue;4
+PED00566;Isabela Santos;Brasília;DF;25/08/2025;2025-08-31;2025-08-30;  CORREIOS ;53.37;ENTREGUE;3
+PED00996;João Lucas;Belo Horizonte;MG;26/06/2025;2025-06-28;2025-07-05;  ENTREGA JÁ ;25,33;ENTREGUE ;1
+PED00750;Camila Rocha;Manaus;am;27-02-2025;2025-03-07;08-03-2025;TransBrasil;45.65;Entregue;3
+PED00191;João Lucas;Belo Horizonte;MG;02/03/2025;2025-03-08;06-03-2025;Correios;38.98;Entregue;5
+PED00307;  PATRÍCIA MELO ;fortaleza;CE;2025-07-04;10-07-2025;08-07-2025;Rápido Log;32,77;Entregue;
+PED00156;Eduarda Lima;Manaus;AM;2025-10-16;2025-10-22;2025-10-20;Rápido Log;51,52;ENTREGUE;5
+PED00408;eduarda lima;Salvador;BA;30/07/2025;07-08-2025;2025-08-07;TransBrasil;19.78;ENTREGUE;3
+PED00144;Ana Silva;Campinas;SP;16/01/2025;18/01/2025;17-01-2025;  ENTREGA JÁ ;59,65;entregue;
+PED00994;Larissa Gomes;Fortaleza;ce;28-07-2025;02-08-2025;;Entrega Já;27.14;EM TRANSITO ;
+PED00159;Mariana Dias;Recife;PE;2025-05-17;2025-05-22;2025-05-29;Entrega Já;51,91;ENTREGUE;2
+PED00667;Eduarda Lima;recife;PE;25-09-2025;03-10-2025;2025-10-03;TransBrasil;33.75;entregue;
+PED00654;Felipe Martins;Rio de Janeiro;rj;2025-01-05;2025-01-07;2025-01-12;Entrega Já;50.41;entregue;3
+PED00604;Hugo Pereira;belém;pa;2025-08-07;2025-08-12;2025-08-12;Entrega Já;46.7;Entregue;
+PED01190;Camila Rocha;Campinas;SP;31-03-2025;2025-04-06;2025-04-06;Correios;49.63;Entregue;4
+PED00906;Bruno Costa;Belo Horizonte;MG;22-11-2025;2025-11-28;2025-11-26;Correios;13,63;Devolvido;
+PED00653;  EDUARDA LIMA ;Brasília;DF;04/01/2025;2025-01-09;2025-01-07;TransBrasil;51.22;ENTREGUE ;5
+PED00389;Hugo Pereira;Anápolis;GO;2025-02-28;2025-03-03;2025-03-03;Rápido Log;48,66;ENTREGUE ;5
+PED00849;patrícia melo;Porto Alegre;RS;31/02/2025;2025-02-28;2025-03-01;Entrega Já;38.05;entregue;
+PED00771;João Lucas;Anápolis;GO;23/01/2025;25-01-2025;2025-01-24;Entrega Já;44.62;Entregue;
+PED00283;Felipe Martins;São Paulo;SP;06-10-2025;09-10-2025;2025-10-08;  RÁPIDO LOG ;43.46;entregue;4
+PED00442;Patrícia Melo;  CAMPINAS ;São Paulo;2025-06-22;2025-06-27;2025-07-03;TransBrasil;23.63;ENTREGUE ;3
+PED00002;Diego Alves;Goiânia;GO;2025-11-24;2025-11-30;29/11/2025;Correios;40,59;ENTREGUE ;
+PED00558;Mariana Dias;Salvador;ba;2025-10-03;2025-10-08;2025-10-06;Entrega Já;25,83;Entregue;
+PED00563;Hugo Pereira;Brasília;DF;2025-11-06;12/11/2025;2025-11-10;Correios;33.93;ENTREGUE ;
+PED01069;Eduarda Lima;Campinas;SP;2025-05-24;27-05-2025;2025-05-25;Rápido Log;33,42;ENTREGUE;
+PED00403;  GABRIELA SOUZA ;Goiânia;GO;26-01-2025;2025-01-28;2025-01-28;Entrega Já;14.73;ENTREGUE ;
+PED00959;Eduarda Lima;Goiânia;go;12-03-2025;14/03/2025;14-03-2025;  ENTREGA JÁ ;29.02;entregue;5
+PED00118;Gabriela Souza;Manaus;am;07/11/2025;2025-11-13;13/11/2025;Rápido Log;65,34;ENTREGUE ;4
+PED01002;Patrícia Melo;Recife;pe;23/06/2025;2025-06-28;2025-07-05;Entrega Já;41,23;ENTREGUE ;1
+PED00574;Natan Ribeiro;campinas;sp;2025-08-07;2025-08-13;11/08/2025;Correios;39.39;ENTREGUE;3
+PED00767;João Lucas;  RIO DE JANEIRO ;RJ;2025-08-01;2025-08-03;2025-08-03;entrega já;34,53;ENTREGUE ;4
+PED00794;  LARISSA GOMES ;Salvador;BA;2025-02-15;2025-02-21;21/02/2025;Rápido Log;32.93;entregue;4
+PED00007;eduarda lima;Anápolis;GO;07/06/2025;2025-06-13;2025-06-12;Correios;27.89;ENTREGUE ;4
+PED00331;Larissa Gomes;belém;PA;2025-11-27;02-12-2025;24/11/2025;Entrega Já;41.1;ENTREGUE ;
+PED00213;Ana Silva;São Paulo;sp;18-07-2025;21-07-2025;19-07-2025;Rápido Log;26.67;ENTREGUE;5
+PED00963;Diego Alves;Fortaleza;CE;06/10/2025;15-10-2025;2025-10-14;Correios;53,59;ENTREGUE;4
+PED00879;Larissa Gomes;Campinas;SP;21/02/2025;2025-02-27;01-03-2025;Correios;51.84;entregue;
+PED01018;Hugo Pereira;Recife;PE;24-09-2025;2025-09-30;29-09-2025;rápido log;55.46;entregue;5
+PED00758;Felipe Martins;Salvador;BA;17/11/2025;25-11-2025;2025-11-23;TransBrasil;36,47;ENTREGUE ;5
+PED00617;Natan Ribeiro;Goiânia;GO;17-06-2025;2025-06-19;19/06/2025;Entrega Já;19.47;Entregue;5
+PED00175;Isabela Santos;Goiânia;GO;14/05/2025;16/05/2025;2025-05-15;Entrega Já;50,68;ENTREGUE;4
+PED00379;Camila Rocha;Fortaleza;CE;2025-03-12;21/03/2025;21-03-2025;Correios;50.73;Entregue;4
+PED00881;larissa gomes;  MANAUS ;AM;2025-08-17;25/08/2025;23-08-2025;transbrasil;70.65;entregue;5
+PED01181;isabela santos;  GOIÂNIA ;GO;2025-04-13;19/04/2025;2025-04-19;Correios;32,71;entregue;5
+PED00345;Ana Silva;rio de janeiro;Rio de Janeiro;2025-02-17;2025-02-20;2025-02-22;Rápido Log;41.02;ENTREGUE;1
+PED00852;Bruno Costa;belo horizonte;MG;2025-03-25;28/03/2025;2025-03-26;rápido log;41.91;ENTREGUE;5
+PED00184;Mariana Dias;  ANÁPOLIS ;GO;2025-09-19;2025-09-24;2025-09-23;transbrasil;19.55;ENTREGUE;
+PED00664;Diego Alves;Porto Alegre;RS;28/03/2025;02-04-2025;03-04-2025;transbrasil;33,98;ENTREGUE ;3
+PED00688;ana silva;Goiânia;GO;29/08/2025;01-09-2025;31/08/2025;Rápido Log;52,24;ENTREGUE;5
+PED01152;Mariana Dias;Goiânia;GO;28/03/2025;30/03/2025;2025-03-29;Entrega Já;51.14;Entregue;4
+PED01101;bruno costa;  SALVADOR ;BA;31/02/2025;2025-07-04;;TransBrasil;55.96;em transito;
+PED00519;João Lucas;Belém;pa;18/05/2025;27/05/2025;30/05/2025;correios;43,9;entregue;2
+PED00397;gabriela souza;salvador;BA;20/07/2025;2025-07-29;2025-07-31;Correios;56,27;ENTREGUE;2
+PED00221;Eduarda Lima;Brasília;DF;2025-01-01;2025-01-07;06-01-2025;  CORREIOS ;39.29;Entregue;
+PED00483;Isabela Santos;  SÃO PAULO ;SP;2025-06-14;16/06/2025;20-06-2025;Entrega Já;26,2;DEVOLVIDO ;
+PED00030;Felipe Martins;São Paulo;SP;07-07-2025;12/07/2025;2025-07-10;transbrasil;53.04;ENTREGUE ;5
+PED00713;Eduarda Lima;Manaus;AM;13/10/2025;2025-10-19;17-10-2025;  RÁPIDO LOG ;56,28;ENTREGUE ;3
+PED01150;Felipe Martins;Manaus;AM;24-11-2025;02/12/2025;2025-12-02;TransBrasil;84.78;Entregue;5
+PED00871;Eduarda Lima;manaus;AM;07/03/2025;13/03/2025;2025-03-11;Rápido Log;41.63;Entregue;
+PED00920;Diego Alves;belo horizonte;MG;01/03/2025;06/03/2025;06-03-2025;TransBrasil;46.95;ENTREGUE;dez
+PED00173;Isabela Santos;  FORTALEZA ;CE;2025-10-08;2025-10-17;16/10/2025;  CORREIOS ;53,28;Entregue;3
+PED00089;Ana Silva;Rio de Janeiro;Rio de Janeiro;2025-06-05;07/06/2025;09/06/2025;Entrega Já;29.16;Entregue;3
+PED00885;Diego Alves;Porto Alegre;rs;13/10/2025;2025-10-18;18-10-2025;TransBrasil;55,99;entregue;5
+PED01077;Camila Rocha;goiânia;GO;2025-11-01;04-11-2025;04-11-2025;Rápido Log;43.3;ENTREGUE ;3
+PED00478;eduarda lima;Goiânia;GO;06/02/2025;2025-02-09;07-02-2025;rápido log;21,14;entregue;5
+PED00541;Isabela Santos;belo horizonte;MG;2025-01-17;2025-01-19;18-01-2025;Entrega Já;R$ 14,83;ENTREGUE ;4
+PED01012;Ana Silva;Campinas;SP;02/03/2025;07-03-2025;2025-03-06;TransBrasil;34,69;entregue;5
+PED00901;Eduarda Lima;Anápolis;GO;26-08-2025;01/09/2025;30-08-2025;Correios;39.74;ENTREGUE ;5
+PED01197;Isabela Santos;Recife;PE;13-06-2025;2025-06-21;19-06-2025;TransBrasil;27,4;ENTREGUE ;3
+PED00636;Felipe Martins;Belo Horizonte;MG;2025-07-27;2025-08-02;2025-08-01;Correios;40.46;ENTREGUE;5
+PED01169;Gabriela Souza;Porto Alegre;RS;13-03-2025;18/03/2025;2025-03-16;TransBrasil;38.83;entregue;
+PED00749;Camila Rocha;Fortaleza;CE;21-05-2025;2025-05-27;2025-05-30;  RÁPIDO LOG ;39,93;Entregue;3
+PED00746;Mariana Dias;Belo Horizonte;MG;04/09/2025;2025-09-06;10-09-2025;  ENTREGA JÁ ;26,56;ENTREGUE;3
+PED00479;Gabriela Souza;Salvador;BA;2025-07-24;2025-08-01;01-08-2025;TransBrasil;34,81;entregue;3
+PED00440;;Curitiba;PR;24/05/2025;30/05/2025;2025-05-30;Correios;54.26;Entregue;3
+PED00817;  CAMILA ROCHA ;Recife;PE;16-09-2025;21-09-2025;2025-09-28;Entrega Já;30,49;Entregue;3
+PED00259;Larissa Gomes;Recife;PE;06/06/2025;14-06-2025;2025-06-14;transbrasil;44.61;ENTREGUE;3
+PED01175;João Lucas;são paulo;SP;24-09-2025;2025-09-30;03-10-2025;Correios;26,69;ENTREGUE;1
+PED01144;Diego Alves;Salvador;BA;18-10-2025;2025-10-23;21/10/2025;entrega já;30,65;entregue;
+PED01037;Eduarda Lima;Rio de Janeiro;rj;2025-02-22;2025-02-27;27/02/2025;TransBrasil;17.47;ENTREGUE;5
+PED00140;Larissa Gomes;são paulo;SP;2025-02-12;18/02/2025;16-02-2025;Correios;35.67;devolvido;
+PED00318;Larissa Gomes;Recife;PE;2025-03-16;21-03-2025;19-03-2025;Entrega Já;27.21;entregue;4
+PED00264;eduarda lima;fortaleza;ce;2025-10-29;2025-11-07;07-11-2025;  CORREIOS ;19,72;ENTREGUE;5
+PED01033;Camila Rocha;Brasília;DF;26/07/2025;2025-08-01;2025-07-31;Correios;28,97;Entregue;3
+PED00997;gabriela souza;Fortaleza;CE;07-08-2025;15/08/2025;2025-08-14;TransBrasil;58.48;entregue;5
+PED00568;Hugo Pereira;Salvador;BA;2025-04-10;16/04/2025;16-04-2025;rápido log;42.76;ENTREGUE ;4
+PED00753;João Lucas;Manaus;am;2025-09-19;27-09-2025;;TransBrasil;38.84;em transito;
+PED00641;Larissa Gomes;Belo Horizonte;MG;2025-05-29;04/06/2025;02/06/2025;Correios;20.49;ENTREGUE ;5
+PED01088;Camila Rocha;curitiba;PR;11-04-2025;2025-04-14;2025-04-13;Rápido Log;20,79;Entregue;4
+PED00100;Mariana Dias;  PORTO ALEGRE ;RS;2025-03-25;2025-03-30;28/03/2025;  TRANSBRASIL ;14.71;entregue;5
+PED00645;Camila Rocha;Goiânia;Goiás;2025-10-06;08/10/2025;2025-10-15;Entrega Já;47.88;entregue;3
+PED00732;Bruno Costa;São Paulo;SP;2025-08-28;31-08-2025;2025-08-29;Rápido Log;26.79;entregue;3
+PED00935;Larissa Gomes;anápolis;GO;07-05-2025;2025-05-13;2025-05-13;Correios;51,78;ENTREGUE ;5
+PED00564;Eduarda Lima;São Paulo;São Paulo;2025-04-25;2025-04-30;;TransBrasil;53.51;em transito;
+PED00687;Ana Silva;Recife;PE;10/10/2025;19-10-2025;2025-10-19;Correios;57.44;Entregue;5
+PED00527;João Lucas;Salvador;ba;2025-08-28;2025-09-02;01-09-2025;Entrega Já;13.81;ENTREGUE;5
+PED01180;Felipe Martins;São Paulo;SP;2025-03-23;29-03-2025;2025-03-29;Correios;24.48;Entregue;5
+PED00467;Hugo Pereira;Manaus;am;2025-05-19;27-05-2025;26/05/2025;transbrasil;65,95;Entregue;4
+PED00704;Diego Alves;  BELO HORIZONTE ;mg;04-02-2025;06-02-2025;05/02/2025;entrega já;44.56;ENTREGUE;5
+PED00064;Mariana Dias;Fortaleza;CE;2025-04-17;23-04-2025;2025-05-01;Rápido Log;32,63;ENTREGUE ;2
+PED00363;Felipe Martins;Fortaleza;CE;04/08/2025;2025-08-13;11/08/2025;Correios;50,17;ENTREGUE ;
+PED00054;Natan Ribeiro;Fortaleza;ce;13-03-2025;21-03-2025;2025-03-22;TransBrasil;59,68;entregue;2
+PED00682;Isabela Santos;Goiânia;GO;2025-04-04;2025-04-10;10-04-2025;  CORREIOS ;49.69;entregue;4
+PED00042;Diego Alves;Belo Horizonte;MG;22/11/2025;2025-11-25;2025-11-24;Rápido Log;13.96;entregue;7
+PED00063;  HUGO PEREIRA ;Manaus;AM;2025-04-03;2025-04-12;12-04-2025;Correios;70,76;ENTREGUE;5
+PED00546;Eduarda Lima;Recife;PE;2025-08-02;2025-08-08;08-08-2025;Rápido Log;57.95;devolvido;
+PED00195;Hugo Pereira;São Paulo;SP;2025-03-31;05/04/2025;2025-04-03;TransBrasil;15.47;ENTREGUE;
+PED00914;ana silva;Belém;PA;31-01-2025;08/02/2025;2025-02-07;TransBrasil;72.76;ENTREGUE;5
+PED00408;eduarda lima;Salvador;BA;30/07/2025;07-08-2025;2025-08-07;TransBrasil;19.78;ENTREGUE;3
+PED01162;  HUGO PEREIRA ;Brasília;df;2025-10-12;17/10/2025;2025-10-16;TransBrasil;36,5;ENTREGUE ;3
+PED01129;Felipe Martins;  SALVADOR ;BA;01/01/2025;2025-01-09;2025-01-07;TransBrasil;17.25;ENTREGUE;3
+PED01013;Diego Alves;Porto Alegre;RS;16-08-2025;2025-08-18;2025-08-17;Entrega Já;15.67;entregue;5
+PED00238;Gabriela Souza;Goiânia;GO;11-05-2025;17-05-2025;16-05-2025;Correios;45,72;ENTREGUE;4
+PED00858;Camila Rocha;  PORTO ALEGRE ;RS;10-06-2025;2025-06-15;2025-06-14;transbrasil;51,37;ENTREGUE;5
+PED00681;João Lucas;Belém;PA;17-07-2025;2025-07-22;20/07/2025;Entrega Já;50.11;entregue;5
+PED00532;Isabela Santos;Campinas;SP;2025-03-01;2025-03-03;2025-03-03;Entrega Já;27,95;ENTREGUE ;4
+PED01068;Gabriela Souza;Brasília;DF;2025-04-17;20-04-2025;2025-04-22;Rápido Log;38.56;ENTREGUE ;1
+PED00060;Diego Alves;são paulo;São Paulo;2025-08-24;2025-08-27;2025-08-26;Rápido Log;39.29;entregue;
+PED00153;Bruno Costa;são paulo;São Paulo;2025-11-10;15-11-2025;14/11/2025;  TRANSBRASIL ;34.58;ENTREGUE;5
+PED00013;Isabela Santos;Salvador;BA;2025-07-12;21/07/2025;2025-07-19;Correios;27.46;Entregue;5
+PED00106;Hugo Pereira;Brasília;DF;09/11/2025;2025-11-15;16-11-2025;correios;39.3;ENTREGUE ;2
+PED00788;Hugo Pereira;Curitiba;PR;21-06-2025;23-06-2025;2025-06-23;Entrega Já;19.46;Entregue;5
+PED00587;  MARIANA DIAS ;Goiânia;GO;2025-08-31;2025-09-06;11-09-2025;Correios;53.34;ENTREGUE;
+PED00854;Larissa Gomes;  BELO HORIZONTE ;mg;24-10-2025;2025-10-26;2025-10-26;Entrega Já;12,77;ENTREGUE ;3
+PED00809;Natan Ribeiro;Curitiba;PR;2025-05-13;16/05/2025;2025-05-15;  RÁPIDO LOG ;56.92;ENTREGUE ;5
+PED00721;Mariana Dias;  BRASÍLIA ;DF;04/04/2025;2025-04-06;2025-04-06;entrega já;38,1;ENTREGUE ;3
+PED00920;Diego Alves;belo horizonte;MG;01/03/2025;06/03/2025;;TransBrasil;46.95;em transito;dez
+PED00437;Eduarda Lima;Campinas;SP;03-07-2025;2025-07-06;05/07/2025;rápido log;35,86;entregue;4
+PED01009;João Lucas;Recife;PE;2025-02-18;26/02/2025;2025-03-06;TransBrasil;31.61;Entregue;1
+PED00188;Camila Rocha;Manaus;AM;2025-08-02;07/08/2025;2025-08-05;Entrega Já;39.76;ENTREGUE;5
+PED00369;João Lucas;Recife;PE;01-01-2025;10-01-2025;09/01/2025;Correios;23.04;entregue;5
+PED00199;Hugo Pereira;Campinas;São Paulo;2025-03-05;11-03-2025;16/03/2025;Correios;27,31;ENTREGUE ;3
+PED00107;Ana Silva;Rio de Janeiro;RJ;09/07/2025;2025-07-11;2025-07-10;Entrega Já;31.38;entregue;3
+PED00902;Natan Ribeiro;Recife;PE;2025-04-29;2025-05-07;2025-05-09;TransBrasil;18.46;ENTREGUE ;2
+PED00258;Mariana Dias;São Paulo;SP;19-04-2025;25-04-2025;25/04/2025;Correios;29.66;ENTREGUE;5
+PED00889;Eduarda Lima;Curitiba;PR;17/01/2025;2025-01-22;21/01/2025;TransBrasil;16.24;ENTREGUE;4
+PED00590;João Lucas;campinas;São Paulo;2025-06-09;15-06-2025;2025-06-16;Correios;45,26;ENTREGUE;1
+PED00534;Patrícia Melo;Curitiba;PR;24/05/2025;2025-05-29;29-05-2025;TransBrasil;50,89;Entregue;3
+PED00497;Isabela Santos;Belém;PA;2025-08-11;2025-08-16;2025-08-16;Entrega Já;81,7;entregue;5
+PED00956;patrícia melo;Belém;PA;06-07-2025;15/07/2025;2025-07-19;Correios;68.93;ENTREGUE ;3
+PED00213;Ana Silva;São Paulo;sp;18-07-2025;21-07-2025;19-07-2025;Rápido Log;26.67;ENTREGUE;5
+PED00923;Natan Ribeiro;Campinas;SP;2025-09-27;2025-10-02;2025-10-02;TransBrasil;29,78;ENTREGUE;
+PED00577;  MARIANA DIAS ;Goiânia;Goiás;2025-07-22;2025-07-28;27-07-2025;Correios;55.52;entregue;5
+PED00088;  GABRIELA SOUZA ;  RECIFE ;pe;23-06-2025;2025-06-29;2025-06-29;rápido log;37.0;entregue;4
+PED00059;Eduarda Lima;campinas;São Paulo;12/09/2025;15/09/2025;13-09-2025;Rápido Log;52.51;entregue;5
+PED00372;Isabela Santos;Belo Horizonte;MG;2025-07-15;18-07-2025;16-07-2025;rápido log;23.48;ENTREGUE;0
+PED00650;Patrícia Melo;são paulo;São Paulo;2025-03-29;03-04-2025;03-04-2025;TransBrasil;25,96;ENTREGUE ;5
+PED00886;Eduarda Lima;  SÃO PAULO ;São Paulo;26-04-2025;2025-05-02;2025-05-02;  CORREIOS ;54,51;ENTREGUE ;4
+PED00035;Bruno Costa;Campinas;SP;2025-11-02;2025-11-08;07/11/2025;Correios;38,75;ENTREGUE ;3
+PED00261;Felipe Martins;fortaleza;CE;2025-07-27;2025-08-01;2025-07-30;Entrega Já;53,67;ENTREGUE;3
+PED00119;Ana Silva;Brasília;DF;04-08-2025;2025-08-09;08/08/2025;TransBrasil;36.26;entregue;5
+PED00998;Eduarda Lima;Campinas;SP;29/03/2025;03/04/2025;2025-04-01;TransBrasil;13.16;Entregue;4
+PED00800;eduarda lima;Brasília;DF;12/01/2025;2025-01-18;2025-01-20;Correios;49,32;Entregue;3
+PED00702;Diego Alves;Curitiba;PR;2025-08-01;2025-08-06;2025-08-06;TransBrasil;56,34;ENTREGUE;5
+PED00182;Patrícia Melo;Goiânia;GO;2025-10-07;2025-10-09;08/10/2025;Entrega Já;29.84;Entregue;
+PED00839;João Lucas;Recife;PE;31-07-2025;06-08-2025;2025-08-06;Rápido Log;48,12;Entregue;5
+PED00825;Mariana Dias;Brasília;DF;2025-01-15;21-01-2025;2025-01-20;Correios;21,28;Entregue;5
+PED00193;Patrícia Melo;Curitiba;PR;09-03-2025;14-03-2025;12-03-2025;TransBrasil;33.01;ENTREGUE;3
+PED00709;Bruno Costa;manaus;AM;2025-04-07;15/04/2025;2025-04-16;TransBrasil;53,18;entregue;2
+PED00802;João Lucas;Porto Alegre;RS;30-07-2025;05/08/2025;2025-08-04;Correios;20.56;Entregue;
+PED01061;Hugo Pereira;fortaleza;CE;2025-01-23;2025-01-28;2025-01-29;Entrega Já;17.34;entregue;2
+PED01159;  BRUNO COSTA ;Belém;PA;19/06/2025;2025-06-25;2025-06-23;Rápido Log;78,27;ENTREGUE ;
+PED00454;Patrícia Melo;Porto Alegre;RS;2025-09-09;2025-09-15;2025-09-13;Correios;40.91;entregue;4
+PED00619;Mariana Dias;Manaus;AM;12/06/2025;17/06/2025;2025-06-16;  ENTREGA JÁ ;66.62;entregue;
+PED00268;Felipe Martins;Manaus;AM;2025-04-03;2025-04-11;2025-04-11;TransBrasil;42.17;Entregue;3
+PED01174;Ana Silva;Campinas;sp;2025-05-31;06-06-2025;07/06/2025;Correios;50,46;Entregue;3
+PED00863;Patrícia Melo;Fortaleza;CE;02-01-2025;2025-01-08;2025-01-07;rápido log;17,63;entregue;5
+PED00295;hugo pereira;Goiânia;go;29-09-2025;04-10-2025;03/10/2025;TransBrasil;43.08;Entregue;5
+PED01001;Felipe Martins;  BELÉM ;PA;2025-11-16;21-11-2025;20-11-2025;Entrega Já;63,98;ENTREGUE ;7
+PED00315;Patrícia Melo;Rio de Janeiro;RJ;04-08-2025;2025-08-07;2025-08-07;Rápido Log;46.06;entregue;7
+PED01026;Isabela Santos;  RIO DE JANEIRO ;RJ;02/06/2025;2025-06-08;07/06/2025;Correios;44.26;ENTREGUE ;4
+PED00233;Isabela Santos;Salvador;BA;23-11-2025;2025-11-29;30-11-2025;Rápido Log;58,96;ENTREGUE;2
+PED00468;Hugo Pereira;São Paulo;sp;2025-02-10;2025-02-15;;TransBrasil;26.97;EM TRANSITO;
+PED00743;  JOÃO LUCAS ;São Paulo;sp;2025-10-06;09/10/2025;2025-10-07;  RÁPIDO LOG ;56.69;ENTREGUE ;5
+PED00511;Natan Ribeiro;Fortaleza;CE;06-07-2025;2025-07-15;18-07-2025;Correios;43.94;ENTREGUE ;
+PED00723;eduarda lima;Curitiba;PR;12-05-2025;17-05-2025;17-05-2025;TransBrasil;49,4;entregue;4
+PED00383;Gabriela Souza;Fortaleza;CE;20/11/2025;2025-11-29;28-11-2025;Correios;34.88;ENTREGUE;5
+PED00627;Patrícia Melo;Anápolis;GO;14/06/2025;2025-06-20;2025-06-19;Correios;51.13;ENTREGUE;4
+PED00010;Gabriela Souza;Belo Horizonte;MG;2025-01-26;2025-01-28;2025-01-27;Entrega Já;32.51;entregue;4
+PED00975;Eduarda Lima;Belém;PA;10-03-2025;2025-03-16;2025-03-14;Rápido Log;61.53;entregue;5
+PED00108;Mariana Dias;rio de janeiro;RJ;2025-09-13;2025-09-15;19/09/2025;Entrega Já;21.16;Entregue;2
+PED00036;eduarda lima;São Paulo;SP;25/11/2025;2025-11-27;2025-11-29;Entrega Já;25.53;ENTREGUE ;
+PED00248;Larissa Gomes;Belo Horizonte;MG;2025-05-09;12/05/2025;2025-05-11;Rápido Log;50.4;Entregue;5
+PED00469;João Lucas;Anápolis;GO;14-06-2025;2025-06-17;2025-06-16;Rápido Log;56.35;Entregue;5
+PED00073;Felipe Martins;  ANÁPOLIS ;GO;11-04-2025;13-04-2025;18/04/2025;Entrega Já;18.55;Entregue;1
+PED00037;felipe martins;  SÃO PAULO ;São Paulo;2025-09-11;17/09/2025;17-09-2025;Correios;57,79;DEVOLVIDO;
+PED00448;Isabela Santos;  FORTALEZA ;CE;2025-11-04;2025-11-13;2025-11-12;correios;32,58;Entregue;4
+PED00855;  DIEGO ALVES ;Recife;PE;11-06-2025;20/06/2025;;Correios;53.17;EM TRANSITO;
+PED01106;Patrícia Melo;Rio de Janeiro;RJ;27/07/2025;2025-08-02;01/08/2025;Correios;13,85;entregue;
+PED00774;Mariana Dias;São Paulo;São Paulo;2025-10-11;17-10-2025;2025-10-20;Correios;43,46;entregue;3
+PED01031;Bruno Costa;Belo Horizonte;MG;2025-10-21;27/10/2025;;Correios;45.47;EM TRANSITO;
+PED01179;Diego Alves;Anápolis;Goiás;31/02/2025;2025-05-30;30-05-2025;Correios;26,0;ENTREGUE;4
+PED00108;Mariana Dias;rio de janeiro;RJ;2025-09-13;2025-09-15;19/09/2025;Entrega Já;21.16;Entregue;2
+PED00240;João Lucas;brasília;DF;2025-01-04;2025-01-07;2025-01-06;Rápido Log;25,62;entregue;
+PED00831;  NATAN RIBEIRO ;Recife;PE;24-09-2025;2025-10-02;30/09/2025;TransBrasil;20.4;ENTREGUE;5
+PED00149;Isabela Santos;Rio de Janeiro;RJ;2025-02-11;2025-02-14;2025-02-14;Rápido Log;52.63;ENTREGUE ;3
+PED00912;Felipe Martins;  BRASÍLIA ;DF;11/04/2025;2025-04-13;13-04-2025;Entrega Já;53.96;ENTREGUE;
+PED00239;João Lucas;fortaleza;CE;2025-03-10;18/03/2025;2025-03-17;TransBrasil;49.16;entregue;3
+PED00665;mariana dias;recife;PE;21-05-2025;30/05/2025;;Correios;59.57;Em Transito;
+PED00836;Gabriela Souza;Belém;PA;07/03/2025;15-03-2025;15-03-2025;transbrasil;84.27;ENTREGUE ;4
+PED00933;Bruno Costa;Manaus;am;15-05-2025;2025-05-23;2025-05-23;TransBrasil;68.16;entregue;5
+PED00647;isabela santos;Belo Horizonte;MG;27-02-2025;2025-03-02;2025-03-02;  RÁPIDO LOG ;33.51;ENTREGUE ;dez
+PED01006;  LARISSA GOMES ;Belo Horizonte;MG;2025-02-24;27/02/2025;05-03-2025;Rápido Log;13.7;ENTREGUE ;3
+PED00663;joão lucas;Fortaleza;CE;2025-08-21;2025-08-27;29-08-2025;Rápido Log;41.05;Entregue;2
+PED00917;Mariana Dias;  ANÁPOLIS ;Goiás;22-11-2025;28-11-2025;28-11-2025;Correios;34,1;ENTREGUE ;5
+PED00245;Larissa Gomes;salvador;BA;2025-10-13;21/10/2025;19-10-2025;TransBrasil;28.42;ENTREGUE;4
+PED00812;joão lucas;Goiânia;go;14/05/2025;16-05-2025;2025-05-16;Entrega Já;R$ 27.72;entregue;3
+PED00514;Hugo Pereira;Manaus;AM;01/09/2025;2025-09-10;09/09/2025;correios;38.48;ENTREGUE;3
+PED00464;Felipe Martins;Fortaleza;CE;2025-09-02;10-09-2025;10/09/2025;TransBrasil;51,06;ENTREGUE;3
+PED00097;Hugo Pereira;Fortaleza;ce;20-02-2025;01/03/2025;01/03/2025;Correios;53.56;entregue;5
+PED00525;Diego Alves;Belém;PA;27/09/2025;2025-10-03;;Rápido Log;50,3;EM TRANSITO ;
+PED00091;Mariana Dias;Anápolis;GO;2025-03-28;2025-03-30;2025-03-29;Entrega Já;19.42;ENTREGUE ;3
+PED00333;Ana Silva;brasília;DF;2025-09-14;2025-09-19;2025-09-18;TransBrasil;26,72;Entregue;4
+PED00047;Gabriela Souza;Salvador;BA;26-06-2025;2025-07-01;30-06-2025;Entrega Já;41.81;ENTREGUE;5
+PED00232;Hugo Pereira;  MANAUS ;AM;2025-05-28;2025-06-05;2025-06-06;TransBrasil;71.0;Entregue;2
+PED01019;Natan Ribeiro;Fortaleza;CE;31/01/2025;05-02-2025;2025-02-03;entrega já;23,19;entregue;5
+PED00760;Gabriela Souza;rio de janeiro;RJ;2025-04-03;05-04-2025;05-04-2025;Entrega Já;18,23;Entregue;4
+PED00506;natan ribeiro;Campinas;SP;2025-06-25;2025-07-01;2025-06-30;correios;35.28;entregue;4
+PED01005;  NATAN RIBEIRO ;anápolis;go;2025-01-11;16-01-2025;14-01-2025;transbrasil;55,61;Entregue;3
+PED00161;Isabela Santos;  SÃO PAULO ;SP;2025-10-14;2025-10-20;2025-10-19;  CORREIOS ;50,73;Entregue;3
+PED00778;Hugo Pereira;Manaus;AM;2025-10-01;10/10/2025;2025-10-09;Correios;45,67;entregue;4
+PED00634;Gabriela Souza;Recife;PE;2025-10-22;28-10-2025;2025-10-27;Rápido Log;23,64;ENTREGUE;
+PED01154;Eduarda Lima;Curitiba;PR;19-08-2025;22/08/2025;2025-08-20;Rápido Log;45.37;entregue;
+PED00536;  DIEGO ALVES ;Recife;PE;02-10-2025;2025-10-07;06-10-2025;  ENTREGA JÁ ;23,0;ENTREGUE;5
+PED00385;Isabela Santos;Campinas;SP;2025-02-19;24/02/2025;2025-02-23;TransBrasil;52.24;ENTREGUE ;
+PED00253;Patrícia Melo;Manaus;am;2025-02-09;17/02/2025;2025-02-19;TransBrasil;43,88;entregue;3
+PED00056;Natan Ribeiro;  CAMPINAS ;SP;27-04-2025;30-04-2025;2025-04-29;Rápido Log;30,7;entregue;3
+PED00019;Bruno Costa;são paulo;SP;13/06/2025;2025-06-19;26-06-2025;  CORREIOS ;25.58;Entregue;3
+PED01098;Hugo Pereira;Goiânia;GO;2025-01-17;19/01/2025;19-01-2025;Entrega Já;14,99;ENTREGUE;
+PED00680;  NATAN RIBEIRO ;Curitiba;PR;2025-05-13;18/05/2025;16/05/2025;TransBrasil;22,42;ENTREGUE ;
+PED00950;Bruno Costa;Goiânia;GO;30/09/2025;2025-10-03;02-10-2025;Rápido Log;52,89;entregue;3
+PED00846;Hugo Pereira;Belém;PA;2025-06-24;2025-07-02;2025-07-02;transbrasil;72.24;ENTREGUE ;5
+PED00661;  FELIPE MARTINS ;Campinas;SP;01-11-2025;2025-11-04;03-11-2025;rápido log;28,72;Entregue;4
+PED01143;Hugo Pereira;Salvador;BA;04-02-2025;2025-02-09;17/02/2025;Entrega Já;15,84;Entregue;3
+PED00222;Patrícia Melo;Manaus;AM;2025-10-25;2025-10-31;29-10-2025;Rápido Log;56,58;ENTREGUE ;4
+PED00284;Ana Silva;Porto Alegre;RS;10/03/2025;12/03/2025;2025-03-15;Entrega Já;12,83;ENTREGUE ;2
+PED00628;ana silva;Goiânia;GO;2025-03-08;13-03-2025;2025-03-11;TransBrasil;57.33;ENTREGUE ;
+PED00255;Patrícia Melo;porto alegre;RS;23/05/2025;2025-05-28;2025-05-27;TransBrasil;41,46;ENTREGUE;5
+PED01014;hugo pereira;  PORTO ALEGRE ;rs;2025-09-03;08/09/2025;2025-09-06;  TRANSBRASIL ;39.16;Entregue;3
+PED00626;João Lucas;porto alegre;rs;2025-10-20;2025-10-22;2025-10-22;Entrega Já;48,61;Entregue;3
+PED00433;Isabela Santos;Recife;PE;28/10/2025;2025-11-06;11-11-2025;Correios;52,82;ENTREGUE;3
+PED00354;felipe martins;Brasília;DF;15/10/2025;2025-10-21;2025-10-23;Correios;43.8;ENTREGUE;1
+PED01127;Bruno Costa;Belo Horizonte;MG;17/08/2025;22/08/2025;2025-08-22;TransBrasil;40.45;Entregue;5
+PED00740;Eduarda Lima;belo horizonte;MG;01-09-2025;2025-09-03;03-09-2025;Entrega Já;35.57;ENTREGUE;4
+PED00236;Ana Silva;São Paulo;SP;18-07-2025;24/07/2025;2025-07-22;Correios;28,58;entregue;5
+PED00200;Hugo Pereira;Porto Alegre;RS;07/07/2025;13/07/2025;2025-07-13;  CORREIOS ;47,71;Entregue;
+PED00211;Camila Rocha;Manaus;AM;2025-07-05;2025-07-10;08/07/2025;  ENTREGA JÁ ;45.45;DEVOLVIDO ;
+PED00033;  GABRIELA SOUZA ;Manaus;AM;01/01/2025;09-01-2025;09-01-2025;TransBrasil;83.86;ENTREGUE ;5
+PED01007;  DIEGO ALVES ;Porto Alegre;rs;24-08-2025;2025-08-29;27-08-2025;TransBrasil;45,22;Entregue;5
+PED00150;Gabriela Souza;Recife;PE;21-03-2025;26/03/2025;24/03/2025;Entrega Já;19.13;Entregue;5
+PED00179;eduarda lima;recife;PE;23-11-2025;2025-12-02;2025-12-07;Correios;58.23;Entregue;3
+PED00087;Gabriela Souza;Recife;PE;11-09-2025;2025-09-20;18-09-2025;correios;12.67;ENTREGUE ;7
+PED00016;Natan Ribeiro;Goiânia;GO;04-06-2025;2025-06-09;09-06-2025;transbrasil;36,31;entregue;4
+PED00571;Gabriela Souza;Porto Alegre;rs;2025-08-16;2025-08-22;2025-08-26;  CORREIOS ;25.46;ENTREGUE;
+PED00982;Ana Silva;São Paulo;SP;06/11/2025;2025-11-11;17/11/2025;TransBrasil;39.03;Entregue;3
+PED00297;Felipe Martins;Anápolis;GO;11-08-2025;17/08/2025;15-08-2025;Correios;46.41;Entregue;3
+PED01119;  HUGO PEREIRA ;Brasília;DF;2025-06-14;2025-06-19;2025-06-18;TransBrasil;18.98;ENTREGUE ;5
+PED01017;eduarda lima;Recife;PE;2025-06-08;2025-06-16;15/06/2025;TransBrasil;45.0;Entregue;
+PED00241;larissa gomes;Campinas;SP;2025-11-26;2025-12-02;2025-12-02;Correios;49,94;entregue;dez
+PED00754;Diego Alves;Belém;PA;2025-01-29;2025-02-07;2025-02-14;Correios;72.44;ENTREGUE;2

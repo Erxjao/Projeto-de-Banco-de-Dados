@@ -1,0 +1,153 @@
+{% extends "base.html" %}
+{% block conteudo %}
+<h3 class="mb-3"><i class="bi bi-funnel"></i> Relatório personalizado</h3>
+<div class="row g-3">
+  <!-- Painel de configuração -->
+  <div class="col-lg-4">
+    <div class="card shadow-sm"><div class="card-body">
+      <label class="form-label fw-semibold">1. Banco de dados</label>
+      <select id="banco" class="form-select mb-3">
+        {% for k, b in bancos.items() %}<option value="{{ k }}">{{ b.nome }}</option>{% endfor %}
+      </select>
+
+      <label class="form-label fw-semibold">2. Tabela ou view</label>
+      <select id="fonte" class="form-select mb-3"></select>
+
+      <label class="form-label fw-semibold d-flex justify-content-between">3. Campos
+        <span><a href="#" id="marcarTodos" class="small">todos</a> · <a href="#" id="desmarcar" class="small">nenhum</a></span></label>
+      <div id="campos" class="border rounded p-2 mb-3" style="max-height:260px;overflow:auto"></div>
+
+      <label class="form-label fw-semibold d-flex justify-content-between">4. Filtros
+        <a href="#" id="addFiltro" class="small"><i class="bi bi-plus-circle"></i> adicionar</a></label>
+      <div id="filtros" class="mb-3"></div>
+
+      <label class="form-label fw-semibold">5. Ordenação e limite</label>
+      <div class="input-group mb-3">
+        <select id="ordem" class="form-select"></select>
+        <select id="direcao" class="form-select" style="max-width:95px"><option>ASC</option><option>DESC</option></select>
+        <input id="limite" type="number" class="form-control" style="max-width:95px" value="500" min="1">
+      </div>
+
+      <button id="executar" class="btn btn-primary w-100"><i class="bi bi-play-fill"></i> Gerar relatório</button>
+    </div></div>
+  </div>
+
+  <!-- Resultado -->
+  <div class="col-lg-8">
+    <div class="card shadow-sm"><div class="card-body">
+      <div class="d-flex justify-content-between align-items-center mb-2">
+        <h5 class="m-0">Resultado <small id="total" class="text-muted"></small></h5>
+        <form id="formExport" method="post" target="_blank" class="d-flex gap-2">
+          <input type="hidden" name="config" id="configExport">
+          <button type="button" class="btn btn-outline-success btn-sm" onclick="exportar('xlsx')"><i class="bi bi-file-earmark-excel"></i> Excel</button>
+          <button type="button" class="btn btn-outline-secondary btn-sm" onclick="exportar('csv')"><i class="bi bi-filetype-csv"></i> CSV</button>
+        </form>
+      </div>
+      <div id="erro" class="alert alert-danger d-none"></div>
+      <div class="table-responsive" style="max-height:520px">
+        <table class="table table-sm table-striped table-hover" id="tabela">
+          <tbody><tr><td class="text-muted p-4">Configure o relatório ao lado e clique em <b>Gerar relatório</b>.</td></tr></tbody>
+        </table>
+      </div>
+      <details class="mt-2"><summary class="text-muted">SQL gerado</summary><pre class="sql" id="sql"></pre></details>
+    </div></div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+const OPERADORES = {"=":"igual a","<>":"diferente de",">":"maior que",">=":"maior ou igual","<":"menor que",
+                    "<=":"menor ou igual","contem":"contém","comeca":"começa com","nulo":"é vazio","nao_nulo":"não é vazio"};
+let colunas = [];
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+async function carregarFontes() {
+  const fontes = await (await fetch(`/api/fontes/${$('banco').value}`)).json();
+  $('fonte').innerHTML = fontes.map(f =>
+    `<option value="${f.schema}|${f.nome}">${f.nome} (${f.tipo})</option>`).join('');
+  carregarColunas();
+}
+
+async function carregarColunas() {
+  const [schema, nome] = $('fonte').value.split('|');
+  colunas = await (await fetch(`/api/colunas/${$('banco').value}/${schema}/${nome}`)).json();
+  $('campos').innerHTML = colunas.map((c, i) => `
+    <div class="d-flex align-items-center gap-2 mb-1">
+      <input class="form-check-input campo" type="checkbox" id="c${i}" value="${esc(c.nome)}" checked>
+      <label for="c${i}" class="flex-grow-1 small">${esc(c.nome)} <span class="text-muted">${esc(c.tipo)}</span></label>
+      <select class="form-select form-select-sm agg" style="width:90px" title="Agregação">
+        <option value="">—</option><option>SUM</option><option>AVG</option><option>COUNT</option><option>MIN</option><option>MAX</option>
+      </select>
+    </div>`).join('');
+  $('filtros').innerHTML = '';
+  document.querySelectorAll('.campo, .agg').forEach(el => el.addEventListener('change', atualizarOrdem));
+  atualizarOrdem();
+}
+
+function camposSelecionados() {
+  return [...document.querySelectorAll('#campos > div')]
+    .filter(d => d.querySelector('.campo').checked)
+    .map(d => ({nome: d.querySelector('.campo').value, agg: d.querySelector('.agg').value}));
+}
+
+function atualizarOrdem() {
+  const atual = $('ordem').value;
+  const rotulos = camposSelecionados().map(c => c.agg ? `${c.agg.toLowerCase()}_${c.nome}` : c.nome);
+  $('ordem').innerHTML = '<option value="">(sem ordenação)</option>' +
+    rotulos.map(r => `<option ${r === atual ? 'selected' : ''}>${esc(r)}</option>`).join('');
+}
+
+function adicionarFiltro() {
+  const div = document.createElement('div');
+  div.className = 'input-group input-group-sm mb-1 filtro';
+  div.innerHTML = `
+    <select class="form-select f-campo">${colunas.map(c => `<option>${esc(c.nome)}</option>`).join('')}</select>
+    <select class="form-select f-op">${Object.entries(OPERADORES).map(([k, v]) => `<option value="${k}">${v}</option>`).join('')}</select>
+    <input class="form-control f-valor" placeholder="valor">
+    <button class="btn btn-outline-danger" type="button"><i class="bi bi-x"></i></button>`;
+  div.querySelector('button').onclick = () => div.remove();
+  $('filtros').appendChild(div);
+}
+
+function configuracao() {
+  const [schema, fonte] = $('fonte').value.split('|');
+  return {
+    banco: $('banco').value, schema, fonte,
+    campos: camposSelecionados(),
+    filtros: [...document.querySelectorAll('.filtro')].map(f => ({
+      campo: f.querySelector('.f-campo').value, op: f.querySelector('.f-op').value,
+      valor: f.querySelector('.f-valor').value})),
+    ordem: $('ordem').value, direcao: $('direcao').value, limite: $('limite').value
+  };
+}
+
+async function executar() {
+  $('erro').classList.add('d-none');
+  const r = await fetch('/api/relatorio', {method: 'POST', headers: {'Content-Type': 'application/json'},
+                                            body: JSON.stringify(configuracao())});
+  const d = await r.json();
+  if (!r.ok) { $('erro').textContent = d.erro; $('erro').classList.remove('d-none'); return; }
+  $('total').textContent = `(${d.total} linhas${d.total > 1000 ? ', exibindo 1000 — exporte para ver tudo' : ''})`;
+  $('sql').textContent = d.sql;
+  $('tabela').innerHTML =
+    `<thead class="table-dark sticky-top"><tr>${d.colunas.map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead>` +
+    `<tbody>${d.linhas.map(l => `<tr>${l.map(v => `<td>${esc(v)}</td>`).join('')}</tr>`).join('')}</tbody>`;
+}
+
+function exportar(formato) {
+  $('configExport').value = JSON.stringify(configuracao());
+  $('formExport').action = `/exportar/${formato}`;
+  $('formExport').submit();
+}
+
+$('banco').onchange = carregarFontes;
+$('fonte').onchange = carregarColunas;
+$('addFiltro').onclick = e => { e.preventDefault(); adicionarFiltro(); };
+$('marcarTodos').onclick = e => { e.preventDefault(); document.querySelectorAll('.campo').forEach(c => c.checked = true); atualizarOrdem(); };
+$('desmarcar').onclick = e => { e.preventDefault(); document.querySelectorAll('.campo').forEach(c => c.checked = false); atualizarOrdem(); };
+$('executar').onclick = executar;
+carregarFontes();
+</script>
+{% endblock %}

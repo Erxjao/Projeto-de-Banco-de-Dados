@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block titulo %}Loja - Banco de Dados{% endblock %}</title>
+  <link href="{{ url_for('static', filename='bootstrap.min.css') }}" rel="stylesheet">
+  <link href="{{ url_for('static', filename='bootstrap-icons.min.css') }}" rel="stylesheet">
+  <style>
+    body { background:#f4f6f9; }
+    .sidebar { min-height:100vh; background:#1f2d3d; }
+    .sidebar a { color:#c2c7d0; text-decoration:none; display:block; padding:.45rem 1rem; border-radius:.3rem; }
+    .sidebar a:hover, .sidebar a.ativo { background:#3b4d61; color:#fff; }
+    .sidebar .titulo { color:#fff; font-weight:600; padding:1rem; font-size:1.1rem; }
+    .sidebar .secao { color:#8a94a6; font-size:.75rem; text-transform:uppercase; padding:.8rem 1rem .2rem; }
+    table td, table th { white-space:nowrap; font-size:.9rem; }
+    pre.sql { background:#1e1e1e; color:#9cdcfe; padding:1rem; border-radius:.4rem; white-space:pre-wrap; }
+  </style>
+</head>
+<body>
+<div class="container-fluid">
+  <div class="row">
+    <nav class="col-md-2 sidebar p-2">
+      <div class="titulo"><i class="bi bi-database"></i> Loja DB</div>
+      <a href="{{ url_for('inicio') }}" class="{{ 'ativo' if request.endpoint=='inicio' }}"><i class="bi bi-house"></i> Início</a>
+      <a href="{{ url_for('relatorios') }}" class="{{ 'ativo' if request.endpoint=='relatorios' }}"><i class="bi bi-funnel"></i> Relatório personalizado</a>
+      <div class="secao">CRUD - Produção</div>
+      {% for t in menu_tabelas %}
+        <a href="{{ url_for('listar', tabela=t) }}" class="{{ 'ativo' if tabela is defined and tabela==t }}"><i class="bi bi-table"></i> {{ t }}</a>
+      {% endfor %}
+    </nav>
+    <main class="col-md-10 p-4">
+      {% with msgs = get_flashed_messages(with_categories=true) %}
+        {% for cat, msg in msgs %}
+          <div class="alert alert-{{ cat }} alert-dismissible fade show">{{ msg }}
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button></div>
+        {% endfor %}
+      {% endwith %}
+      {% block conteudo %}{% endblock %}
+    </main>
+  </div>
+</div>
+<script src="{{ url_for('static', filename='bootstrap.bundle.min.js') }}"></script>
+{% block scripts %}{% endblock %}
+</body>
+</html>

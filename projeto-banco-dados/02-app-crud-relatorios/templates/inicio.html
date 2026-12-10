@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block conteudo %}
+<h3 class="mb-1">Sistema da Loja</h3>
+<p class="text-muted">CRUD conectado ao banco <code>loja_producao</code> e gerador de relatórios
+  sobre produção e o Data Warehouse <code>loja_homologacao</code>.</p>
+<div class="row g-3">
+  {% for nome, n in contagens %}
+  <div class="col-sm-6 col-lg-3">
+    <a href="{{ url_for('listar', tabela=nome) }}" class="text-decoration-none">
+      <div class="card shadow-sm"><div class="card-body">
+        <div class="text-muted small text-uppercase">{{ nome }}</div>
+        <div class="fs-3 fw-bold text-dark">{{ n }}</div>
+      </div></div>
+    </a>
+  </div>
+  {% endfor %}
+</div>
+<div class="card mt-4 shadow-sm"><div class="card-body">
+  <h5><i class="bi bi-funnel"></i> Relatório personalizado</h5>
+  <p class="mb-2">Escolha qualquer tabela ou view, marque os campos, filtre, agrupe e exporte para Excel/CSV.</p>
+  <a class="btn btn-primary" href="{{ url_for('relatorios') }}">Abrir gerador de relatórios</a>
+</div></div>
+{% endblock %}
